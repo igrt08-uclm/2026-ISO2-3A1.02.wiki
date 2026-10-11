@@ -1,6 +1,6 @@
 # Functional requirements - Radiodiagnostics and Medical Imaging Management System (SESCAM)
 
-Draft for the team meeting. **23 requirements**: 21 extracted from the project specification, 2 added (RF22, RF23).
+Draft for the team meeting. **22 requirements**: 21 extracted from the project specification, 1 added (RF22).
 
 ## Patients
 
@@ -20,7 +20,7 @@ Draft for the team meeting. **23 requirements**: 21 extracted from the project s
 | RF07 | Order periodic follow-up procedures with a defined recurrence interval; the system generates the future scheduling needs automatically | Physician | Physicians, bullet 2 | The physician only orders. Booking the actual appointments is done by admissions staff (RF13). Part of this is automatic: who starts the generation of future needs? | 3 |
 | RF08 | Track the fulfillment status of own orders and consult the available execution schedules | Physician | Physicians, bullet 3 | Split candidate (2): tracking orders and viewing schedules are two different views. Read-only; managing the schedule belongs to admissions staff (RF13, RF14). | 3 |
 | RF09 | Write, edit and review diagnostic reports, together with the associated medical images, for assigned patients | Physician | Physicians, bullet 4 | Restriction: only for their assigned patients. Assumption needed: does "review" mean re-reading their own report or validating a colleague's? My opinion: another doctor reviews it (second medical opinion). | 3 |
-| RF10 | Record procedure execution details and document clinical or operational incidents | Physician | Physicians, bullet 5 | Split candidate (2): recording a normal execution and documenting an incident are different situations. If RF23 is approved: the safety questionnaire and consent must be completed before execution. | 3 |
+| RF10 | Record procedure execution details and document clinical or operational incidents | Physician | Physicians, bullet 5 | Split candidate (2): recording a normal execution and documenting an incident are different situations. | 3 |
 | RF11 | Consult operational metrics about own orders: waiting times, resource utilization, follow-up adherence | Physician | Physicians, bullet 6 | Read-only statistics, limited to their own orders. Compare with admissions reports (RF16) and global statistics (RF21). | 4 |
 
 ## Administrative / Admissions staff
