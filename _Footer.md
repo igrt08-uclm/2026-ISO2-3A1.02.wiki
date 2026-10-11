@@ -48,4 +48,3 @@ Draft for the team meeting. **23 requirements**: 21 extracted from the project s
 | RF | Description | Actor | Source | Notes | Priority |
 |---|---|---|---|---|---|
 | RF22 | Log in to the system through the corporate Single Sign-On | All users | Added by team | Needed to identify the user and apply role permissions. Involves the external SSO system. In the diagram: a general "User" actor that the four roles inherit from. | 1 |
-| RF23 | *(Not specified in provided table excerpt)* |  | Added by team (mentioned) | RF23 is referenced in the intro and in RF10 notes, but its row is not included in the provided source content. |  |
