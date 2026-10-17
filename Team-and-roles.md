@@ -2,5 +2,5 @@
 * David Calzado Olmo (administrator)
 * Javier Villanueva Crespo
 * Marcos Loro Carrasco
-* Rodrigo Múñoz Martín
+* Rodrigo Muñoz Martín
 * Denis-Alexandru Ionescu Telibasa
