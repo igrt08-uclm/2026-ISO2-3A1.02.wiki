@@ -33,7 +33,7 @@
 ## 5. Planning
 - There is one iteration per priority level.
 - The length of each iteration is not decided yet. The time plan goes in the theory assignment report (13 November).
-- Ismael told Ignacio that how to organise the planning is the coordinator's decision.
+- Ismael told Ignacio that how to organise the planning is the coordinator's decision. *Correction: this was our mistake. Ismael later answered by email that the planning must be done by the whole team (see the open questions in [[Meeting 1]]).*
 
 ## Action items
 | Who | What | When |
