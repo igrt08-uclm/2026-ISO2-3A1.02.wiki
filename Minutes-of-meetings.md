@@ -4,5 +4,5 @@ One page per meeting, with the decisions taken and the commitments (who does wha
 
 | # | Date | Main topics | Decisions | Minutes |
 |---|---|---|---|---|
-| 1 | 11 Oct 2026 | Roles, repository set-up, functional requirements and priorities | D-001 to D-008 | [[Meeting 1]] |
-| 2 | 13 Oct 2026 | Use case diagram prototype, scope of Iteration 1, way of working | D-009 to D-012 | [[Meeting 2]] |
+| 1 | 11 Oct 2026 | Roles, repository set-up, functional requirements and priorities | D-001 to D-006 | [[Meeting 1]] |
+| 2 | 13 Oct 2026 | Use case diagram prototype, scope of Iteration 1, way of working | D-007 to D-009 | [[Meeting 2]] |
