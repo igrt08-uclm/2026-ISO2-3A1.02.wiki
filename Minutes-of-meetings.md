@@ -1,8 +1,22 @@
 # Minutes of meetings
 
-One page per meeting, with the decisions taken and the commitments (who does what, and by when). Meetings are held on Discord and recorded with the Craig bot; the recordings are transcribed to write these minutes. Every decision is also logged in [DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md).
+One page per meeting. Meetings are held on Discord and recorded with the Craig bot; the recordings are transcribed to write these minutes. Every project decision is also logged in [DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md), and every task assigned in a meeting is a GitHub issue.
 
-| # | Date | Main topics | Decisions | Minutes |
-|---|---|---|---|---|
-| 1 | 11 Oct 2026 | Roles, repository set-up, functional requirements and priorities | D-001 to D-006 | [[Meeting 1]] |
-| 2 | 13 Oct 2026 | Use case diagram prototype, scope of Iteration 1, way of working | D-007 to D-009 | [[Meeting 2]] |
+| # | Date | Time | Attendance | Person-hours | Main topics | Decisions | Minutes |
+|---|---|---|---|---|---|---|---|
+| 1 | Sun 11 Oct 2026 | 11:05 – 12:36 (1 h 31 min) | 6/7 | 9.1 | Roles, repository set-up, functional requirements and priorities | D-001 to D-006 | [[Meeting 1]] |
+| 2 | Tue 13 Oct 2026 | 19:22 – 20:00 (38 min) | 7/7 | 4.4 | Use case diagram prototype, scope of Iteration 1, way of working | D-007 to D-009 | [[Meeting 2]] |
+| 3 | Wed 21 Oct 2026 | 11:00 – | | | Professor's feedback, Iteration 0 planning, architecture | | [[Meeting 3]] |
+
+**Total time in meetings:** 13.5 person-hours (meetings 1–2).
+
+## Structure of every meeting's minutes
+1. **Header:** date, start and end time, place, chair, who takes the minutes, iteration.
+2. **Attendance and conduct:** who attended and how the meeting went.
+3. **Agenda:** published on the meeting page before the meeting.
+4. **Review of previous decisions and action items:** status of each action item from the previous meeting.
+5. **Discussion and decisions:** each decision with its code (D-xxx) and the time in the recording.
+6. **Action items:** who, what, when and the GitHub issue that tracks it.
+7. **Hours:** meeting duration × attendees, and the hours each member worked since the previous meeting.
+8. **Errors detected:** mistakes found in our process and how we correct them.
+9. **Next meeting.**
