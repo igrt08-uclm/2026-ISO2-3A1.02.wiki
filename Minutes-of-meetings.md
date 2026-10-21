@@ -6,9 +6,11 @@ One page per meeting. Meetings are held on Discord and recorded with the Craig b
 |---|---|---|---|---|---|---|---|
 | 1 | Sun 11 Oct 2026 | 11:05 – 12:36 (1 h 31 min) | 6/7 | 9.1 | Roles, repository set-up, functional requirements and priorities | D-001 to D-006 | [[Meeting 1]] |
 | 2 | Tue 13 Oct 2026 | 19:22 – 20:00 (38 min) | 7/7 | 4.4 | Use case diagram prototype, scope of Iteration 1, way of working | D-007 to D-009 | [[Meeting 2]] |
-| 3 | Wed 21 Oct 2026 | 11:00 – | | | Professor's feedback, Iteration 0 planning, architecture | | [[Meeting 3]] |
+| 3 | Wed 21 Oct 2026 | 11:05 – 12:42 (1 h 37 min) | 7/7 | 11.3 | Components and iterations, issue structure, versions, effort estimate | D-010 to D-016 | [[Meeting 3]] |
 
-**Total time in meetings:** 13.5 person-hours (meetings 1–2).
+**Total time in meetings:** 24.8 person-hours (meetings 1–3).
+
+**Next meeting:** Friday 23 October 2026, 12:00.
 
 ## Structure of every meeting's minutes
 1. **Header:** date, start and end time, place, chair, who takes the minutes, iteration.
