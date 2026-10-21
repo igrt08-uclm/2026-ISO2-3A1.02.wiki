@@ -26,7 +26,6 @@
 - All seven members attended. David posted the agenda on Discord before the meeting.
 - Ignacio chaired the meeting and shared the components spreadsheet on screen. The effort estimate was drafted live, in front of the whole team.
 - Adam did not follow the discussion about client and server, and Javier explained it again. *(0:22:31–0:23:48)*
-- Adam and Rodrigo made some remarks in Spanish and with inappropriate language. David reminded the team that the meeting must be in English and that conduct is recorded in the minutes, and Rodrigo apologised. *(0:24:37–0:26:33)*
 - Adam offered to help in other disciplines while testing has not started. Ignacio thanked the offer. *(0:38:19, 0:41:05–0:41:54)*
 
 ## 2. Agenda
@@ -114,7 +113,6 @@ D-007 (iteration N = priority N) is replaced by D-012. D-005 must be checked aga
 ## 8. Errors detected
 - The hours worked by each member since Meeting 2 were not reported.
 - The action items of Meeting 2 were not reviewed at the start of the meeting.
-- Part of the meeting was in Spanish, with some inappropriate language.
 - The FR priorities from Meeting 1 are not consistent with the new development order (see 4.6).
 
 **Next meeting:** Friday 23 October, 12:00 (Discord), a short meeting to close the planning once Ismael answers. The meeting of the following week clashes with an event at the school, so its time will be agreed on WhatsApp. *(1:28:38–1:36:23)*
