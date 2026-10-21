@@ -96,7 +96,7 @@ D-007 (iteration N = priority N) is replaced by D-012. D-005 must be checked aga
 | Ignacio | Create the C1 issue with its use case sub-issues and their client and server sub-issues, including contracts and interfaces | 22 October | — |
 | Ignacio | Share the components spreadsheet and the effort estimate, and link them from the wiki | Before Friday's meeting | — |
 | Ignacio, David | Check the FR priority table (D-005) against the components spreadsheet (FR06, FR07, FR14) | Before Friday's meeting | — |
-| David | Add D-010 to D-016 to DECISIONS.md | Before Friday's meeting | — |
+| David | Add D-010 to D-015 to DECISIONS.md | Before Friday's meeting | — |
 | Whole team | Review the effort estimate of their discipline | Friday's meeting | — |
 | Whole team | Record the real hours worked per RADIT discipline | Ongoing | — |
 
