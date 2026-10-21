@@ -60,7 +60,7 @@ D-007 (iteration N = priority N) is replaced by D-012. D-005 must be checked aga
 
 ### 4.3 Issue structure
 - Ignacio had prepared the C1 issue with one sub-issue per use case. David proposed that each use case has two sub-issues, one for the client and one for the server, so that the use case is complete only when both parts work. *(0:08:59–0:22:10)*
-- **Decision (D-015), pending confirmation by Ismael:** one parent issue per component → one sub-issue per use case → a client sub-issue and a server sub-issue. If a use case only has a client part or only a server part, only that sub-issue is created. *(0:21:27, 0:26:38–0:27:16)*
+- **Decision (D-015), confirmed later by Ismael by email (see section 7):** one parent issue per component → one sub-issue per use case → a client sub-issue and a server sub-issue. If a use case only has a client part or only a server part, only that sub-issue is created. *(0:21:27, 0:26:38–0:27:16)*
 - Issues are created one component at a time, after the previous component is approved, so that a correction does not have to be repeated in every component. *(0:11:45, 0:27:58)*
 
 ### 4.4 Versions (SemVer)
@@ -107,8 +107,8 @@ D-007 (iteration N = priority N) is replaced by D-012. D-005 must be checked aga
 - **Work since the previous meeting:** not reported in the meeting.
 
 ## 7. Open questions for Ismael
-1. Can each use case have two sub-issues, one for the client and one for the server, under a parent issue per component? *(1:21:48, 1:30:28)*
-2. Can the client and the server share the same version number of the component? *(1:21:48)*
+1. Can each use case have two sub-issues, one for the client and one for the server, under a parent issue per component? *(1:21:48, 1:30:28)* → *Answered by Ismael by email (21 October): a parent issue per component "could be a good idea". The number of sub-issues should match the complexity of the use case, with at least one issue per system (client and server). He also asked to keep the effort estimate both in the planning table and in each issue, for traceability.*
+2. Can the client and the server share the same version number of the component? *(1:21:48)* → *Not included in the email. It is a design decision of the team.*
 
 ## 8. Errors detected
 - The hours worked by each member since Meeting 2 were not reported.
