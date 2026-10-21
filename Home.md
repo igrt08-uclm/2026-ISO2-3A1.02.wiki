@@ -40,7 +40,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | Member | Role | LinkedIn |
 |---|---|---|
 | Ignacio Romero Torres | Coordinator · Requirements | [LinkedIn](https://www.linkedin.com/in/ignacio-romero-torres-51626232b/) |
-| David Calzado Olmo | Requirements · Minutes | [LinkedIn](https://www.linkedin.com/in/david-calzado-olmo-b23145392) |
+| David Calzado Olmo | Requirements · Minutes | [LinkedIn](linkedin.com/in/davidcalzadoolmo) |
 | Rodrigo Muñoz Martín | Analysis | [LinkedIn](https://www.linkedin.com/in/rodrigo-mu%C3%B1oz-mart%C3%ADn-1aa78a339/) |
 | Marcos Loro Carrasco | Design | [LinkedIn](https://www.linkedin.com/in/marcos-loro-carrasco-0b1b67335/) |
 | Denis-Alexandru Ionescu Telibasa | Design | — |
