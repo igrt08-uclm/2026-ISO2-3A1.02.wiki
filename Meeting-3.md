@@ -48,15 +48,15 @@ D-007 (iteration N = priority N) is replaced by D-012. D-005 must be checked aga
 ## 4. Discussion and decisions
 
 ### 4.1 Components and iterations
-- Ignacio presented the components spreadsheet. Use cases are grouped into 9 components by topic. Each component gets the highest priority among its use cases, and the development order follows the dependencies between use cases. Since 1 FR = 1 use case, the FR codes are the use case codes. *(0:00:39–0:04:30)*
+- Ignacio presented the components spreadsheet. Use cases are grouped into 9 components by topic. Each component gets the highest priority among its use cases, and the development order follows the dependencies between use cases (**D-013**). Since 1 FR = 1 use case, the FR codes are the use case codes. *(0:00:39–0:04:30)*
 - **Decision (D-012): one iteration = one component.** Once a component is finished and approved, the team moves on to the next one. This replaces D-007. *(0:04:00, 0:29:20, 0:57:37)*
 - Javier suggested that components with more use cases (for example C6, with four) could take two iterations. Ignacio started splitting C6 in the estimate. *(0:58:11–1:05:23)*
-- **Decision (D-013): phases of the Unified Process.** It0 is Inception. C1 and C2 (priority 1, the base and the adapters) are Elaboration. The other components are Construction. ItN is Transition. *(0:55:10–0:57:00, 1:03:15)*
+- **Phases of the Unified Process (part of D-012):** It0 is Inception. C1 and C2 (priority 1, the base and the adapters) are Elaboration. The other components are Construction. ItN is Transition. *(0:55:10–0:57:00, 1:03:15)*
 
 ### 4.2 Client and server
 - In Tuesday's class Ismael explained that, for each functional requirement, the client and the server work together, and that there are separate diagrams for the client and the server. *(0:01:32, 0:23:48)*
 - Example discussed with the login (FR22): the client shows the screen and sends the credentials, and the server validates them against the external system. *(0:11:45, 0:15:43)*
-- **Decision (D-016): client and server are developed in parallel**, a bit of each in every use case, so that each use case can be tested end to end. *(1:23:47–1:24:55)*
+- **Decision (D-015, with the issue structure in 4.3): client and server are developed in parallel**, a bit of each in every use case, so that each use case can be tested end to end. *(1:23:47–1:24:55)*
 
 ### 4.3 Issue structure
 - Ignacio had prepared the C1 issue with one sub-issue per use case. David proposed that each use case has two sub-issues, one for the client and one for the server, so that the use case is complete only when both parts work. *(0:08:59–0:22:10)*
