@@ -3,14 +3,45 @@
 
 # Welcome to the 2026-ISO2-3A1.02 wiki!
 
+Lab project of **Software Engineering II** (UCLM, academic year 2026/27). We plan and build the **Radiodiagnostics and Medical Imaging Management System** of SESCAM: a client–server application for patients, physicians, admissions staff and system administrators. The project follows the Unified Process, and we use AI agents (GitHub Copilot) to help in each iteration: *the agent suggests, we decide*.
+
+This wiki is the reading guide of the project: every plan, record and decision is linked from here.
+
+## Where we are
+| | |
+|---|---|
+| **Current phase** | Inception – Iteration 0 (project plan) |
+| **Project plan** | 13 November 2026 (Theory Assignment 1) |
+| **Final delivery** | 15 December 2026 |
+| **Latest meeting** | [[Meeting 3]] – 21 October 2026 |
+
+## Reading guide
+| Page | What you will find |
+|---|---|
+| [[Team and roles]] | Who's who and who is in charge of each RADIT discipline |
+| [[Minutes of meetings]] | One page per meeting: agenda, decisions, action items, hours and conduct |
+| [[Requirements and Use Cases]] | Functional requirements, actors, use cases and diagrams |
+| [[Planification]] | Phases, iterations, effort, costs, dates and versions |
+| [[Decisions]] | Link to DECISIONS.md: why the project is the way it is |
+| [[Self-assessment and experience\|Self‐assesment and experience]] | Self-assessment of each member, at the end of the project |
+
+**New here?** Start with *Requirements and Use Cases*, then *Planification*, and then the latest meeting.
+
+## In the repository
+- [DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md): log of the project decisions
+- [Issues](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues): one per use case and per task assigned in a meeting
+- [Milestones](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/milestones): one per iteration, with its version and due date
+- [Project board](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/projects): progress of every issue
+- Branches follow Git Flow: `main` only receives tagged releases, and the work is done on `develop` through feature branches and pull requests
+
 ## Team
 
-| Member | LinkedIn |
-|---|---|
-| Ignacio Romero Torres | [LinkedIn](https://www.linkedin.com/in/ignacio-romero-torres-51626232b/) |
-| David Calzado Olmo | [LinkedIn](https://www.linkedin.com/in/david-calzado-olmo-b23145392) |
-| Rodrigo Muñoz Martín | [LinkedIn](https://www.linkedin.com/in/rodrigo-mu%C3%B1oz-mart%C3%ADn-1aa78a339/) |
-| Marcos Loro Carrasco | [LinkedIn](https://www.linkedin.com/in/marcos-loro-carrasco-0b1b67335/) |
-| Denis-Alexandru Ionescu Telibasa | — |
-| Javier Villanueva Crespo | [LinkedIn](https://www.linkedin.com/in/javier-villanuevacrespo/) |
-| Adam Gouram | [LinkedIn](https://www.linkedin.com/in/adam-gouram-el-bouhali-a6015a339/) |
+| Member | Role | LinkedIn |
+|---|---|---|
+| Ignacio Romero Torres | Coordinator · Requirements | [LinkedIn](https://www.linkedin.com/in/ignacio-romero-torres-51626232b/) |
+| David Calzado Olmo | Requirements · Minutes | [LinkedIn](https://www.linkedin.com/in/david-calzado-olmo-b23145392) |
+| Rodrigo Muñoz Martín | Analysis | [LinkedIn](https://www.linkedin.com/in/rodrigo-mu%C3%B1oz-mart%C3%ADn-1aa78a339/) |
+| Marcos Loro Carrasco | Design | [LinkedIn](https://www.linkedin.com/in/marcos-loro-carrasco-0b1b67335/) |
+| Denis-Alexandru Ionescu Telibasa | Design | — |
+| Javier Villanueva Crespo | Implementation | [LinkedIn](https://www.linkedin.com/in/javier-villanuevacrespo/) |
+| Adam Gouram | Testing | [LinkedIn](https://www.linkedin.com/in/adam-gouram-el-bouhali-a6015a339/) |

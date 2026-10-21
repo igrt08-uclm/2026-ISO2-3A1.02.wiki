@@ -7,13 +7,18 @@
 - [[Decisions]]
 - [[Self-assessment and experience|Self‐assesment and experience]]
 
-### Minutes of meetings
+<details>
+<summary><b>📁 Minutes of meetings</b></summary>
+
 - [[Index|Minutes of meetings]]
 - [[Meeting 1]] · 11 Oct
 - [[Meeting 2]] · 13 Oct
 - [[Meeting 3]] · 21 Oct
 
+</details>
+
 ### Repository
 - [DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md)
 - [Issues](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues)
+- [Milestones](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/milestones)
 - [Pull requests](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pulls)
