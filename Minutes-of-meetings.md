@@ -20,5 +20,5 @@ One page per meeting. Meetings are held on Discord and recorded with the Craig b
 5. **Discussion and decisions:** each decision with its code (D-xxx) and the time in the recording.
 6. **Action items:** who, what, when and the GitHub issue that tracks it.
 7. **Hours:** meeting duration × attendees, and the hours each member worked since the previous meeting.
-8. **Errors detected:** mistakes found in our process and how we correct them.
+8. **Errors detected:** mistakes found in our process and how we correct them. All of them are collected in [[Errors and lessons learned]].
 9. **Next meeting.**

@@ -23,6 +23,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Requirements and Use Cases]] | Functional requirements, actors, use cases and diagrams |
 | [[Planification]] | Phases, iterations, effort, costs, dates and versions |
 | [[Decisions]] | Link to DECISIONS.md: why the project is the way it is |
+| [[Errors and lessons learned]] | Every mistake we made, how we found it and how we corrected it |
 | [[Self-assessment and experience\|Self‐assesment and experience]] | Self-assessment of each member, at the end of the project |
 
 **New here?** Start with *Requirements and Use Cases*, then *Planification*, and then the latest meeting.

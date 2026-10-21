@@ -5,6 +5,7 @@
 - [[Requirements and Use Cases]]
 - [[Planification]]
 - [[Decisions]]
+- [[Errors and lessons learned]]
 - [[Self-assessment and experience|Self‐assesment and experience]]
 
 <details>
