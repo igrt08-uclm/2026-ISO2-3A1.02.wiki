@@ -1,10 +1,10 @@
-# Meeting 4 – 23 October 2026
+# Meeting 4 – 25 October 2026
 
 > **Status:** agenda published before the meeting. The rest of the sections are filled in during and after the meeting.
 
 | | |
 |---|---|
-| **Date** | Friday, 23 October 2026 |
+| **Date** | Sunday, 25 October 2026 |
 | **Time** | 12:00 – *(end time)* |
 | **Place** | Discord, *Meetings* voice channel (recorded with Craig) |
 | **Chair** | Ignacio Romero Torres (coordinator) |

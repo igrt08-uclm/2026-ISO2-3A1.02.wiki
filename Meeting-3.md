@@ -115,4 +115,4 @@ D-007 (iteration N = priority N) is replaced by D-012. D-005 must be checked aga
 - The action items of Meeting 2 were not reviewed at the start of the meeting.
 - The FR priorities from Meeting 1 are not consistent with the new development order (see 4.6).
 
-**Next meeting:** Friday 23 October, 12:00 (Discord), a short meeting to close the planning once Ismael answers. The meeting of the following week clashes with an event at the school, so its time will be agreed on WhatsApp. *(1:28:38–1:36:23)*
+**Next meeting:** Friday 23 October, 12:00 (Discord), a short meeting to close the planning once Ismael answers. *It was later moved to Sunday 25 October, 12:00 ([[Meeting 4]]).* The meeting of the following week clashes with an event at the school, so its time will be agreed on WhatsApp. *(1:28:38–1:36:23)*
