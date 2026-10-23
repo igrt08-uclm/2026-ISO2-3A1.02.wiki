@@ -27,7 +27,7 @@
 
 | RF | Description | Actor | Source | Notes | Priority |
 |---|---|---|---|---|---|
-| RF12 | Manage patient demographic data: register, modify and discharge patients | Admissions staff | Admissions, bullet 1 | Kept as one use case (D-002): register, modify and discharge. Assumption: discharge deactivates the patient's record and cancels their scheduled appointments, so it is delivered once RF13 exists (C3 v1.1.0). | 2 |
+| RF12 | Manage patient demographic data: register, modify and discharge patients | Admissions staff | Admissions, bullet 1 | Kept as one use case (D-002): register, modify and discharge. Assumption: discharge deactivates the patient's record and cancels their scheduled appointments, so it is developed once RF13 exists, after C5 (D-013). | 2 |
 | RF13 | Manage the appointment schedule: allocate slots, reschedule and cancel appointments, making the final booking for procedures ordered by physicians | Admissions staff | Admissions, bullet 2 | Kept as one use case (D-002): book, reschedule and cancel. Other side of the patient's reschedule and cancel requests (RF01) and the physician's orders (RF06, RF07). | 2 |
 | RF14 | Prepare the daily schedule and manage the worklists used by medical staff | Admissions staff | Admissions, bullet 3 | Kept as one use case (D-002): daily schedule and worklists. A worklist is the list of procedures to perform that day, per physician or room. Other side of the physician consulting execution schedules (RF08). | 2 |
 | RF15 | Manage patient waitlists, triage priority tiers and calendar openings | Admissions staff | Admissions, bullet 4 | Flow: patients on the waitlist are ordered by priority tier and placed into openings as slots become free, for example after a cancellation. | 2 |
