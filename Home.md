@@ -22,6 +22,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Minutes of meetings]] | One page per meeting: agenda, decisions, action items, hours and conduct |
 | [[Requirements and Use Cases]] | Functional requirements, actors, use cases and diagrams |
 | [[Planification]] | Phases, iterations, effort, costs, dates and versions |
+| [[Traceability and releases]] | Release calendar: versions of each iteration, with their issues, diagrams and tags |
 | [[Decisions]] | Link to DECISIONS.md: why the project is the way it is |
 | [[Errors and lessons learned]] | Every mistake we made, how we found it and how we corrected it |
 | [[Self-assessment and experience\|Self‐assesment and experience]] | Self-assessment of each member, at the end of the project |

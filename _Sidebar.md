@@ -4,6 +4,7 @@
 - [[Team and roles]]
 - [[Requirements and Use Cases]]
 - [[Planification]]
+- [[Traceability and releases]]
 - [[Decisions]]
 - [[Errors and lessons learned]]
 - [[Self-assessment and experience|Self‐assesment and experience]]
