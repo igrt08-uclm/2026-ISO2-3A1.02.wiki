@@ -21,8 +21,8 @@ The module versions below assume that every use case changes both the server and
 | It5 | Construction | C5 Appointment planning | FR13, FR15, FR14 | v0.5.0 | 1.8.0 → 1.10.0 | 1.8.0 → 1.10.0 | 11/11/2026 | | | |
 | It6 | Construction | C6 Patient portal | FR01, FR04 | v0.6.0 | 1.11.0 → 1.12.0 | 1.11.0 → 1.12.0 | 18/11/2026 | | | |
 | It7 | Construction | C7 Execution and reports | FR10, FR09 | v0.7.0 | 1.13.0 → 1.14.0 | 1.13.0 → 1.14.0 | 18/11/2026 | | | |
-| It8 | Construction | C6 Patient portal, C5 | FR03, FR05, FR12 (discharge) | v0.8.0 | 1.15.0 → 1.17.0 | 1.15.0 → 1.17.0 | 25/11/2026 | | | |
-| It9 | Construction | C8 Notifications, C5 | FR02, FR08 | v0.9.0  | 1.18.0 → 1.19.0 | 1.18.0 → 1.19.0 | 2/12/2026 | | | |
+| It8 | Construction | C6 Patient portal, C3 Patients | FR03, FR05, FR12 (discharge) | v0.8.0 | 1.15.0 → 1.17.0 | 1.15.0 → 1.17.0 | 25/11/2026 | | | |
+| It9 | Construction | C8 Notifications, C4 Clinical Orders | FR02, FR08 | v0.9.0  | 1.18.0 → 1.19.0 | 1.18.0 → 1.19.0 | 2/12/2026 | | | |
 | It10 | Construction | C9 Statistics | FR11, FR16, FR21 | v0.10.0 | 1.20.0 → 1.22.0 | 1.22.0 → 1.22.0 | 09/12/2026 | | | |
 | It11 | Transition | Integration, deployment and user manual | — | **v1.0.0** | — | — | before 15/12/2026 | | — | |
 
