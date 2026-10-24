@@ -13,7 +13,7 @@ The module versions below assume that every use case changes both the server and
 ## Release calendar and traceability
 | Iteration | Phase | Component | Use cases | Product | server | client | Planned date | Issues | Diagrams | Release (tag) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| It0 | Inception | Project plan | — | — | — | — | 13/11/2026 | | — | — |
+| It0 | Inception | Project plan | — | — | — | — | 13/11/2026 | [#20](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/20) | — | — |
 | It1 | Elaboration | C1 Access and security | FR22, FR18, FR19 | v0.1.0 | 1.0.0 → 1.2.0 | 1.0.0 → 1.2.0 | 28/10/2026 | [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) | | |
 | It2 | Elaboration | C2 Configuration and integrations | FR17, FR20 | v0.2.0 | 1.3.0 → 1.4.0 | 1.3.0 → 1.4.0 | 04/11/2026 | | | |
 | It3 | Construction | C3 Patients | FR12 (register, modify) | v0.3.0 | 1.5.0 | 1.5.0 | 04/11/2026 | | | |
