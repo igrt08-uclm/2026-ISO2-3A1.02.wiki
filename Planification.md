@@ -16,8 +16,8 @@ As of 23rd of October, this is the effort estimation.
 | 8 | Construction | 7 | 4 | 2 | 6 | 3 | 8 | 30 | 1 | 750.0 |
 | 9 | Construction | 8 | 6 | 3 | 5 | 2 | 1.5 | 25.5 | 1 | 637.5 |
 | 10 | Construction | 9 | 5.5 | 3.5 | 5.5 | 3.4 | 1 | 27.9 | 1 | 697.5 |
-| 11 | Transition | - | - | - | - | - | - | - | 14 | 5200.0 |
-| NaN | Total | NaN | NaN | NaN | NaN | NaN | NaN | 281.4 | 29 | 13235.0 |
+| 11 | Transition | - | - | - | - | - | - | - | 14 | 2000.0 |
+| NaN | Total | NaN | NaN | NaN | NaN | NaN | NaN | 281.4 | 29 | 10035.0 |
 
 ## Component 1
 | With AI | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Without AI | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 |
