@@ -1,6 +1,6 @@
 As of 23rd of October, this is the effort estimation.
 
-**Note:** Cells marked with "NaN" are blank in Excel/Google Spreadsheets. Cells marked with "Unnamed [0-9]+" are part of merged cells in Excel/Google Spreadsheets. This anomalities are result of converting the .xlsx file into a markdown file.
+**Note:** Cells marked with "NaN" are blank in Excel/Google Spreadsheets. Cells marked with "Unnamed [0-9]+" are part of merged cells in Excel/Google Spreadsheets. These anomalities are result of converting the .xlsx file into a markdown file.
 
 ## Whole project
 | It | Phase | Component | R | A | D | I | T | Hours | Days | Cost (€) |
