@@ -79,9 +79,9 @@ Decisions D-001 to D-006 remain valid.
 ## 5. Action items
 | Who | What | When | Issue |
 |---|---|---|---|
-| Ignacio, David | Finish the Iteration 1 use case diagram in Visual Paradigm and the use case descriptions with alternative scenarios | Before the next meeting | — |
-| Rodrigo | Analysis of the Iteration 1 use cases | When the diagram is finished | — |
-| Ignacio | Ask Ismael whether each iteration must have a fixed length | Before the next meeting | — |
+| Ignacio, David | Finish the Iteration 1 use case diagram in Visual Paradigm and the use case descriptions with alternative scenarios | Before the next meeting | [#25](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/25) |
+| Rodrigo | Analysis of the Iteration 1 use cases | When the diagram is finished | [#26](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/26) |
+| Ignacio | Ask Ismael whether each iteration must have a fixed length | Before the next meeting | [#24](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/24) |
 
 ## 6. Hours
 - **Meeting:** 38 min × 7 attendees = **4.4 person-hours**.

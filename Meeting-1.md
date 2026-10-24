@@ -92,8 +92,8 @@ Reasons discussed:
 ## 5. Action items
 | Who | What | When | Issue |
 |---|---|---|---|
-| Ignacio | Email Ismael with the open questions below | Before Tuesday's class | — |
-| Ignacio | Add the requirements table to the wiki | Before Tuesday's class | — |
+| Ignacio | Email Ismael with the open questions below | Before Tuesday's class | [#21](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/21) |
+| Ignacio | Add the requirements table to the wiki | Before Tuesday's class | [#23](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/23) |
 | Whole team | Work on the use cases (no work on them before this session) | Tuesday's class (3 hours) | — |
 
 *(1:28:45)*

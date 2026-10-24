@@ -92,15 +92,15 @@ D-007 (iteration N = priority N) is replaced by D-012. D-005 must be checked aga
 ## 5. Action items
 | Who | What | When | Issue |
 |---|---|---|---|
-| Ignacio | Email Ismael: sub-issues for client and server inside each use case, and shared versions for client and server | Before Friday's meeting | — |
-| Ignacio | Create the C1 issue with its use case sub-issues and their client and server sub-issues, including contracts and interfaces | 22 October | — |
-| Ignacio | Share the components spreadsheet and the effort estimate, and link them from the wiki | Before Friday's meeting | — |
-| Ignacio, David | Check the FR priority table (D-005) against the components spreadsheet (FR06, FR07, FR14) | Before Friday's meeting | — |
-| David | Add D-010 to D-015 to DECISIONS.md | Before Friday's meeting | — |
+| Ignacio | Email Ismael: sub-issues for client and server inside each use case, and shared versions for client and server | Before Friday's meeting | [#27](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/27) |
+| Ignacio | Create the C1 issue with its use case sub-issues and their client and server sub-issues, including contracts and interfaces | 22 October | [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) |
+| Ignacio | Share the components spreadsheet and the effort estimate, and link them from the wiki | Before Friday's meeting | Part of [#20](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/20) |
+| Ignacio, David | Check the FR priority table (D-005) against the components spreadsheet (FR06, FR07, FR14) | Before Friday's meeting | [#28](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/28) |
+| David | Add D-010 to D-015 to DECISIONS.md | Before Friday's meeting | [#29](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/29) |
 | Whole team | Review the effort estimate of their discipline | Friday's meeting | — |
 | Whole team | Record the real hours worked per RADIT discipline | Ongoing | — |
 
-*The issues for these tasks are created after the minutes are approved (D-010).*
+*Issues created on 24/10/2026 (D-010). The tasks of the whole team are reviewed in [[Meeting 4]].*
 
 ## 6. Hours
 - **Meeting:** 1 h 37 min × 7 attendees = **11.3 person-hours**.
