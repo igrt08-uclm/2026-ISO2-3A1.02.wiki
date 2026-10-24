@@ -44,6 +44,6 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | David Calzado Olmo | Requirements · Minutes | [LinkedIn](https://www.linkedin.com/in/davidcalzadoolmo/?locale=es-ES) |
 | Rodrigo Muñoz Martín | Analysis | [LinkedIn](https://www.linkedin.com/in/rodrigo-mu%C3%B1oz-mart%C3%ADn-1aa78a339/) |
 | Marcos Loro Carrasco | Design | [LinkedIn](https://www.linkedin.com/in/marcos-loro-carrasco-0b1b67335/) |
-| Denis-Alexandru Ionescu Telibasa | Design | — |
+| Denis-Alexandru Ionescu Telibasa | Design | [LinkedIn](https://www.linkedin.com/in/denis-ionescu-594893404/?isSelfProfile=true) |
 | Javier Villanueva Crespo | Implementation | [LinkedIn](https://www.linkedin.com/in/javier-villanuevacrespo/) |
 | Adam Gouram | Testing | [LinkedIn](https://www.linkedin.com/in/adam-gouram-el-bouhali-a6015a339/) |
