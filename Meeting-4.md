@@ -120,4 +120,4 @@ The issues of the action items of Meetings 1 to 3 were created on 24 October (#2
 - A Visual Paradigm file was saved with a newer version, so other members could not open it.
 - The traceability table assumed that the server and client versions always go up together.
 
-**Next meeting:** *(to be agreed)*
+**Next meeting:** Wednesday, 28 October 2026
