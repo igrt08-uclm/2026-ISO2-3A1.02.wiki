@@ -13,7 +13,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | **Current phase** | Inception – Iteration 0 (project plan) |
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
-| **Latest meeting** | [[Meeting 3]] – 21 October 2026 |
+| **Latest meeting** | [[Meeting 4]] – 25 October 2026 |
 
 ## Reading guide
 | Page | What you will find |

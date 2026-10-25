@@ -13,6 +13,8 @@ We record here the main mistakes we make in the project: when they happened, how
 | E-05 | We thought the planning was the coordinator's job. | [[Meeting 2]] | Ismael's email | The planning is done by the whole team, and the effort estimate is agreed in the meeting. | ✔ [[Meeting 3]] |
 | E-06 | The FR priorities did not match their dependencies: FR13 (priority 2) depends on FR06 and FR07 (priority 3). | [[Meeting 1]] | Team, with the components spreadsheet ([[Meeting 3]]) | RF06, RF07 and RF14 raised to priority 2 in the requirements table and spreadsheet, to be approved in [[Meeting 4]]. | ✔ 22 Oct |
 | E-07 | Work was committed directly on `main` (PRs #2 and #3), against Git Flow. | 18 Oct | Team | Nothing is committed on `main`: only tagged releases are merged into it. | ❌ |
+| E-08 | A branch was created with the default name of the GitHub website (`RodrigoMunozMartin-patch-1`), without an issue, and merged with that name (#32). | 25 Oct | Team, during [[Meeting 4]] | Before editing, create the issue and a branch with the agreed name (D-015) from it; ask the team when in doubt. Branches are not deleted. | ✔ [[Meeting 4]] |
+| E-09 | A Visual Paradigm file was saved with a newer version (18.1), so other members could not open it. | 25 Oct | Team, during [[Meeting 4]] | Everybody uses Visual Paradigm 18.1, without automatic updates, and the version is written in the commit message (D-017). | ⏳ |
 
 ## Lessons learned
 - **Plan first, model later.** Diagrams and analysis come after the planning is approved, one iteration at a time.
