@@ -4,7 +4,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 
 **How to fill it in:**
 1. At the end of each stage, write how you feel in your column of the table in section 1 (emoji and word, for example "😰 Anxious").
-2. Add a dated row in your own section (section 2) with a short comment: what went well and what was hard. One or two sentences are enough.
+2. Add a dated row in your own section (section 2) with a short comment: what went well and what was hard. One or two sentences are enough. See David's section for an example.
 3. At the end of the project, write your final self-appraisal in your section.
 
 **How we may feel about the project** (choose one or two):
@@ -45,7 +45,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ### David Calzado Olmo (Requirements · Minutes)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
-| | | | |
+| 25/10/2026 | It0 – Inception | 😫 Overwhelmed | There are too many rules to follow and too many issues and pages to create. It is hard to follow all the guidelines without forgetting something or making mistakes. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
