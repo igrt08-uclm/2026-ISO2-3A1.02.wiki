@@ -88,7 +88,7 @@ The issues of the action items of Meetings 1 to 3 were created on 24 October (#2
 - Marcos could not open the Visual Paradigm file of the repository because it was saved with a newer version (18.1). Agreed: everybody uses the same version, automatic updates are avoided, and the version is written in the commit message when a `.vpp` file is uploaded. *(0:34:47–0:37:16)*
 
 ### 4.7 Wiki: self-assessment
-- Each member writes in the [[Self‐assesment and experience|Self-assessment and experience]] page how the project is going for them, with dated entries, keeping it short and easy to read for Ismael. *(0:38:45–0:42:56)*
+- Each member writes in the [[Self-assessment and experience|Self‐assesment and experience]] page how the project is going for them, with dated entries, keeping it short and easy to read for Ismael. *(0:38:45–0:42:56)*
 
 ### 4.8 Rodrigo's branch
 - When renaming his analysis file from the GitHub website, Rodrigo created a new branch with the default name (`RodrigoMunozMartin-patch-1`) instead of a branch with the agreed format. The team decided to open the pull request from that branch, record the mistake in the error log, and, next time, create the branch with the correct name first and ask the team when in doubt. Branches are not deleted. *(0:42:56–0:54:02)*
