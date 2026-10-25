@@ -1,1 +1,105 @@
-Compulsory according to the instructions; one per person
+# Self-assessment and experience
+
+Compulsory according to the project wording (page 7): every member writes an individual self-appraisal and a critical reflection on their work in the project. We fill it in **during** the project, at the end of each stage, so that the final reflection is based on what we wrote at each moment, not on what we remember at the end.
+
+**How to fill it in:**
+1. At the end of each stage, put your mood in your column of the table in section 1.
+2. Add a dated row in your own section (section 2) with a short comment: what went well and what was hard. One or two sentences are enough.
+3. At the end of the project, write your final self-appraisal in your section.
+
+**Scale:** 😀 Very good · 🙂 Good · 😐 OK · 🙁 Bad · 😣 Very bad
+
+## 1. How we feel at each stage
+| Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
+|---|---|---|---|---|---|---|---|
+| **It0** – Inception: project plan |  |  |  |  |  |  |  |
+| **It1** – C1 Access and security |  |  |  |  |  |  |  |
+| **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
+| **It3** – C3 Patients |  |  |  |  |  |  |  |
+| **It4** – C4 Clinical orders |  |  |  |  |  |  |  |
+| **It5** – C5 Appointment planning |  |  |  |  |  |  |  |
+| **It6** – C6 Patient portal (part 1) |  |  |  |  |  |  |  |
+| **It7** – C7 Execution and reports |  |  |  |  |  |  |  |
+| **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
+| **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
+| **It10** – C9 Statistics |  |  |  |  |  |  |  |
+| **It11** – Transition: final delivery |  |  |  |  |  |  |  |
+
+## 2. Comments and final self-appraisal
+
+### Ignacio Romero Torres (Coordinator · Requirements)
+| Date | Stage | Mood | Comment |
+|---|---|---|---|
+| | | | |
+
+**Final self-appraisal** *(at the end of the project)*
+- **My contribution:** 
+- **What I did well:** 
+- **What I would improve:** 
+- **How I used the AI agent:** 
+
+### David Calzado Olmo (Requirements · Minutes)
+| Date | Stage | Mood | Comment |
+|---|---|---|---|
+| | | | |
+
+**Final self-appraisal** *(at the end of the project)*
+- **My contribution:** 
+- **What I did well:** 
+- **What I would improve:** 
+- **How I used the AI agent:** 
+
+### Rodrigo Muñoz Martín (Analysis)
+| Date | Stage | Mood | Comment |
+|---|---|---|---|
+| | | | |
+
+**Final self-appraisal** *(at the end of the project)*
+- **My contribution:** 
+- **What I did well:** 
+- **What I would improve:** 
+- **How I used the AI agent:** 
+
+### Marcos Loro Carrasco (Design)
+| Date | Stage | Mood | Comment |
+|---|---|---|---|
+| | | | |
+
+**Final self-appraisal** *(at the end of the project)*
+- **My contribution:** 
+- **What I did well:** 
+- **What I would improve:** 
+- **How I used the AI agent:** 
+
+### Denis-Alexandru Ionescu Telibasa (Design)
+| Date | Stage | Mood | Comment |
+|---|---|---|---|
+| | | | |
+
+**Final self-appraisal** *(at the end of the project)*
+- **My contribution:** 
+- **What I did well:** 
+- **What I would improve:** 
+- **How I used the AI agent:** 
+
+### Javier Villanueva Crespo (Implementation)
+| Date | Stage | Mood | Comment |
+|---|---|---|---|
+| | | | |
+
+**Final self-appraisal** *(at the end of the project)*
+- **My contribution:** 
+- **What I did well:** 
+- **What I would improve:** 
+- **How I used the AI agent:** 
+
+### Adam Gouram (Testing)
+| Date | Stage | Mood | Comment |
+|---|---|---|---|
+| | | | |
+
+**Final self-appraisal** *(at the end of the project)*
+- **My contribution:** 
+- **What I did well:** 
+- **What I would improve:** 
+- **How I used the AI agent:**
