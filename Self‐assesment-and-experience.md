@@ -16,7 +16,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ## 1. How we feel at each stage
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
-| **It0** – Inception: project plan |  |  |  |  |  |  |  |
+| **It0** – Inception: project plan |  | 😫 |  |  |  |  |  |
 | **It1** – C1 Access and security |  |  |  |  |  |  |  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
