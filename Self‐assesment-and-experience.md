@@ -3,11 +3,15 @@
 Compulsory according to the project wording (page 7): every member writes an individual self-appraisal and a critical reflection on their work in the project. We fill it in **during** the project, at the end of each stage, so that the final reflection is based on what we wrote at each moment, not on what we remember at the end.
 
 **How to fill it in:**
-1. At the end of each stage, put your mood in your column of the table in section 1.
+1. At the end of each stage, write how you feel in your column of the table in section 1 (emoji and word, for example "😰 Anxious").
 2. Add a dated row in your own section (section 2) with a short comment: what went well and what was hard. One or two sentences are enough.
 3. At the end of the project, write your final self-appraisal in your section.
 
-**Scale:** 😀 Very good · 🙂 Good · 😐 OK · 🙁 Bad · 😣 Very bad
+**How we may feel about the project** (choose one or two):
+
+| Positive | Neutral | Negative |
+|---|---|---|
+| 🤩 Motivated · 😎 Confident · 😌 Calm · 💪 Proud | 😐 Indifferent · 🤔 Unsure | 😕 Confused · 😰 Anxious · 😤 Frustrated · 😫 Overwhelmed · 😴 Unmotivated |
 
 ## 1. How we feel at each stage
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
@@ -28,7 +32,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ## 2. Comments and final self-appraisal
 
 ### Ignacio Romero Torres (Coordinator · Requirements)
-| Date | Stage | Mood | Comment |
+| Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | | | | |
 
@@ -39,7 +43,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **How I used the AI agent:** 
 
 ### David Calzado Olmo (Requirements · Minutes)
-| Date | Stage | Mood | Comment |
+| Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | | | | |
 
@@ -50,7 +54,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **How I used the AI agent:** 
 
 ### Rodrigo Muñoz Martín (Analysis)
-| Date | Stage | Mood | Comment |
+| Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | | | | |
 
@@ -61,7 +65,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **How I used the AI agent:** 
 
 ### Marcos Loro Carrasco (Design)
-| Date | Stage | Mood | Comment |
+| Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | | | | |
 
@@ -72,7 +76,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **How I used the AI agent:** 
 
 ### Denis-Alexandru Ionescu Telibasa (Design)
-| Date | Stage | Mood | Comment |
+| Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | | | | |
 
@@ -83,7 +87,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **How I used the AI agent:** 
 
 ### Javier Villanueva Crespo (Implementation)
-| Date | Stage | Mood | Comment |
+| Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | | | | |
 
@@ -94,7 +98,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **How I used the AI agent:** 
 
 ### Adam Gouram (Testing)
-| Date | Stage | Mood | Comment |
+| Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | | | | |
 
