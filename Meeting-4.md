@@ -48,7 +48,7 @@
 |---|---|---|
 | Email Ismael about client and server sub-issues ([#27](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/27)) | Ignacio | ✔ Answered on 21 October |
 | Create the C1 issue with its use case and client/server sub-issues ([#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8)) | Ignacio | ✔ Done |
-| Share and link the spreadsheets (part of [#20](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/20)) | Ignacio | ⏳ The estimate is on the wiki; the spreadsheet link is still missing *(0:00:01)* |
+| Share and link the spreadsheets (part of [#20](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/20)) | Ignacio | ✔ Done: the estimate is on the wiki and the spreadsheet link was shared *(0:00:01)* |
 | Check the FR priorities ([#28](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/28)) | Ignacio, David | ✔ Done on 22 October |
 | Add D-010 to D-015 to DECISIONS.md ([#29](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/29)) | David | ⏳ Draft reviewed in this meeting |
 
@@ -99,14 +99,14 @@ The issues of the action items of Meetings 1 to 3 were created on 24 October (#2
 ## 5. Action items
 | Who | What | When | Issue |
 |---|---|---|---|
-| Ignacio | Link the estimate spreadsheet from the Planification page | Before the 13 November delivery | |
+| Ignacio | Link the estimate spreadsheet from the Planification page | Before the 13 November delivery | ✔ Done |
 | Ignacio | Move one of the three iterations ending on 4 November to a later date | Next update of the plan | |
 | Ignacio | Ask Ismael about the level of detail of the estimate and whether the `common` module is accepted | Next class | [#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34) |
 | Ignacio | Assign the C1 issues to the team | 25 October | |
 | Marcos, Denis | Design of the C1 use cases | Milestone 1 | |
 | Javier | Implementation of the C1 use cases, after the design | Milestone 1 | |
 | Adam (Ignacio while Adam has no laptop) | Testing of the C1 use cases, after the implementation | Milestone 1 | |
-| David | Update DECISIONS.md with D-010 to D-016 and the changes of this meeting | After this meeting | [#29](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/29) |
+| David | Update DECISIONS.md with D-010 to D-017 and the changes of this meeting | After this meeting | [#29](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/29) ✔ (PR [#37](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/37)) |
 | David | Add a table to the Self-assessment page | After this meeting | [#36](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/36) ✔ |
 | To be assigned | Add the `common` module to the Maven structure (D-016) | After Ismael's answer | [#35](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/35) |
 | Whole team | Write down the hours worked until the next milestone and send them to David | Ongoing | |
