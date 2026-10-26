@@ -1,6 +1,6 @@
 # Traceability and releases
 
-> **Status:** draft. The planned versions follow the versioning rules proposed in D-014 and will be confirmed with the release calendar in [[Meeting 4]]. Dates are filled in when the plan is approved.
+> **Status:** approved in [[Meeting 4]] (25/10/2026). The versions follow D-014, and the dates are those of the [[Planification]].
 
 This page links each iteration with its component, its use cases, the versions it releases, and the diagrams, issues, pull requests and tags that implement it.
 
@@ -8,7 +8,7 @@ This page links each iteration with its component, its use cases, the versions i
 - **Modules `server` and `client`:** each one has its own version in its `pom.xml`. It starts at **1.0.0** with its first use case, **MINOR** goes up with each new use case and **PATCH** with each fix. While a version is being developed it carries `-SNAPSHOT`.
 - **Product** (parent pom): `0.x.0-SNAPSHOT` while an iteration is being developed. At the end of each iteration it goes through `release/0.x.0` and is tagged **`v0.x.0`** on `main`. The final delivery is **`v1.0.0`**.
 
-The module versions below assume that every use case changes both the server and the client. If a use case only changes one of them, only that module goes up.
+The `server` and `client` versions are independent (D-014): if a use case only changes one of them, only that module goes up. The module versions below are the planned ones, and the real ones are written when each iteration ends.
 
 ## Release calendar and traceability
 | Iteration | Phase | Component | Use cases | Product | server | client | Planned date | Issues | Diagrams | Release (tag) |

@@ -10,10 +10,11 @@ This wiki is the reading guide of the project: every plan, record and decision i
 ## Where we are
 | | |
 |---|---|
-| **Current phase** | Inception – Iteration 0 (project plan) |
+| **Current phase** | Elaboration – Iteration 1 (C1 Access and security), until 28 October 2026 |
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
 | **Latest meeting** | [[Meeting 4]] – 25 October 2026 |
+| **Next meeting** | [[Meeting 5]] – 28 October 2026 |
 
 ## Reading guide
 | Page | What you will find |
@@ -25,7 +26,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Traceability and releases]] | Release calendar: versions of each iteration, with their issues, diagrams and tags |
 | [[Decisions]] | Link to DECISIONS.md: why the project is the way it is |
 | [[Errors and lessons learned]] | Every mistake we made, how we found it and how we corrected it |
-| [[Self-assessment and experience\|Self‐assesment and experience]] | Self-assessment of each member, at the end of the project |
+| [[Self-assessment and experience\|Self‐assesment and experience]] | How each member feels at each stage, and their final self-assessment |
 
 **New here?** Start with *Requirements and Use Cases*, then *Planification*, and then the latest meeting.
 

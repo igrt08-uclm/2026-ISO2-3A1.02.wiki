@@ -3,3 +3,24 @@
 All the project's decisions are logged in **[DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md)**, in the root of the repository.
 
 It records requirements, analysis, design and architecture decisions, assumptions, changes to the plan, and the AI tools and models we use. There is one entry per decision, written when the decision is taken and linked to the meeting minutes where it was agreed. It is also the context we give to the AI agent, so that it does not make architectural decisions for us.
+
+## Index
+| # | Decision | In short |
+|---|---|---|
+| D-001 | Branch protection and pull request rules | `main` and `develop` are protected; every pull request needs the approval of someone other than its author. |
+| D-002 | Functional requirements | 21 requirements from the specification, plus login (FR22). |
+| D-003 | Exam catalogue | It is not a separate requirement: it is part of FR17 and is loaded as seed data. |
+| D-004 | Actor inheritance | *Physician* inherits from *Patient*, and a general *User* actor holds the login. |
+| D-005 | Use case priorities | Priorities 1 to 4 for the use cases (updated by D-013). |
+| D-006 | AI tool | We use GitHub Copilot. |
+| D-007 | Iteration N = priority N | Replaced by D-012. |
+| D-008 | AI-generated diagrams | They are only proposals: the team reviews and decides. |
+| D-009 | Login scope | The login checks the credentials against the external SSO; *Recover password* is an extension; no sign-up. |
+| D-010 | Tasks as issues | Every task assigned in a meeting is a GitHub issue. |
+| D-011 | Planning rules | The whole team plans, and nothing is modelled before the plan. |
+| D-012 | Iterations | As a rule, one component per iteration (9 components). |
+| D-013 | Development order | The order follows the dependencies, not only the priority. |
+| D-014 | Versioning | Product version in the parent pom (tag `vx.y.z` on `main`); independent `server` and `client` versions. |
+| D-015 | Client and server | One sub-issue, branch and pull request each; the server part first. |
+| D-016 | Maven structure | Parent pom, `server`, `client` and `common` modules; simulated communication and hospital systems. |
+| D-017 | Visual Paradigm | Everybody uses version 18.1. |

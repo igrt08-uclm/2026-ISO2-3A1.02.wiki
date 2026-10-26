@@ -57,27 +57,27 @@ First meeting of the project: there were no previous decisions or action items t
 - **Decision (D-001):** a PR must be approved by someone other than its author. *(0:15:50–0:16:31)*
 
 ### 4.3 Functional requirements
-- **Decision (D-002):** Denis's table (21 requirements from the specification made on his own before meeting + RF22 Login) is the base. Ignacio's earlier list of 14 was only a draft. *(0:06:11–0:08:28, 0:18:34–0:19:57)*
+- **Decision (D-002):** Denis's table (21 requirements from the specification made on his own before meeting + FR22 Login) is the base. Ignacio's earlier list of 14 was only a draft. *(0:06:11–0:08:28, 0:18:34–0:19:57)*
 - Denis also proposed a pre-appointment form where patients describe their problem, to avoid fake appointments. It was not added to the table. *(0:07:28)*
 - **Decision (D-004):** the physician can do everything a patient can → modelled as **actor inheritance** in the use case diagram. Patient use cases go before physician use cases. *(0:37:54–0:39:05)*
-- **Decision (D-003):** the exam catalogue is not a separate functional requirement, because functional requirements are the bullet points under each user role. It is covered by "test types" in RF17 and will be preloaded in the system as seed data. *(1:19:16–1:21:12)*
-- An accidental RF23 row was removed from the table. *(1:27:01–1:28:15)*
+- **Decision (D-003):** the exam catalogue is not a separate functional requirement, because functional requirements are the bullet points under each user role. It is covered by "test types" in FR17 and will be preloaded in the system as seed data. *(1:19:16–1:21:12)*
+- An accidental FR23 row was removed from the table. *(1:27:01–1:28:15)*
 
 ### 4.4 Use case priorities (lower number = higher priority)
 **Decision (D-005).** Criterion: build the base first, then the functions that depend on it. *(0:23:18–1:11:09)*
-- **Priority 1:** RF17 System parameters · RF18 Roles and permissions · RF19 Audit · RF20 Integrations with hospital systems · RF22 Login
-- **Priority 2:** RF01 Patient appointments · RF04 Incidents and surveys · RF12 Patients · RF13 Appointment schedule · RF15 Waitlists and triage
-- **Priority 3:** RF02 Notifications · RF03 Procedure history · RF05 Follow-up information · RF06 Order procedure · RF07 Periodic follow-ups · RF08 Order tracking · RF09 Diagnostic reports · RF10 Procedure execution · RF14 Daily schedule and worklists
-- **Priority 4:** RF11 Physician metrics · RF16 Operational reports · RF21 Global statistics
+- **Priority 1:** FR17 System parameters · FR18 Roles and permissions · FR19 Audit · FR20 Integrations with hospital systems · FR22 Login
+- **Priority 2:** FR01 Patient appointments · FR04 Incidents and surveys · FR12 Patients · FR13 Appointment schedule · FR15 Waitlists and triage
+- **Priority 3:** FR02 Notifications · FR03 Procedure history · FR05 Follow-up information · FR06 Order procedure · FR07 Periodic follow-ups · FR08 Order tracking · FR09 Diagnostic reports · FR10 Procedure execution · FR14 Daily schedule and worklists
+- **Priority 4:** FR11 Physician metrics · FR16 Operational reports · FR21 Global statistics
 
 Reasons discussed:
-- Admissions staff allocate the slots (RF13). Patients book a free slot or request a reschedule (RF01), and admissions staff carry it out. *(0:29:05–0:34:25)*
+- Admissions staff allocate the slots (FR13). Patients book a free slot or request a reschedule (FR01), and admissions staff carry it out. *(0:29:05–0:34:25)*
 - System administrator use cases go first, because they define how the rest of the system works. *(0:39:33–0:41:48)*
-- Notifications (RF02) go to priority 3 because the system can work without them. *(0:49:12)*
-- Patient management (RF12) is priority 2: there must be data in the system before admissions staff can manage it. *(0:53:13–0:56:20)*
-- Triage (RF15) is priority 2 because it decides which patients go first when a slot opens. *(1:00:42–1:01:45)*
-- RF20 is priority 1 because the SSO integration is needed for the login (RF22). *(1:01:45–1:03:45)*
-- RF05 and RF07 have the same priority, because RF05 shows the follow-ups that RF07 creates. *(1:07:13–1:09:06)*
+- Notifications (FR02) go to priority 3 because the system can work without them. *(0:49:12)*
+- Patient management (FR12) is priority 2: there must be data in the system before admissions staff can manage it. *(0:53:13–0:56:20)*
+- Triage (FR15) is priority 2 because it decides which patients go first when a slot opens. *(1:00:42–1:01:45)*
+- FR20 is priority 1 because the SSO integration is needed for the login (FR22). *(1:01:45–1:03:45)*
+- FR05 and FR07 have the same priority, because FR05 shows the follow-ups that FR07 creates. *(1:07:13–1:09:06)*
 - Statistics and reports only read existing data, so they go last. *(0:51:06, 1:00:06)*
 
 ### 4.5 Planning and AI
