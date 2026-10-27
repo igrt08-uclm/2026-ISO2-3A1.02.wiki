@@ -1,24 +1,28 @@
 # Effort Estimation (as of 27th October)
 
+This page is the effort estimation of the project plan (Iteration 0). The first table shows, for each iteration, its phase, its component, the hours estimated for each RADIT discipline (Requirements, Analysis, Design, Implementation, Testing) with AI, the total hours with and without AI, the days and the cost. The tables below show the estimate of each use case of each component, with and without AI. Iteration 0 and the final iteration (Transition) have the fixed costs of the assignment (1,000 € and 2,000 €). The dates and versions of each iteration are on the [[Traceability and releases]] page.
+
 **Note:** Cells marked with "NaN" are blank in Excel/Google Spreadsheets. Cells marked with "Unnamed [0-9]+" are part of merged cells in Excel/Google Spreadsheets. These anomalities are result of converting the .xlsx file into a markdown file.
 The cost assumed is 25€/h.
 
 ## Whole_project
-| It | Phase | Component | R | A | D | I | T | Hours | Days | Cost (€) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 | Inception | - | - | - | - | - | - | - | 5 | 1000.0 |
-| 1 | Elaboration | 1 | 5 | 5 | 6 | 4.5 | 1.5 | 22 | 1 | 550.0 |
-| 2 | Elaboration | 2 | 5.5 | 4.5 | 5 | 2.5 | 3 | 20.5 | 1 | 512.5 |
-| 3 | Construction | 3 | 4.6 | 3.9 | 5.1 | 2.2 | 3.4 | 19.2 | 1 | 480.0 |
-| 4 | Construction | 4 | 4.6 | 4.2 | 5.4 | 4 | 2 | 20.2 | 1 | 505.0 |
-| 5 | Construction | 5 | 8.1 | 6.8 | 6.8 | 4.7 | 6.2 | 32.6 | 1 | 815.0 |
-| 6 | Construction | 6 | 6.5 | 5.1 | 4.4 | 3.2 | 3.8 | 23 | 1 | 575.0 |
-| 7 | Construction | 7 | 5.6 | 4.1 | 4.4 | 4.8 | 3.2 | 22.1 | 1 | 552.5 |
-| 8 | Construction | 3 & 6 | 6.6 | 5.9 | 7.1 | 4.9 | 5.8 | 30.3 | 1 | 757.5 |
-| 9 | Construction | 4 & 8 | 4.9 | 5.5 | 5.2 | 4.4 | 3.8 | 23.8 | 1 | 595.0 |
-| 10 | Construction | 9 | 8.5 | 6.8 | 7.1 | 6.9 | 7.4 | 36.7 | 1 | 917.5 |
-| 11 | Transition | - | - | - | - | - | - | - | 14 | 2000.0 |
-| NaN | Total | NaN | NaN | NaN | NaN | NaN | NaN | 250.4 | 29 | 9260.0 |
+| It | Phase | Component | R | A | D | I | T | Hours with AI | Hours without AI | Days | Cost with AI (€) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0 | Inception | - | - | - | - | - | - | - | - | 5 | 1000.0 |
+| 1 | Elaboration | 1 | 5 | 5 | 6 | 4.5 | 1.5 | 22 | 28.5 | 1 | 550.0 |
+| 2 | Elaboration | 2 | 5.5 | 4.5 | 5 | 2.5 | 3 | 20.5 | 29.5 | 1 | 512.5 |
+| 3 | Construction | 3 | 4.6 | 3.9 | 5.1 | 2.2 | 3.4 | 19.2 | 25.5 | 1 | 480.0 |
+| 4 | Construction | 4 | 4.6 | 4.2 | 5.4 | 4 | 2 | 20.2 | 25 | 1 | 505.0 |
+| 5 | Construction | 5 | 8.1 | 6.8 | 6.8 | 4.7 | 6.2 | 32.6 | 44.2 | 1 | 815.0 |
+| 6 | Construction | 6 | 6.5 | 5.1 | 4.4 | 3.2 | 3.8 | 23 | 32 | 1 | 575.0 |
+| 7 | Construction | 7 | 5.6 | 4.1 | 4.4 | 4.8 | 3.2 | 22.1 | 29.3 | 1 | 552.5 |
+| 8 | Construction | 3 & 6 | 6.6 | 5.9 | 7.1 | 4.9 | 5.8 | 30.3 | 41.4 | 1 | 757.5 |
+| 9 | Construction | 4 & 8 | 4.9 | 5.5 | 5.2 | 4.4 | 3.8 | 23.8 | 29.1 | 1 | 595.0 |
+| 10 | Construction | 9 | 8.5 | 6.8 | 7.1 | 6.9 | 7.4 | 36.7 | 45.3 | 1 | 917.5 |
+| 11 | Transition | - | - | - | - | - | - | - | - | 14 | 2000.0 |
+| NaN | Total | NaN | NaN | NaN | NaN | NaN | NaN | 250.4 | 329.8 | 29 | 9260.0 |
+
+**Total without AI:** 329.8 hours, that is, 8,245 € plus the fixed 3,000 € of Iterations 0 and 11 (11,245 € in total, compared with 9,260 € with AI). Using AI saves 79.4 hours (24 %).
 
 ## Component_1
 | With AI | Unnamed: 1 | Unnamed: 2 | Unnamed: 3 | Unnamed: 4 | Unnamed: 5 | Without AI | Unnamed: 7 | Unnamed: 8 | Unnamed: 9 | Unnamed: 10 | Unnamed: 11 |

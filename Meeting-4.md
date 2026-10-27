@@ -59,7 +59,7 @@ The issues of the action items of Meetings 1 to 3 were created on 24 October (#2
 ### 4.1 The plan (Iteration 0)
 - Ignacio presented the finished plan: RADIT estimate for the whole project, and the estimate of C1 with and without AI, on the [[Planification]] page. The spreadsheet still has to be linked. *(0:00:01–0:00:35)*
 - The [[Traceability and releases]] page shows the date of each iteration. The components are planned to be finished by 9 December, which leaves a margin until the final delivery on 15 December. *(0:00:35)*
-- Three iterations end on 4 November because that week has no classes. Ignacio will move one of them to a later date. *(0:00:35–0:04:11)*
+- Iterations 2, 3 and 4 end on 4 November on purpose: that week has no classes (Santa Tecla), so the team has more free time to work before the mid-term exams. *(0:00:35–0:04:11)*
 - Some iterations mix use cases of different components because of their dependencies: C6 is split into two iterations of two use cases each, as Javier suggested in Meeting 3; Iteration 8 includes the second part of C6 and the discharge of C3 (FR12); Iteration 9 combines FR02 (C8) with FR08 (C4). *(0:07:26–0:10:05)*
 - The cost of the final iteration (ItN) is the fixed 2,000 € of the assignment. *(0:11:28)*
 - The issues are created; a "blocked" issue should not be worked on until the issues that block it are closed, and the milestones match the dates of the plan. *(0:04:11–0:07:26)*
@@ -100,7 +100,6 @@ The issues of the action items of Meetings 1 to 3 were created on 24 October (#2
 | Who | What | When | Issue |
 |---|---|---|---|
 | Ignacio | Link the estimate spreadsheet from the Planification page | Before the 13 November delivery | ✔ Done |
-| Ignacio | Move one of the three iterations ending on 4 November to a later date | Next update of the plan | |
 | Ignacio | Ask Ismael about the level of detail of the estimate and whether the `common` module is accepted | Next class | [#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34) |
 | Ignacio | Assign the C1 issues to the team | 25 October | |
 | Marcos, Denis | Design of the C1 use cases | Milestone 1 | |
