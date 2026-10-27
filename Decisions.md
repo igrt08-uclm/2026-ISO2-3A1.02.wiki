@@ -24,3 +24,4 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-015 | Client and server | One sub-issue, branch and pull request each; the server part first. |
 | D-016 | Maven structure | Parent pom, `server`, `client` and `common` modules; simulated communication and hospital systems. |
 | D-017 | Visual Paradigm | Everybody uses version 18.1. |
+| D-018 | Issues in advance | The issues of a component can be created before the previous one is finished (updates D-015). |
