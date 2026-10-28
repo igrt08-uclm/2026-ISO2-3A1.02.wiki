@@ -16,7 +16,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ## 1. How we feel at each stage
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
-| **It0** – Inception: project plan |  | 😫 Overwhelmed |  |  |  |  |  |
+| **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed |  |  |  |  |  |
 | **It1** – C1 Access and security |  |  |  |  |  |  |  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
@@ -34,7 +34,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ### Ignacio Romero Torres (Coordinator · Requirements)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
-| | | | |
+| 28/10/2026 | It0 - Inception | 😤 Frustrated | Being the coordinator seems to be difficult because everybody has a lot of questions; there are a lot of decisions to be made and it is not easy to do things one way and not know if it will turn out well. The part of creating issues for UCs and Components is also tiring. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
