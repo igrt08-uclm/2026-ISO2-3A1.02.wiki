@@ -15,9 +15,13 @@ We record here the main mistakes we make in the project: when they happened, how
 | E-07 | Work was committed directly on `main` (PRs #2 and #3), against Git Flow. | 18 Oct | Team | Nothing is committed on `main`: only tagged releases are merged into it. | ❌ |
 | E-08 | A branch was created with the default name of the GitHub website (`RodrigoMunozMartin-patch-1`), without an issue, and merged with that name (#32). | 25 Oct | Team, during [[Meeting 4]] | Before editing, create the issue and a branch with the agreed name (D-015) from it; ask the team when in doubt. Branches are not deleted. | ✔ [[Meeting 4]] |
 | E-09 | A Visual Paradigm file was saved with a newer version (18.1), so other members could not open it. | 25 Oct | Team, during [[Meeting 4]] | Everybody uses Visual Paradigm 18.1, without automatic updates, and the version is written in the commit message (D-017). | ⏳ |
+| E-10 | C1 did not end on the date of Milestone 1 (28 Oct): the implementation and testing were still pending. | 28 Oct | Team, during [[Meeting 5]] | The milestones are orientative: the date of Milestone 1 is moved when C1 ends and the change is recorded [#57](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/57). Meanwhile, the requirements and analysis of the next components start in parallel. | ⏳ |
+| E-11 | Branches named only `release` and `hotfix` block the Git Flow branches `release/x.y.z` and `hotfix/x.y.z`, because Git cannot have a branch with the same name as a folder of branches. | 28 Oct | David, during [[Meeting 5]] | Rename or remove the two branches before the first release [#53](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/53). | ❌ |
+| E-12 | GitHub Copilot created milestones 3–7 and a pull request (#51) without being asked to, and the project context file made with it contained wrong information (for example, a `common` module that does not exist yet). | 28 Oct | Ignacio and David, during [[Meeting 5]] | The milestones and the PR were reviewed and kept. Everything GitHub Copilot produces is reviewed before it is used (D-008), and the context file is corrected [#55](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/55). | ⏳ |
 
 ## Lessons learned
 - **Plan first, model later.** Diagrams and analysis come after the planning is approved, one iteration at a time.
 - **Every agreement becomes an issue.** If a task is not an issue, it cannot be followed or measured.
 - **Publish the agenda before the meeting** and review the previous action items at the start.
 - **Record the hours from the first day.** Without real hours we cannot compare them with the estimate.
+- **Review what the AI produces before using it.** GitHub Copilot can act on the repository and make mistakes: the agent suggests, the team decides.

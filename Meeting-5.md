@@ -46,7 +46,7 @@
 | Action item | Who | Status at this meeting |
 |---|---|---|
 | Link the estimate spreadsheet from the Planification page | Ignacio | ✔ Done |
-| Ask Ismael about the level of detail of the estimate and the `common` module ([#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34)) | Ignacio | ⏳ Not asked yet; agreed to ask anyway (see 4.7) |
+| Ask Ismael about the level of detail of the estimate and the `common` module ([#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34)) | Ignacio | ⏳ Email sent; waiting for the answer (see 4.7) |
 | Assign the C1 issues to the team | Ignacio | ✔ Done |
 | Design of the C1 use cases | Marcos, Denis | ✔ Client ([#48](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/48), Marcos) and server ([#49](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/49), Denis) merged |
 | Implementation of the C1 use cases | Javier | ⏳ Started |
@@ -75,18 +75,18 @@
 - Marcos asked how the client interfaces communicate with the server. Ignacio answered that the interfaces between the client presentation and the server go in the `common` module (D-016). *(0:12:32–0:13:46)*
 - In the client diagram, one class is too small to show its name; it is corrected with a pull request. *(0:13:52–0:14:32)*
 
-### 4.4 Tools for the AI agents
-- Ignacio showed a command-line coding agent and the GitHub CLI (`gh`), which agents can use to manage the repository and the wiki. *(0:17:16–0:20:03)*
+### 4.4 GitHub CLI
+- Ignacio showed the GitHub CLI (`gh`), which the team uses, together with GitHub Copilot, to manage the issues, the pull requests and the wiki from the command line. *(0:17:16–0:20:03)*
 
 ### 4.5 Plan, templates, milestones and branches
 - The total without AI and the introduction are on the Planification page. *(0:20:45–0:21:35)*
 - PR #51 (issue templates): David reviewed it; it only has small changes and can be approved. *(0:21:35–0:22:49)*
-- Milestones 3 to 7 were created by Ignacio's AI agent from the dates he gave it, together with PR #51, without Ignacio having asked it to change the repository. They are correct and are kept. *(0:22:49–0:23:16)*
+- Milestones 3 to 7 and PR #51 were created by GitHub Copilot from the dates Ignacio gave it, without Ignacio having asked it to change the repository. They are correct and are kept. *(0:22:49–0:23:16)*
 - Branches: the branches named only `release` and `hotfix` prevent creating `release/x.y.z` and `hotfix/x.y.z` branches, because Git cannot have a branch with the same name as a folder of branches (the same happened with `feature`). Ignacio will solve it. *(0:23:16–0:24:54)*
 
 ### 4.6 Decisions
 - **D-018** (issues of a component created in advance) is approved: it is how the issues of C2 and C3 were created. *(0:25:45–0:26:55)*
-- The decisions proposed by Ignacio's AI agent were reviewed with David's review. Approved, to be added to DECISIONS.md: *(0:26:55–0:27:53, 0:45:28–0:46:05)*
+- The decisions proposed with GitHub Copilot were reviewed one by one, following David's review. Approved, to be added to DECISIONS.md: *(0:26:55–0:27:53, 0:45:28–0:46:05)*
   - The effort estimate is kept only in the component issue (and in the plan), not in the use case issues.
   - One milestone per delivery date (a milestone can cover several iterations).
   - Order of the module versions within an iteration: a use case that depends on another one of the same iteration takes the higher version; otherwise the order is free.
@@ -98,11 +98,11 @@
 - The other proposals (integration modes, configuration changes not retroactive, details of the orders) are decided when their iteration starts, and the ones that are only conventions or tool settings are not added. *(0:45:28–0:46:05)*
 
 ### 4.7 Questions to Ismael and the `common` module
-- David reminded the team of #34 and #35. Agreed: Ignacio asks Ismael anyway; if the answer is that it is the team's decision, the team decides. *(0:47:26–0:49:21)*
+- David reminded the team of #34 and #35. Agreed: Ignacio asks Ismael anyway; if the answer is that it is the team's decision, the team decides. Ignacio has already emailed him, and the answer is pending. *(0:47:26–0:49:21)*
 
 ### 4.8 Context file for the AI agents (AGENTS.md)
-- Ignacio showed the project context file he made with his agent. Marcos proposed calling it `AGENTS.md` and placing it in the root of the repository, because agents read it automatically, and it also shows Ismael how the team uses AI. Javier and Rodrigo agreed, and Javier proposed adding instructions, such as reading the context first and asking for permission. *(0:28:02–0:31:59)*
-- David pointed out that the file has errors (for example, the `common` module does not exist yet) and that it is better to split it into a short file with the rules and another one with the context, so that the agent does not get lost. Javier proposed looking at how professional projects organise these files. Ignacio passes the file to David to review it. *(0:32:06–0:33:40)*
+- Ignacio showed the project context file he made with GitHub Copilot. Marcos proposed calling it `AGENTS.md` and placing it in the root of the repository, because agents read it automatically, and it also shows Ismael how the team uses AI. Javier and Rodrigo agreed, and Javier proposed adding instructions for GitHub Copilot, such as reading the context first and asking for permission. *(0:28:02–0:31:59)*
+- David pointed out that the file has errors (for example, the `common` module does not exist yet) and that it is better to split it into a short file with the rules and another one with the context, so that GitHub Copilot does not get lost. Javier proposed looking at how professional projects organise these files. Ignacio passes the file to David to review it. *(0:32:06–0:33:40)*
 
 ### 4.9 Quality attributes
 - The professor asked the team to choose three quality attributes. Ignacio will read the slides and propose them. *(0:43:28–0:44:21)*
@@ -116,14 +116,14 @@
 |---|---|---|---|
 | Javier | Implementation of the C1 use cases | As soon as possible | [#12](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/12)–[#17](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/17) |
 | Adam | Testing of the C1 use cases | This week | [#12](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/12)–[#17](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/17) |
-| Ignacio | Change the date of Milestone 1 and record it | When C1 ends | |
-| Ignacio | Create the C4 issues | After this meeting | |
-| Ignacio, David | Add the approved decisions to DECISIONS.md | Before Meeting 6 | |
-| Ignacio | Ask Ismael about the estimate and the `common` module | Next class | [#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34) |
-| Ignacio | Solve the `release` and `hotfix` branches | Before the first release | |
-| Ignacio | Propose three quality attributes | Before Meeting 6 | |
-| David | Review the context file for the AI agents and turn it into `AGENTS.md` | Before Meeting 6 | |
-| Marcos | Correct the class that is too small in the client design diagram | Before the C1 implementation ends | |
+| Ignacio | Change the date of Milestone 1 and record it | When C1 ends | [#57](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/57) |
+| Ignacio | Create the C4 issues | After this meeting | (the C4 issues themselves) |
+| Ignacio, David | Add the approved decisions to DECISIONS.md | Before Meeting 6 | [#52](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/52) |
+| Ignacio | Ask Ismael about the estimate and the `common` module (email sent, waiting for the answer) | Next class | [#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34) |
+| Ignacio | Solve the `release` and `hotfix` branches | Before the first release | [#53](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/53) |
+| Ignacio | Propose three quality attributes | Before Meeting 6 | [#54](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/54) |
+| David | Review the project context file for GitHub Copilot and turn it into `AGENTS.md` | Before Meeting 6 | [#55](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/55) |
+| Marcos | Correct the class that is too small in the client design diagram | Before the C1 implementation ends | [#56](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/56) |
 | Whole team | Requirements of C2 | Iteration 2 | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33) |
 | Whole team | Tell Ignacio the hours worked when finishing each phase, and fill in the self-assessment | Ongoing | |
 
@@ -134,6 +134,6 @@
 ## 7. Errors detected
 - C1 did not end on the date of Milestone 1: the implementation and testing are still pending.
 - The branches `release` and `hotfix`, without a version, block the Git Flow branches `release/x.y.z` and `hotfix/x.y.z`.
-- An AI agent created milestones and a pull request in the repository without being asked to, and its context file contained wrong information. Lesson: the agent suggests, the team decides (D-008), and its output is reviewed before using it.
+- GitHub Copilot created milestones and a pull request in the repository without being asked to, and the context file made with it contained wrong information. Lesson: the agent suggests, the team decides (D-008), and its output is reviewed before using it.
 
 **Next meeting:** Sunday, 8 November 2026, 12:00 (Ignacio cannot meet on Wednesday 4 November).
