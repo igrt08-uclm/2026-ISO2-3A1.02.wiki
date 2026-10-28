@@ -25,3 +25,9 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-016 | Maven structure | Parent pom, `server`, `client` and `common` modules; simulated communication and hospital systems. |
 | D-017 | Visual Paradigm | Everybody uses version 18.1. |
 | D-018 | Issues in advance | The issues of a component can be created before the previous one is finished (updates D-015). |
+| D-019 | Effort estimate | Kept in the plan and linked from the component issue (updates D-011). |
+| D-020 | Milestones | One milestone per delivery date; a milestone can cover several iterations. |
+| D-021 | Version order | Within an iteration, a use case that depends on another takes the higher version (updates D-014). |
+| D-022 | No deletion | Records are deactivated or cancelled, never deleted. |
+| D-023 | Data ownership | Each component owns its data; interfaces of later components are simulated (extends D-016). |
+| D-024 | Patient discharge | Discharging a patient deactivates the record and cancels their appointments. |

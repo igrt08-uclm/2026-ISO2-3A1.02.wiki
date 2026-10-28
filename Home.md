@@ -33,7 +33,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 ## In the repository
 - [DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md): log of the project decisions
 - [Issues](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues): one per use case and per task assigned in a meeting
-- [Milestones](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/milestones): one per iteration, with its version and due date
+- [Milestones](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/milestones): one per delivery date, covering one or more iterations (D-020)
 - [Project board](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/projects): progress of every issue
 - Branches follow Git Flow: `main` only receives tagged releases, and the work is done on `develop` through feature branches and pull requests
 
