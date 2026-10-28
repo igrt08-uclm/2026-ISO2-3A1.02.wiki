@@ -16,7 +16,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ## 1. How we feel at each stage
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
-| **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed |  |  |  |  |😐 Indifferen |
+| **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious |  |  |  |😐 Indifferen |
 | **It1** – C1 Access and security |  |  |  |  |  |  |  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
@@ -56,7 +56,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ### Rodrigo Muñoz Martín (Analysis)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
-| | | | |
+| 28/10/2026 | Analysis | 😰 Anxious | I feel anxious because there are several things which I have never dealt with before. I think it is because I am a bit afraid and lost. But I also think things will change along the way. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
