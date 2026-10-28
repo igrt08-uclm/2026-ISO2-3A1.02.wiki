@@ -123,7 +123,7 @@
 | Ignacio | Solve the `release` and `hotfix` branches | Before the first release | [#53](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/53) |
 | Ignacio | Propose three quality attributes | Before Meeting 6 | [#54](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/54) |
 | David | Review the project context file for GitHub Copilot and turn it into `AGENTS.md` | Before Meeting 6 | [#55](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/55) |
-| Marcos | Correct the class that is too small in the client design diagram | Before the C1 implementation ends | [#56](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/56) |
+| Marcos | Correct the class that is too small in the client design diagram | — | Not needed |
 | Whole team | Requirements of C2 | Iteration 2 | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33) |
 | Whole team | Tell Ignacio the hours worked when finishing each phase, and fill in the self-assessment | Ongoing | |
 
