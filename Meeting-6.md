@@ -1,0 +1,23 @@
+# Meeting 6 – 8 November 2026
+
+| | |
+|---|---|
+| **Date** | Sunday, 8 November 2026 |
+| **Time** | 12:00 |
+| **Place** | Discord, *Meetings* voice channel (recorded with Craig) |
+| **Chair** | Ignacio Romero Torres (coordinator) |
+| **Minutes taken by** | David Calzado Olmo |
+| **Iteration** | Milestone 2 (It2, It3, It4) |
+
+*Draft agenda: it will be completed before the meeting, and the minutes will be added after it.*
+
+## Agenda
+1. **Review of [[Meeting 5]]:** action items, #34 (questions to Ismael), #35 (`common` module), #54 (quality attributes) and #57 (date of Milestone 1).
+2. **End of Iteration 1 (C1):** release v0.1.0 and real versions in [[Traceability and releases]].
+3. **Milestone 2 (4 November):** status of C2, C3 and C4.
+4. **Hours worked** in Iterations 1 to 4, with and without AI.
+5. **Theory Assignment 1 (13 November):** planning report, Software Configuration Management Plan and Software Quality Assurance Plan; who does each part.
+6. **Working with AI agents:** confirm D-025 (Spec-Driven Development) and the rules of `AGENTS.md` (PR #61).
+7. **Pending decisions:** patient identifier (C3), editing and cancelling orders (C4).
+8. **Self-assessment:** Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]].
+9. **Any other business and next meeting.**

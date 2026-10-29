@@ -9,6 +9,7 @@ One page per meeting. Meetings are held on Discord and recorded with the Craig b
 | 3 | Wed 21 Oct 2026 | 11:05 – 12:42 (1 h 37 min) | 7/7 | 11.3 | Components and iterations, issue structure, versions, effort estimate | D-010 to D-015 | [[Meeting 3]] |
 | 4 | Sun 25 Oct 2026 | 12:07 – 13:05 (58 min) | 7/7 | 6.8 | Plan closed, approval of the decisions, Maven structure and communication | D-010 to D-015 approved; D-016, D-017 | [[Meeting 4]] |
 | 5 | Wed 28 Oct 2026 | 11:10 – 12:05 (55 min) | 7/7 | 6.2 | End of Iteration 1, hours, review of the proposed decisions, AGENTS.md | D-018 approved; 6 new decisions approved | [[Meeting 5]] |
+| 6 | Sun 8 Nov 2026 | *(planned)* | | | Milestone 2, Theory Assignment 1, working with AI agents (SDD) | | [[Meeting 6]] |
 
 **Total time in meetings:** 37.8 person-hours (meetings 1–5).
 

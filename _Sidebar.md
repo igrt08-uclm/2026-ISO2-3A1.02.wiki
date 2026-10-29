@@ -18,6 +18,7 @@
 - [[Meeting 3]] · 21 Oct
 - [[Meeting 4]] · 25 Oct
 - [[Meeting 5]] · 28 Oct
+- [[Meeting 6]] · 8 Nov
 
 </details>
 
