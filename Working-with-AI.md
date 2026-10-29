@@ -22,7 +22,7 @@ The AI suggests and the team decides (D-008): it never takes requirements, desig
 
 ## Setting up
 - **GitHub Copilot** in VS Code (Agent mode) reads `AGENTS.md` from the root of the repository automatically.
-- **Another tool:** set it up on your own computer so that it reads `AGENTS.md`, and never commit a file for a specific tool. If the tool needs its own file, add it to `.git/info/exclude`, which is local and is never uploaded.
+- **Other tools** that do not load `AGENTS.md` by default read `CLAUDE.md`, which only imports it (`@AGENTS.md`). The rules are only written in `AGENTS.md`: never add them to another file.
 - Install the GitHub CLI (`gh`) and log in: the agent uses it to read the issues.
 
 ## The cycle, step by step
