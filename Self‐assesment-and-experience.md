@@ -16,7 +16,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ## 1. How we feel at each stage
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
-| **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious |  |  | 😕 Confused |😐 Indifferent |
+| **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure |  | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security |  |  |  |  |  |  |  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
@@ -67,7 +67,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ### Marcos Loro Carrasco (Design)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
-| | | | |
+| 29/10/2026 | It0 – Inception | 🤔 Unsure | I'm not sure about how this project is going to develop over time, as if we accidentally made bad decisions, its going to cause a headache later on |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
