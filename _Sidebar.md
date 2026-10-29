@@ -6,6 +6,7 @@
 - [[Planification]]
 - [[Traceability and releases]]
 - [[Decisions]]
+- [[Working with AI]]
 - [[Errors and lessons learned]]
 - [[Self-assessment and experience|Self‐assesment and experience]]
 

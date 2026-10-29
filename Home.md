@@ -25,6 +25,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Planification]] | Phases, iterations, effort, costs, dates and versions |
 | [[Traceability and releases]] | Release calendar: versions of each iteration, with their issues, diagrams and tags |
 | [[Decisions]] | Link to DECISIONS.md: why the project is the way it is |
+| [[Working with AI]] | How we use the AI agents: Spec-Driven Development, step by step |
 | [[Errors and lessons learned]] | Every mistake we made, how we found it and how we corrected it |
 | [[Self-assessment and experience\|Self‐assesment and experience]] | How each member feels at each stage, and their final self-assessment |
 
