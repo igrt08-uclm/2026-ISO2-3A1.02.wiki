@@ -67,7 +67,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ### Marcos Loro Carrasco (Design)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
-| 29/10/2026 | It0 – Inception | 🤔 Unsure | I'm not sure about how this project is going to develop over time, as if we accidentally made bad decisions, its going to cause a headache later on |
+| 29/10/2026 | It0 – Inception | 🤔 Unsure | I'm not sure about how this project is going to develop over time, as if we accidentally made bad decisions, its going to cause a headache later on. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
