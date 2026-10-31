@@ -89,7 +89,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ### Javier Villanueva Crespo (Implementation)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
-| | | | |
+| 29/10/2026 | It0 – Inception | 😕 Confused | I was new to GitHub and Maven, so at first it was hard to understand how the branches, issues, pull requests and rules fit together. Opening my first pull requests and setting up the rules for working with AI agents helped me to understand the workflow. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
