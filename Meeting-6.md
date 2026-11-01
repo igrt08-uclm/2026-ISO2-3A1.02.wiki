@@ -18,7 +18,7 @@
 4. **Hours worked** in Iterations 1 to 4, with and without AI.
 5. **Theory Assignment 1 (13 November):** planning report, Software Configuration Management Plan and Software Quality Assurance Plan; who does each part.
 6. **Working with AI agents:** confirm D-025 (Spec-Driven Development) and the rules of `AGENTS.md` (PR #61).
-7. **Pending decisions:** patient identifier (C3), editing and cancelling orders (C4).
+7. **Pending decisions:** patient identifier (C3), editing and cancelling orders (C4), and GUI technology: Swing for now (no new dependencies), or another one such as JavaFX.
 8. **Use case diagrams:** the diagrams of C1 and C2 have to be copied into the `.vpp` of `develop` (not replace it, D-017); the diagrams of C3 and C4 are still to be made; and the diagrams and specifications must be linked from [[Requirements and Use Cases]].
 9. **Self-assessment:** Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]].
 10. **Any other business and next meeting.**
