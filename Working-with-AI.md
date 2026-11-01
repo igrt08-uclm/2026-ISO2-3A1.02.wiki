@@ -2,7 +2,7 @@
 
 How the team uses AI agents (GitHub Copilot, D-006) to build the project. The agents follow [AGENTS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/AGENTS.md); this page explains the same way of working to the team.
 
-> **Status:** proposed in PR [#61](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/61) and decision D-025, to be confirmed in [[Meeting 6]].
+> **Status:** in `AGENTS.md` since 29/10/2026 (PR [#61](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/61)); decision D-025 is to be confirmed in [[Meeting 6]].
 
 ## The method: Spec-Driven Development (SDD)
 The AI never writes code on its own. It works from a **specification** (what to build) and a **design** (how), both made by us, and before writing any code it asks its doubts and writes a **plan** that a member approves.

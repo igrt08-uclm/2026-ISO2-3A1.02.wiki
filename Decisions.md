@@ -31,3 +31,4 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-022 | No deletion | Records are deactivated or cancelled, never deleted. |
 | D-023 | Data ownership | Each component owns its data; interfaces of later components are simulated (extends D-016). |
 | D-024 | Patient discharge | Discharging a patient deactivates the record and cancels their appointments. |
+| D-025 | Working with AI | Spec-Driven Development: the agent reads, asks, plans and waits for a yes before coding (to be confirmed in Meeting 6). |
