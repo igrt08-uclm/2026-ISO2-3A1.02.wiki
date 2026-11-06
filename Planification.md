@@ -23,7 +23,7 @@ The estimate is kept in the [effort spreadsheet](https://docs.google.com/spreads
 
 **Total without AI:** 319.3 hours, that is, 7,982.50 € plus the fixed 3,000 € of Iterations 0 and 11 (10,982.50 € in total, compared with 9,080 € with AI). Using AI saves 76.1 hours (24 %).
 
-**Correction:** the plan approved in [[Meeting 4]] gave 250.4 hours and 9,260 €, because the discharge of FR12 was counted in It3 and in It8 (E-15). It is only delivered in It8.
+**Correction:** the plan approved in [[Meeting 4]] gave 250.4 hours and 9,260 €, because the discharge of FR12 was counted in It3 and in It8 (E-15). It is only delivered in It8. This page keeps the estimate approved in Meeting 4. The spreadsheet shows the real hours of Analysis and Design of C1 instead of the estimate (16.5 h in total for C1), and the formula of It3 is still to be corrected there.
 
 | Discipline | With AI | Without AI | Saving |
 |---|---|---|---|

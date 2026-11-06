@@ -32,3 +32,7 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-023 | Data ownership | Each component owns its data; interfaces of later components are simulated (extends D-016). |
 | D-024 | Patient discharge | Discharging a patient deactivates the record and cancels their appointments. |
 | D-025 | Working with AI | Spec-Driven Development: the agent reads, asks, plans and waits for a yes before coding (to be confirmed in Meeting 6). |
+| D-026 | Effect of AI on the plan | Disciplines that AI reduces, estimate in tokens and how the optimism bias is discounted (proposal, PR #81). |
+| D-027 | Client and data | One desktop client and data in memory; mobile, web and DICOM viewers out of scope (proposal, PR #81). |
+| D-028 | Plan totals and recovery | 243.2 h and 9,080 € with AI, and the hours left in five weeks (proposal, PR #81). |
+| D-029 | Critical quality characteristics | Security, Functional suitability and Reliability (proposal, PR #81). |

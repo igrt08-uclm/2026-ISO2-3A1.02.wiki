@@ -27,4 +27,5 @@
 13. **Testing and maintenance:** testing plan, test cases, test reports with Maven (Surefire and JaCoCo), maintenance plan and its reports. They are delivered on 15 December and they are not in the plan yet.
 14. **Distribution of work:** the C1 issues are assigned to all seven members, and the issues of C2 to C4 to nobody. Assign one owner to each sub-issue, and check that each member's work appears under their own name in the commits.
 15. **Quality requirements:** the three attributes of #54 and the non-functional requirements that come from them, in [[Requirements and Use Cases]].
-16. **Any other business and next meeting.**
+16. **Decisions D-026 to D-029:** approve or change PR #81 (effect of AI, scope of the client and persistence, recovery of the delay, critical quality characteristics).
+17. **Any other business and next meeting.**
