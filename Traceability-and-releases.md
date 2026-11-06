@@ -14,10 +14,10 @@ The `server` and `client` versions are independent (D-014): if a use case only c
 | Iteration | Phase | Component | Use cases | Product | server | client | Planned date | Issues | Diagrams | Release (tag) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | It0 | Inception | Project plan | — | — | — | — | 25/10/2026 | [#20](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/20) | — | — |
-| It1 | Elaboration | C1 Access and security | FR22, FR18, FR19 | v0.1.0 | 1.0.0 → 1.2.0 | 1.0.0 → 1.2.0 | 28/10/2026 | [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) | | |
-| It2 | Elaboration | C2 Configuration and integrations | FR17, FR20 | v0.2.0 | 1.3.0 → 1.4.0 | 1.3.0 → 1.4.0 | 04/11/2026 | | | |
-| It3 | Construction | C3 Patients | FR12 (register, modify) | v0.3.0 | 1.5.0 | 1.5.0 | 04/11/2026 | | | |
-| It4 | Construction | C4 Clinical orders | FR06, FR07 | v0.4.0 | 1.6.0 → 1.7.0 | 1.6.0 → 1.7.0 | 04/11/2026 | | | |
+| It1 | Elaboration | C1 Access and security | FR22, FR18, FR19 | v0.1.0 | 1.0.0 → 1.2.0 | 1.0.0 → 1.2.0 | 28/10/2026 | [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp), [design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design) | |
+| It2 | Elaboration | C2 Configuration and integrations | FR17, FR20 | v0.2.0 | 1.3.0 → 1.4.0 | 1.3.0 → 1.4.0 | 04/11/2026 | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
+| It3 | Construction | C3 Patients | FR12 (register, modify) | v0.3.0 | 1.5.0 | 1.5.0 | 04/11/2026 | [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
+| It4 | Construction | C4 Clinical orders | FR06, FR07 | v0.4.0 | 1.6.0 → 1.7.0 | 1.6.0 → 1.7.0 | 04/11/2026 | [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
 | It5 | Construction | C5 Appointment planning | FR13, FR15, FR14 | v0.5.0 | 1.8.0 → 1.10.0 | 1.8.0 → 1.10.0 | 11/11/2026 | | | |
 | It6 | Construction | C6 Patient portal | FR01, FR04 | v0.6.0 | 1.11.0 → 1.12.0 | 1.11.0 → 1.12.0 | 18/11/2026 | | | |
 | It7 | Construction | C7 Execution and reports | FR10, FR09 | v0.7.0 | 1.13.0 → 1.14.0 | 1.13.0 → 1.14.0 | 18/11/2026 | | | |
@@ -25,6 +25,10 @@ The `server` and `client` versions are independent (D-014): if a use case only c
 | It9 | Construction | C8 Notifications, C4 Clinical Orders | FR02, FR08 | v0.9.0  | 1.18.0 → 1.19.0 | 1.18.0 → 1.19.0 | 2/12/2026 | | | |
 | It10 | Construction | C9 Statistics | FR11, FR16, FR21 | v0.10.0 | 1.20.0 → 1.22.0 | 1.20.0 → 1.22.0 | 09/12/2026 | | | |
 | It11 | Transition | Integration, deployment and user manual | — | **v1.0.0** | — | — | before 15/12/2026 | | — | |
+
+## Deviations from the calendar
+- **It1 (C1):** it did not end on 28/10 (E-10). The date of Milestone 1 was moved to 31/10, and it is overdue again (#57). UC22 is merged; UC19 and UC18 are pending, and there is no release yet.
+- **It2, It3 and It4:** planned for 04/11. The date of Milestone 2 on GitHub is 08/11, and the work has not started (to be reviewed in [[Meeting 6]]).
 
 ## How to fill in this page
 When an iteration ends:

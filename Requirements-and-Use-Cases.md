@@ -2,6 +2,42 @@
 
 **22 requirements**: 21 extracted from the project specification, 1 added (FR22). Agreed in [[Meeting 1]] (D-002).
 
+## Actors
+
+| Actor | Type | Notes |
+|---|---|---|
+| User | Human | General actor that holds the login; the four roles inherit from it (D-004) |
+| Patient | Human | |
+| Physician | Human | Inherits from Patient (D-004) |
+| Admissions staff | Human | |
+| System administrator | Human | |
+| Client and Server | System | Each part is an actor in the use case diagram of the other |
+| Authenticator System (SSO) | External system | Simulated behind an interface (D-016) |
+| Electronic health record, admissions, RIS/PACS | External system | Simulated behind interfaces (D-016) |
+| Timer | System | Starts the notifications of FR02 |
+
+## Use case diagrams
+
+They are in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1): *General_UC* and *Component_1* to *Component_4*. The diagrams of the next components are added in their iterations (D-011).
+
+## Use case specifications
+
+Each specification is in its issue (description, alternative scenarios and acceptance criteria), with one sub-issue for the client and one for the server (D-015). The issues of the next components are created with their iterations.
+
+| Component | Use case | Issue | Client | Server |
+|---|---|---|---|---|
+| C1 | UC22 Log in | #9 | #12 | #13 |
+| C1 | UC19 Audit system activity | #11 | #14 | #15 |
+| C1 | UC18 Manage roles and permissions | #10 | #16 | #17 |
+| C2 | UC17 Configure system parameters and exam catalogue | #38 | #39 | #40 |
+| C2 | UC20 Configure integrations with other hospital systems | #41 | #42 | #43 |
+| C3 | UC12 Manage patient demographic data (register and modify) | #44 | #45 | #46 |
+| C4 | UC06 Order a diagnostic procedure | #66 | #67 | #68 |
+| C4 | UC07 Order periodic follow-up procedures | #69 | #70 | #71 |
+| C4 | UC08 Track own orders and consult execution schedules | #72 | #73 | #74 |
+
+The analysis and design of Iteration 1 are in the [analysis decisions](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-IT1-DECISIONS.md) and the [approved design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design).
+
 ## Patients
 
 | FR | Description | Actor | Source | Notes | Priority |
@@ -48,3 +84,7 @@
 | FR | Description | Actor | Source | Notes | Priority |
 |---|---|---|---|---|---|
 | FR22 | Log in to the system through the corporate Single Sign-On | All users | Added by team | Needed to identify the user and apply role permissions. Involves the external SSO system. In the diagram: a general "User" actor that the four roles inherit from. | 1 |
+
+## Non-functional requirements
+
+They come from the three quality attributes that the team chooses (#54), following ISO/IEC 25010. *To be completed after [[Meeting 6]].*
