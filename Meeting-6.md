@@ -12,20 +12,38 @@
 *Draft agenda: it will be completed before the meeting, and the minutes will be added after it.*
 
 ## Agenda
-1. **Review of [[Meeting 5]]:** action items, #34 (questions to Ismael), #35 (`common` module), #54 (quality attributes) and #57 (date of Milestone 1).
-2. **End of Iteration 1 (C1):** Milestone 1 is overdue again (31 October); pull requests and tests of UC22, UC19 and UC18, new date (#57), release v0.1.0 and real versions in [[Traceability and releases]].
-3. **Milestone 2 (planned for 4 November, now 8 November on GitHub):** status of C2, C3 and C4 (18 open issues, none closed and none assigned; C4 issues #65 to #74, created on 1 November), and who is assigned to each issue.
-4. **Hours worked** in Iterations 1 to 4, with and without AI.
-5. **Theory Assignment 1 (13 November):** planning report, Software Configuration Management Plan and Software Quality Assurance Plan; who does each part. Review the draft and its list of open items, correct the double count of the FR12 discharge in the plan (E-15), and answer the five questions of the Kickoff (p. 29) in `DECISIONS.md`.
-6. **Working with AI agents:** confirm D-025 (Spec-Driven Development) and the rules of `AGENTS.md` (PR #61).
-7. **Pending decisions:** patient identifier (C3), editing and cancelling orders (C4), GUI technology: Swing for now (no new dependencies), or another one such as JavaFX, and persistence: the audit log of UC19 and the users are kept in memory, so they are lost when the application closes. Marcos recalls Ismael saying in class that persistence is not needed; the team confirms it and decides whether anything has to be stored.
-8. **Use case diagrams:** General_UC and the diagrams of C1 to C4 are in the `.vpp` of `develop` (PR #79). Check them, and put the approved diagrams in `doc/design/` (D-025).
-9. **Self-assessment:** Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]].
-10. **New calendar:** C1 is late and C2, C3 and C4 have not started. Decide the new dates of the milestones, record the change, and write the post-mortem of the delay and how it is recovered (assignment, p. 6, note 13).
-11. **Scope of the client:** the assignment asks for desktop, mobile and web clients with DICOM viewers, and our client is only for desktop. Decide it and record the assumption (Kickoff, p. 11).
-12. **Maven modules:** the assignment says that each component is a Maven submodule (p. 7), and we use packages (D-016). #34 has no answer from Ismael yet: decide how to confirm it before 13 November.
-13. **Testing and maintenance:** testing plan, test cases, test reports with Maven (Surefire and JaCoCo), maintenance plan and its reports. They are delivered on 15 December and they are not in the plan yet.
-14. **Distribution of work:** the C1 issues are assigned to all seven members, and the issues of C2 to C4 to nobody. Assign one owner to each sub-issue, and check that each member's work appears under their own name in the commits.
-15. **Quality requirements:** the three attributes of #54 and the non-functional requirements that come from them, in [[Requirements and Use Cases]].
-16. **Decisions D-026 to D-029:** approve or change PR #81 (effect of AI, scope of the client and persistence, recovery of the delay, critical quality characteristics).
-17. **Any other business and next meeting.**
+**Main goal:** close everything that Theory Assignment 1 needs (Friday 13 November).
+
+**Before the meeting:** each member brings their hours per RADIT discipline since Iteration 1 started, and reads PR #81.
+
+### Part 1: what the report needs
+1. **Hours worked (10 min).** Each member who has worked says their hours per discipline, and they go in the *Real hours* table of [[Planification]]. Compare them with the estimate of C1 (22 hours with AI).
+2. **Planning: we are behind (15 min).** C1 was released on 7 November instead of 28 October (v0.1.0, #8), and 3 of the 23 deliveries are done, when the calendar expected 8. Milestone 2 has 18 open issues and none of them has an owner. Review the post-mortem of #8 (the assignment asks for its causes and how the delay is recovered, p. 6, note 13), decide the new dates and assign one owner to each sub-issue. Proposal, keeping the end of development on 9 December:
+
+   | Week | Deliveries | Hours with AI | Hours per member |
+   |---|---|---|---|
+   | 09/11 to 15/11 | C2 and C3 | 32.5 | 4.6 |
+   | 16/11 to 22/11 | C4 and C5 | 52.8 | 7.5 |
+   | 23/11 to 29/11 | First part of C6, and C7 | 45.1 | 6.4 |
+   | 30/11 to 06/12 | It8 and It9 | 54.1 | 7.7 |
+   | 07/12 to 09/12 | C9 | 36.7 | 5.2 |
+
+3. **Three quality attributes (10 min).** Choose them (#54), as the professor asked, and justify them for a healthcare system. Proposal: Security, Functional suitability and Reliability (D-029). The non-functional requirements of [[Requirements and Use Cases]] come from them.
+4. **Client architectures (15 min).** The assignment describes desktop and mobile clients, and web access with DICOM viewers (p. 1), and the Kickoff speaks of one Maven module per type of client (p. 11). Decide whether we build one or several. Proposal: one desktop client (D-027). Also decide:
+   - the GUI technology: Swing for now, or another one such as JavaFX;
+   - the persistence: the data is kept in memory, and Marcos recalls Ismael saying in class that persistence is not needed;
+   - the Maven modules: the assignment says one submodule per component (p. 7), we use packages (D-016), and #34 has no answer yet. Decide how to confirm it before Friday.
+5. **Theory Assignment 1 (15 min).** Who reviews each part, who uploads it, and in which format.
+   - Part I (plan), Part II (configuration) and Part III (quality): one reviewer each, by Wednesday 11. Final version on Thursday 12, and upload on Friday 13.
+   - Approve or change PR #81 (D-026 to D-029) and confirm D-025.
+   - Agree how we discount the optimism of AI (D-026), and which model we name in the report.
+   - Correct the formula of It3 in the spreadsheet (E-15).
+
+### Part 2: the rest, if there is time
+6. **Review of [[Meeting 5]]:** #34 and #54 are open; #57 is closed, and the date of Milestone 1 stays as it was, so that the delay can be seen.
+7. **Distribution of work and reviews.** Check that each member's work appears under their own name in the commits. PR #86 reached `main` without the approval of another member (the same as E-13).
+8. **Design after C1.** UC18 and UC19 changed the contracts and classes (#15, #16 and #17), so the diagrams, the `.vpp` and `doc/design/` have to be updated. Decide whether the audit log should check a permission instead of a role.
+9. **Pending for C3 and C4:** patient identifier, and editing and cancelling orders.
+10. **Testing and maintenance:** testing plan, test reports with Maven (Surefire and JaCoCo) and maintenance plan, all delivered on 15 December. Proposal: inside It11.
+11. **Self-assessment:** Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]].
+12. **Any other business and next meeting.**
