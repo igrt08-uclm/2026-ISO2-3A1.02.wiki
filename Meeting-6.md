@@ -30,7 +30,19 @@
    | 30/11 to 06/12 | It8 and It9 | 54.1 | 7.7 |
    | 07/12 to 09/12 | C9 | 36.7 | 5.2 |
 
-3. **Three quality attributes (10 min).** Choose them (#54), as the professor asked, and justify them for a healthcare system. Proposal: Security, Functional suitability and Reliability (D-029).
+3. **Three quality attributes (15 min).** The professor asks for three characteristics with at least one subcharacteristic each, and then for their impact on the requirements, a change request and an updated schedule (P.01.03, slide 13). We have to fulfil whatever we choose, so this proposal takes what C1 already does and what does not change the architecture:
+
+   | Attribute and subcharacteristic | Why it matters in a hospital | What it requires | What is left to do |
+   |---|---|---|---|
+   | **Security:** Non-repudiation | A clinical record has to prove who did what and when | Each critical operation records the user, date and time, and nobody can change it | Done in C1 (UC19). Each new component records its operations |
+   | **Functional suitability:** Functional appropriateness | Each profile only reaches the functions it needs | Access by role, and a controlled error for unauthorised actions | Done in C1 (UC18). Each new component checks the role |
+   | **Usability:** User error protection | A wrong date or health card number reaches the patient, and the staff work under time pressure | Validate formats and ranges in client and server, and confirm before deactivating or cancelling | Some validation is in C1. A small part of each new form |
+
+   - **Who proposed them:** Ignacio has this action (#54), and he can bring his own proposal, because the issue has none yet. In his first version of the report, he gave the highest weights to Functional suitability (20), Security (20) and Reliability (15). David took those three for D-029 (PR #81), and after reading P.01.03 he proposes to replace Reliability with Usability. D-029 is updated after the meeting.
+   - **Why not Reliability:** availability of 99 %, circuit breaker, rollback in a database and recovery after a shutdown (slide 10) clash with having the data in memory (D-030). Only Maturity would fit, and C1 has no logging yet.
+   - **Why not the others:** Performance efficiency needs load tests, Compatibility needs real data exchange with systems that we simulate, and Portability adds little with one desktop client. Maintainability is the fallback: Testability with JaCoCo, which we need anyway for the test reports, but nobody has measured whether we reach its 75 % of branch coverage.
+   - **To confirm with Ismael:** the slides are examples, and one of them keeps the audit log in persistent records (slide 11), while ours is in memory (D-030). Ask him in the same message as item 5.
+   - **To decide:** the three attributes, and who writes the impact, the change request and the updated schedule.
 4. **One client or several (5 min).** The assignment describes desktop and mobile clients, and web access with DICOM viewers (p. 1), and the Kickoff speaks of one Maven module per type of client (p. 11). More clients are not in the hours of the plan. Proposal: one desktop client, justified in the report (D-027).
 5. **Maven modules: one submodule per component? (15 min).**
    - **Module or package:** a *module* is a subproject with its own `pom.xml`: it is built, tested and versioned by itself, and it declares what it depends on. A *package* is only a folder of Java code inside a module.
