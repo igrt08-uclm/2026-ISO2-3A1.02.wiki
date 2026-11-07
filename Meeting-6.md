@@ -41,7 +41,7 @@
    - **Who proposed them:** Ignacio has this action (#54), and he can bring his own proposal, because the issue has none yet. In his first version of the report, he gave the highest weights to Functional suitability (20), Security (20) and Reliability (15). David took those three for D-029 (PR #81), and after reading P.01.03 he changed the proposal to replace Reliability with Usability.
    - **Why not Reliability:** availability of 99 %, circuit breaker, rollback in a database and recovery after a shutdown (slide 10) clash with having the data in memory (D-030). Only Maturity would fit, and C1 has no logging yet.
    - **Why not the others:** Performance efficiency needs load tests, Compatibility needs real data exchange with systems that we simulate, and Portability adds little with one desktop client. Maintainability is the fallback: Testability with JaCoCo, which we need anyway for the test reports, but nobody has measured whether we reach its 75 % of branch coverage.
-   - **To confirm with Ismael:** the slides are examples, and one of them keeps the audit log in persistent records (slide 11), while ours is in memory (D-030). Ask him in the same message as item 5.
+   - **To confirm with Ismael:** the slides are examples, and one of them keeps the audit log in persistent records (slide 11), while ours is in memory (D-030). See the questions below.
    - **To decide:** the three attributes, their weights and thresholds (sections 22 and 23 of the report), and who writes the impact, the change request and the updated schedule.
 4. **One client or several (5 min).** The assignment describes desktop and mobile clients, and web access with DICOM viewers (p. 1), and the Kickoff speaks of one Maven module per type of client (p. 11). More clients are not in the hours of the plan. Proposal: one desktop client, justified in the report (D-027).
 5. **Maven modules: one submodule per component? (15 min).**
@@ -62,8 +62,14 @@
    - Agree how we discount the optimism of AI (D-026).
    - Unless someone objects, the report stays in English, names no model, and leaves the meetings and the report itself out of the cost, as the plan approved in Meeting 4 does.
    - Ignacio corrects the spreadsheet (E-15): the formula of It3, the estimate of C1 and the days.
-   - Moodle has no activity for this delivery yet (checked on 7 November). Ask Ismael where to upload it and in which format, in the same message as item 5.
+   - Moodle has no activity for this delivery yet (checked on 7 November). Ask Ismael where to upload it and in which format, in the same message as the questions below.
    - One reviewer for each part (plan, configuration and quality) by Wednesday 11, and the final version on Thursday 12. Ignacio uploads it on Friday 13.
+
+### Questions for Ismael
+We agree them in the meeting, and the person chosen in item 5 sends them on Monday 9:
+- **Maven:** the assignment says that each component must be a Maven submodule (p. 7), and the Kickoff speaks of one module per application (p. 11). We have three modules (`common`, `server` and `client`) with one package per component. Is that valid, or do you want one submodule per component?
+- **Clients:** the assignment describes desktop, mobile and web clients (p. 1). We only build a desktop client, and the contracts would allow others. Is that enough if we justify it in the report?
+- **Data in memory:** we do not use a database, so all the data, including the audit log, is kept in memory while the program runs. Is that valid?
 
 ### Part 2: other matters
 7. **Ignacio's pull requests (5 min).** Ignacio approves the pull requests of the rest of the team as coordinator, and that stays as it is. His own pull requests #7 and #51, and the release #86, were merged without any approval (E-13). The Kickoff asks for one approval and an empty bypass list, even for the coordinator (pp. 12 and 13). The rule of the repository already asks for one approval, so decide who approves Ignacio's pull requests, and Ignacio checks that the bypass list is empty.
