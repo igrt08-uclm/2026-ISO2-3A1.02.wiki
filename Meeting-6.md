@@ -14,7 +14,7 @@
 ## Agenda
 **Main goal:** leave Theory Assignment 1 ready for Friday 13 November. The second part covers other matters that cannot wait.
 
-**Before the meeting:** each member brings their hours per RADIT discipline since Iteration 1 started, and reads PR #81.
+**Before the meeting:** each member reads the latest version of the report (PDF sent to the WhatsApp group) and brings their changes, brings their hours per RADIT discipline since Iteration 1 started, and reads PR #81.
 
 **Already approved, no need to discuss it:** the client uses Swing and the data stays in memory (D-030).
 
@@ -56,17 +56,17 @@
      | One submodule per component, inside each application | The submodules `server/access`, `server/patients` and `client/access` | It meets both documents, and each component has its own `pom.xml`, version and dependencies | C1 has to be moved and the `pom.xml` files rewritten, there are many more modules to maintain, and those hours are not in the plan |
 
    - **Why tomorrow:** only C1 is written, so moving it now costs the least. The modules also count in the rubric (configuration management, P.00.a, slide 11), and they go in the SCM plan of the report.
-   - **To decide:** what we do, and who asks Ismael on Monday 9. Proposal: if there is no answer by Wednesday 11, we use submodules, because they meet both documents.
+   - **To decide:** what we do until Ismael answers next week. Proposal: if there is no answer by Wednesday 11, we use submodules, because they meet both documents.
 6. **Organising the report (10 min).**
    - Approve or change PR #81, and confirm D-025.
    - Agree how we discount the optimism of AI (D-026).
    - Unless someone objects, the report stays in English, names no model, and leaves the meetings and the report itself out of the cost, as the plan approved in Meeting 4 does.
    - Ignacio corrects the spreadsheet (E-15): the formula of It3, the estimate of C1 and the days.
-   - Moodle has no activity for this delivery yet (checked on 7 November). Ask Ismael where to upload it and in which format, in the same message as the questions below.
-   - One reviewer for each part (plan, configuration and quality) by Wednesday 11, and the final version on Thursday 12. Ignacio uploads it on Friday 13.
+   - Moodle has no activity for this delivery yet (checked on 7 November). Ismael will tell us next week where to upload it and in which format.
+   - Everyone reviews the whole report by Wednesday 11, and the final version is ready on Thursday 12. Ignacio uploads it on Friday 13.
 
 ### Questions for Ismael
-We agree them in the meeting, and the person chosen in item 5 sends them on Monday 9:
+We agree them in the meeting, and we ask them next week:
 - **Maven:** the assignment says that each component must be a Maven submodule (p. 7), and the Kickoff speaks of one module per application (p. 11). We have three modules (`common`, `server` and `client`) with one package per component. Is that valid, or do you want one submodule per component?
 - **Clients:** the assignment describes desktop, mobile and web clients (p. 1). We only build a desktop client, and the contracts would allow others. Is that enough if we justify it in the report?
 - **Data in memory:** we do not use a database, so all the data, including the audit log, is kept in memory while the program runs. Is that valid?
