@@ -6,6 +6,8 @@ This page links each iteration with its component, its use cases, the versions i
 
 ## How versions work (D-014)
 - **Modules `server` and `client`:** each one has its own version in its `pom.xml`. It starts at **1.0.0** with its first use case, **MINOR** goes up with each new use case and **PATCH** with each fix. While a version is being developed it carries `-SNAPSHOT`.
+- **Module `common`:** D-014 does not give it a version of its own, so it carries the same number as
+  `server` and `client`, and the release build has no `-SNAPSHOT` dependency.
 - **Product** (parent pom): `0.x.0-SNAPSHOT` while an iteration is being developed. At the end of each iteration it goes through `release/0.x.0` and is tagged **`v0.x.0`** on `main`. The final delivery is **`v1.0.0`**.
 
 The `server` and `client` versions are independent (D-014): if a use case only changes one of them, only that module goes up. The module versions below are the planned ones, and the real ones are written when each iteration ends.
@@ -14,7 +16,7 @@ The `server` and `client` versions are independent (D-014): if a use case only c
 | Iteration | Phase | Component | Use cases | Product | server | client | Planned date | Issues | Diagrams | Release (tag) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | It0 | Inception | Project plan | — | — | — | — | 25/10/2026 | [#20](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/20) | — | — |
-| It1 | Elaboration | C1 Access and security | FR22, FR18, FR19 | v0.1.0 | 1.0.0 → 1.2.0 | 1.0.0 → 1.2.0 | 28/10/2026 | [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp), [design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design) | |
+| It1 | Elaboration | C1 Access and security | FR22, FR18, FR19 | v0.1.0 | 1.0.0 → 1.2.0 | 1.0.0 → 1.2.0 | 28/10/2026 → **07/11/2026** | [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp), [design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design) | [v0.1.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.1.0) ([PR #86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)) |
 | It2 | Elaboration | C2 Configuration and integrations | FR17, FR20 | v0.2.0 | 1.3.0 → 1.4.0 | 1.3.0 → 1.4.0 | 04/11/2026 | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
 | It3 | Construction | C3 Patients | FR12 (register, modify) | v0.3.0 | 1.5.0 | 1.5.0 | 04/11/2026 | [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
 | It4 | Construction | C4 Clinical orders | FR06, FR07 | v0.4.0 | 1.6.0 → 1.7.0 | 1.6.0 → 1.7.0 | 04/11/2026 | [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
@@ -27,7 +29,7 @@ The `server` and `client` versions are independent (D-014): if a use case only c
 | It11 | Transition | Integration, deployment and user manual | — | **v1.0.0** | — | — | before 15/12/2026 | | — | |
 
 ## Deviations from the calendar
-- **It1 (C1):** it did not end on 28/10 (E-10). The date of Milestone 1 was moved to 31/10, and it is overdue again (#57). UC22 is merged; UC19 and UC18 are pending, and there is no release yet.
+- **It1 (C1):** it did not end on 28/10 (E-10). Milestone 1 is still due 31/10 ([#57](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/57)) and C1 ended on **07/11/2026** ([#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8)), ten days later than planned. The real `server` and `client` versions are `1.2.0`, with no PATCH fixes. The release came out from `release/0.1.0` ([PR #86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)) and is tagged `v0.1.0` on `main`. `develop` starts It2 with product `0.2.0-SNAPSHOT` and both modules at `1.3.0-SNAPSHOT`.
 - **It2, It3 and It4:** planned for 04/11. The date of Milestone 2 on GitHub is 08/11, and the work has not started (to be reviewed in [[Meeting 6]]).
 
 ## How to fill in this page
