@@ -17,7 +17,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure |  | 😕 Confused |😐 Indifferent |
-| **It1** – C1 Access and security |  |  |  |  |  |  |  |
+| **It1** – C1 Access and security |  | 😫 Overwhelmed |  |  |  |  |  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
 | **It4** – C4 Clinical orders |  |  |  |  |  |  |  |
@@ -46,6 +46,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | 25/10/2026 | It0 – Inception | 😫 Overwhelmed | There are too many rules to follow and too many issues and pages to create. It is hard to follow all the guidelines without forgetting something or making mistakes. |
+| 07/11/2026 | It1 – C1 Access and security | 😫 Overwhelmed | I did not have too much to do in Requirements in this iteration, only a couple of diagrams. Even so, I am still very stressed by how vast the project is, the delivery of 13 November and all the things we have to keep in mind. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
