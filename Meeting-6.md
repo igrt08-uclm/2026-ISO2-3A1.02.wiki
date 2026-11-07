@@ -14,7 +14,7 @@
 ## Agenda
 **Main goal:** leave Theory Assignment 1 ready for Friday 13 November. The second part covers other matters that cannot wait.
 
-**Before the meeting:** each member reads the latest version of the report (PDF sent to the WhatsApp group) and brings their changes, brings their hours per RADIT discipline since Iteration 1 started, and reads PR #81.
+**Before the meeting:** each member reads the latest version of the report (Word file sent to the WhatsApp group) and brings their changes, brings their hours per RADIT discipline since Iteration 1 started, and reads PR #81.
 
 **Already approved, no need to discuss it:** the client uses Swing and the data stays in memory (D-030).
 
