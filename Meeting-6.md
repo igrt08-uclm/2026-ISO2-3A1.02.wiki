@@ -29,21 +29,21 @@
    | 07/12 to 09/12 | C9 | 36.7 | 5.2 |
 
 3. **Three quality attributes (10 min).** Choose them (#54), as the professor asked, and justify them for a healthcare system. Proposal: Security, Functional suitability and Reliability (D-029). The non-functional requirements of [[Requirements and Use Cases]] come from them.
-4. **Client architectures (15 min).** The assignment describes desktop and mobile clients, and web access with DICOM viewers (p. 1), and the Kickoff speaks of one Maven module per type of client (p. 11). Decide whether we build one or several. Proposal: one desktop client (D-027). Also decide:
-   - the GUI technology: Swing for now, or another one such as JavaFX;
-   - the persistence: the data is kept in memory, and Marcos recalls Ismael saying in class that persistence is not needed;
-   - the Maven modules: the assignment says one submodule per component (p. 7), we use packages (D-016), and #34 has no answer yet. Decide how to confirm it before Friday.
+4. **Client architectures (15 min).**
+   - **One or several clients:** the assignment describes desktop and mobile clients, and web access with DICOM viewers (p. 1), and the Kickoff speaks of one Maven module per type of client (p. 11). Decide whether we build one or several. Proposal: one desktop client (D-027).
+   - **One Maven submodule per component:** the assignment asks for it (p. 7), which would be nine submodules. We have three modules and one Java package per component (D-016), and the Kickoff speaks of one module per application (p. 11). #34 has no answer yet: decide what we do and how to confirm it before Friday.
+   - **To close quickly:** we keep Swing, and the data stays in memory unless Ismael says otherwise.
 5. **Theory Assignment 1 (15 min).** Who reviews each part, who uploads it, and in which format.
    - Part I (plan), Part II (configuration) and Part III (quality): one reviewer each, by Wednesday 11. Final version on Thursday 12, and upload on Friday 13.
    - Approve or change PR #81 (D-026 to D-029) and confirm D-025.
    - Agree how we discount the optimism of AI (D-026), and which model we name in the report.
    - Correct the formula of It3 in the spreadsheet (E-15).
 
-### Part 2: the rest, if there is time
-6. **Review of [[Meeting 5]]:** #34 and #54 are open; #57 is closed, and the date of Milestone 1 stays as it was, so that the delay can be seen.
-7. **Distribution of work and reviews.** Check that each member's work appears under their own name in the commits. PR #86 reached `main` without the approval of another member (the same as E-13).
-8. **Design after C1.** UC18 and UC19 changed the contracts and classes (#15, #16 and #17), so the diagrams, the `.vpp` and `doc/design/` have to be updated. Decide whether the audit log should check a permission instead of a role.
-9. **Pending for C3 and C4:** patient identifier, and editing and cancelling orders.
-10. **Testing and maintenance:** testing plan, test reports with Maven (Surefire and JaCoCo) and maintenance plan, all delivered on 15 December. Proposal: inside It11.
-11. **Self-assessment:** Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]].
+### Part 2: also to discuss
+6. **Pull requests without approval.** PR #86 reached `main` without the approval of another member, the same as #7 and #51 (E-13). This cannot happen again: review the rule of the repository, which nobody should be able to bypass (Kickoff, pp. 12 and 13).
+7. **Distribution of work.** The professor uses GitHub Insights to see who did what. Check that each member's work appears under their own name in the commits, assign one owner to each sub-issue, and share the reviews among the team.
+8. **Changes in C1.** UC18 and UC19 changed the contracts and classes (#15, #16 and #17), so the diagrams, the `.vpp` and `doc/design/` have to be updated. Decide whether the audit log should check a permission instead of a role.
+9. **Testing and maintenance plan.** Testing plan, test cases, test reports with Maven (Surefire and JaCoCo), maintenance plan and its reports, all delivered on 15 December. They are not in the plan yet. Proposal: inside It11. Decide who leads it and when it starts.
+10. **Self-assessment.** Fill in Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]], and Iteration 0 if it is missing.
+11. **Review of [[Meeting 5]]:** #34 and #54 are open; #57 is closed, and the date of Milestone 1 stays as it was, so that the delay can be seen.
 12. **Any other business and next meeting.**
