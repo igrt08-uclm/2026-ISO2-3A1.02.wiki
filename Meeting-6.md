@@ -20,7 +20,7 @@
 
 ### Part 1: Theory Assignment 1
 1. **Hours worked (10 min).** Each member who has worked says their hours per discipline, and they go in the *Real hours* table of [[Planification]]. Compare them with the estimate of C1 (22 hours with AI).
-2. **Planning: we are behind (15 min).** C1 was released on 7 November instead of 28 October (v0.1.0, #8). Decide the new dates and assign one owner to each sub-issue. Proposal (D-028), keeping the end of development on 9 December:
+2. **Planning: we are behind (15 min).** C1 was released on 7 November instead of 28 October (v0.1.0, #8). Decide the new dates, one owner for each sub-issue and the owners of the components (section 14.3 of the report). Proposal (D-028), keeping the end of development on 9 December:
 
    | Week | Deliveries | Hours with AI | Hours per member |
    |---|---|---|---|
@@ -42,7 +42,7 @@
    - **Why not Reliability:** availability of 99 %, circuit breaker, rollback in a database and recovery after a shutdown (slide 10) clash with having the data in memory (D-030). Only Maturity would fit, and C1 has no logging yet.
    - **Why not the others:** Performance efficiency needs load tests, Compatibility needs real data exchange with systems that we simulate, and Portability adds little with one desktop client. Maintainability is the fallback: Testability with JaCoCo, which we need anyway for the test reports, but nobody has measured whether we reach its 75 % of branch coverage.
    - **To confirm with Ismael:** the slides are examples, and one of them keeps the audit log in persistent records (slide 11), while ours is in memory (D-030). Ask him in the same message as item 5.
-   - **To decide:** the three attributes, and who writes the impact, the change request and the updated schedule.
+   - **To decide:** the three attributes, their weights and thresholds (sections 22 and 23 of the report), and who writes the impact, the change request and the updated schedule.
 4. **One client or several (5 min).** The assignment describes desktop and mobile clients, and web access with DICOM viewers (p. 1), and the Kickoff speaks of one Maven module per type of client (p. 11). More clients are not in the hours of the plan. Proposal: one desktop client, justified in the report (D-027).
 5. **Maven modules: one submodule per component? (15 min).**
    - **Module or package:** a *module* is a subproject with its own `pom.xml`: it is built, tested and versioned by itself, and it declares what it depends on. A *package* is only a folder of Java code inside a module.
@@ -57,9 +57,10 @@
 
    - **Why tomorrow:** only C1 is written, so moving it now costs the least. The modules also count in the rubric (configuration management, P.00.a, slide 11), and they go in the SCM plan of the report.
    - **To decide:** what we do, and who asks Ismael on Monday 9. Proposal: if there is no answer by Wednesday 11, we use submodules, because they meet both documents.
-6. **Organising the report (5 min).**
+6. **Organising the report (10 min).**
    - Approve or change PR #81, and confirm D-025.
    - Agree how we discount the optimism of AI (D-026), and which model we name in the report.
+   - Decide whether the meetings and the report itself count in the cost model (sections 7 and 8), and confirm the language of the report, which is in English now.
    - Correct the formula of It3 in the spreadsheet (E-15).
    - One reviewer for each part (plan, configuration and quality) by Wednesday 11, and the final version on Thursday 12. Ignacio uploads it on Friday 13.
 
