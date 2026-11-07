@@ -38,7 +38,7 @@
    | **Functional suitability:** Functional appropriateness | Each profile only reaches the functions it needs | Access by role, and a controlled error for unauthorised actions | Done in C1 (UC18). Each new component checks the role |
    | **Usability:** User error protection | A wrong date or health card number reaches the patient, and the staff work under time pressure | Validate formats and ranges in client and server, and confirm before deactivating or cancelling | Some validation is in C1. A small part of each new form |
 
-   - **Who proposed them:** Ignacio has this action (#54), and he can bring his own proposal, because the issue has none yet. In his first version of the report, he gave the highest weights to Functional suitability (20), Security (20) and Reliability (15). David took those three for D-029 (PR #81), and after reading P.01.03 he proposes to replace Reliability with Usability. D-029 is updated after the meeting.
+   - **Who proposed them:** Ignacio has this action (#54), and he can bring his own proposal, because the issue has none yet. In his first version of the report, he gave the highest weights to Functional suitability (20), Security (20) and Reliability (15). David took those three for D-029 (PR #81), and after reading P.01.03 he changed the proposal to replace Reliability with Usability.
    - **Why not Reliability:** availability of 99 %, circuit breaker, rollback in a database and recovery after a shutdown (slide 10) clash with having the data in memory (D-030). Only Maturity would fit, and C1 has no logging yet.
    - **Why not the others:** Performance efficiency needs load tests, Compatibility needs real data exchange with systems that we simulate, and Portability adds little with one desktop client. Maintainability is the fallback: Testability with JaCoCo, which we need anyway for the test reports, but nobody has measured whether we reach its 75 % of branch coverage.
    - **To confirm with Ismael:** the slides are examples, and one of them keeps the audit log in persistent records (slide 11), while ours is in memory (D-030). Ask him in the same message as item 5.
@@ -59,9 +59,10 @@
    - **To decide:** what we do, and who asks Ismael on Monday 9. Proposal: if there is no answer by Wednesday 11, we use submodules, because they meet both documents.
 6. **Organising the report (10 min).**
    - Approve or change PR #81, and confirm D-025.
-   - Agree how we discount the optimism of AI (D-026), and which model we name in the report.
-   - Decide whether the meetings and the report itself count in the cost model (sections 7 and 8), and confirm the language of the report, which is in English now.
-   - Correct the formula of It3 in the spreadsheet (E-15).
+   - Agree how we discount the optimism of AI (D-026).
+   - Unless someone objects, the report stays in English, names no model, and leaves the meetings and the report itself out of the cost, as the plan approved in Meeting 4 does.
+   - Ignacio corrects the spreadsheet (E-15): the formula of It3, the estimate of C1 and the days.
+   - Moodle has no activity for this delivery yet (checked on 7 November). Ask Ismael where to upload it and in which format, in the same message as item 5.
    - One reviewer for each part (plan, configuration and quality) by Wednesday 11, and the final version on Thursday 12. Ignacio uploads it on Friday 13.
 
 ### Part 2: other matters
