@@ -87,4 +87,10 @@ The analysis and design of Iteration 1 are in the [analysis decisions](https://g
 
 ## Non-functional requirements
 
-They come from the three quality attributes that the team chooses (#54), following ISO/IEC 25010. *To be completed after [[Meeting 6]].*
+They come from the three quality attributes that the team chooses (#54), following ISO/IEC 25010. *Proposal, to be confirmed in [[Meeting 6]] (D-029).*
+
+| NFR | Characteristic | Subcharacteristic | Requirement | Where it is |
+|---|---|---|---|---|
+| NFR01 | Security | Non-repudiation | Each critical operation records the user, the date and the time, and no operation of the system can change that record. | UC19, and every component that has critical operations |
+| NFR02 | Functional suitability | Functional appropriateness | Each user profile reaches only the functions it needs, and any other action gets a controlled error. | UC18, and the role check of each use case |
+| NFR03 | Usability | User error protection | Each form validates formats and ranges in the client and the server, with a readable message, and deactivating or cancelling asks for confirmation. | Every form |

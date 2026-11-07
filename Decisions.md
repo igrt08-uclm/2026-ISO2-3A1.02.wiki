@@ -35,5 +35,5 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-026 | Effect of AI on the plan | Disciplines that AI reduces, estimate in tokens and how the optimism bias is discounted (proposal, PR #81). |
 | D-027 | Client scope | One desktop client; mobile, web and DICOM viewers out of scope (proposal, PR #81). |
 | D-028 | Plan totals and recovery | 243.2 h and 9,080 € with AI, and the hours left in five weeks (proposal, PR #81). |
-| D-029 | Critical quality characteristics | Security, Functional suitability and Reliability (proposal, PR #81). |
+| D-029 | Critical quality characteristics | Security (non-repudiation), Functional suitability (functional appropriateness) and Usability (user error protection) (proposal, PR #81). |
 | D-030 | Swing and data in memory | The client uses Swing and the data stays in memory, with no database (approved, recorded in PR #81). |
