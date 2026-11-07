@@ -102,3 +102,20 @@ Each member sends the hours worked until each milestone (E-03), and they are wri
 | 11 | 3.5 | 2.4 | 2.8 | 1.7 | 2 | 11 | 4 | 3.4 | 2.7 | 2 | 3 |
 | 16 | 2.7 | 2.7 | 1.6 | 2.6 | 2.8 | 16 | 2.9 | 2.6 | 3.4 | 3.6 | 2.7 |
 | 21 | 2.3 | 1.7 | 2.7 | 2.6 | 2.6 | 21 | 3.7 | 3 | 2.6 | 2.3 | 3.4 |
+
+## Operational assumptions
+
+The plan relies on these assumptions (D-031), as the assignment asks (p. 3). They are the same as in section 2 of the theory report.
+
+| # | Assumption | Consequence if it is false |
+|---|---|---|
+| A1 | Each consultant is available 40 hours per week, and the team has seven members, but not all of them work on every discipline: R and D have two owners; A, I and T have one each. | The critical path of It5 and It10 (the two heaviest iterations) lengthens; the calendar of section 6 of the report is no longer feasible and the end date moves. |
+| A2 | AI assistance is available 24 hours a day, but every AI output needs human review before it is merged; the schedule therefore books the review, not the generation. | A higher AI ratio does not shorten anything: the bottleneck is reviewer availability, not token throughput (E-12, E-13). |
+| A3 | The cost of AI tooling is zero for the team: GitHub Copilot is covered by the university licence. | The budget of section 8 of the report must add a licensing line. The 9,080 € figure assumes no tooling cost. |
+| A4 | Visual Paradigm 18.1 is available to all seven members with an academic licence (D-017). | Model exchange between members breaks, and the design discipline becomes a serial bottleneck. |
+| A5 | The external systems are simulated behind interfaces, and no integration test uses a real endpoint. | FR20 grows from a configuration use case to an integration project; C2 and C1 both change. |
+| A6 | The examination catalogue is seed data, not a separate requirement (D-003). | FR17 would not cover the catalogue: a new requirement would be needed, and FR06 and FR13 would depend on it. |
+| A7 | Iteration 0 and Iteration 11 have fixed costs of 1,000 € and 2,000 € given by the assignment, not estimated by us. | The total of 9,080 € and the comparison with 10,982.50 € both become invalid. |
+| A8 | Human work costs 25 € per hour in every discipline, the rate of the example in the Kickoff (p. 27). The specification itself gives no rate. | Every cost of section 8 of the report changes. Exercise E.01.02 also considers a different rate for each profile. |
+| A9 | We build one client, a Java desktop application. Mobile and web clients and DICOM image viewers are out of scope (D-027). The Kickoff (p. 11) speaks of one Maven module per type of client. | Each new type of client is a new Maven module that uses the same contracts, and FR09 needs a viewer for the images. |
+| A10 | The client uses Swing, and the data is kept in memory while the program runs: no database is implemented (D-030). | The repositories get a new implementation behind the same interfaces, for example IUserAccountRepository. |

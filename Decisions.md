@@ -37,3 +37,4 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-028 | Plan totals and recovery | 243.2 h and 9,080 € with AI, and the hours left in five weeks (proposal, PR #81). |
 | D-029 | Critical quality characteristics | Security (non-repudiation), Functional suitability (functional appropriateness) and Usability (user error protection) (proposal, PR #81). |
 | D-030 | Swing and data in memory | The client uses Swing and the data stays in memory, with no database (approved, recorded in PR #81). |
+| D-031 | Operational assumptions | The ten assumptions of the plan, also on the page Planification (proposal, PR #81). |
