@@ -17,7 +17,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
-| **It1** – C1 Access and security |  | 😫 Overwhelmed |  |  | 😕 Confused |  |  |
+| **It1** – C1 Access and security |  | 😫 Overwhelmed |  |  | 😌 Calm |  |  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
 | **It4** – C4 Clinical orders |  |  |  |  |  |  |  |
@@ -79,7 +79,8 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ### Denis-Alexandru Ionescu Telibasa (Design)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
-| | | | |
+| 30/10/2026 | It0 - Inception | 🤔 Unsure | I`m not sure about my skills using Visual Paradigm yet, being the first time using it, I will do my best to learn it so I will not hold back my team |
+| 05/11/2026 | It1 - C1 Access and security | 😌 Calm | I got used to the workspace, I fell great with my team and we are all helping each other when needed |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
