@@ -17,20 +17,20 @@ The `server` and `client` versions are independent (D-014): if a use case only c
 |---|---|---|---|---|---|---|---|---|---|---|
 | It0 | Inception | Project plan | — | — | — | — | 25/10/2026 | [#20](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/20) | — | — |
 | It1 | Elaboration | C1 Access and security | FR22, FR18, FR19 | v0.1.0 | 1.0.0 → 1.2.0 | 1.0.0 → 1.2.0 | 28/10/2026 → **07/11/2026** | [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp), [design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design) | [v0.1.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.1.0) ([PR #86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)) |
-| It2 | Elaboration | C2 Configuration and integrations | FR17, FR20 | v0.2.0 | 1.3.0 → 1.4.0 | 1.3.0 → 1.4.0 | 04/11/2026 | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
-| It3 | Construction | C3 Patients | FR12 (register, modify) | v0.3.0 | 1.5.0 | 1.5.0 | 04/11/2026 | [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
-| It4 | Construction | C4 Clinical orders | FR06, FR07 | v0.4.0 | 1.6.0 → 1.7.0 | 1.6.0 → 1.7.0 | 04/11/2026 | [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
-| It5 | Construction | C5 Appointment planning | FR13, FR15, FR14 | v0.5.0 | 1.8.0 → 1.10.0 | 1.8.0 → 1.10.0 | 11/11/2026 | | | |
-| It6 | Construction | C6 Patient portal | FR01, FR04 | v0.6.0 | 1.11.0 → 1.12.0 | 1.11.0 → 1.12.0 | 18/11/2026 | | | |
-| It7 | Construction | C7 Execution and reports | FR10, FR09 | v0.7.0 | 1.13.0 → 1.14.0 | 1.13.0 → 1.14.0 | 18/11/2026 | | | |
-| It8 | Construction | C6 Patient portal, C3 Patients | FR03, FR05, FR12 (discharge) | v0.8.0 | 1.15.0 → 1.17.0 | 1.15.0 → 1.17.0 | 25/11/2026 | | | |
-| It9 | Construction | C8 Notifications, C4 Clinical Orders | FR02, FR08 | v0.9.0  | 1.18.0 → 1.19.0 | 1.18.0 → 1.19.0 | 2/12/2026 | | | |
+| It2 | Elaboration | C2 Configuration and integrations | FR17, FR20 | v0.2.0 | 1.3.0 → 1.4.0 | 1.3.0 → 1.4.0 | 15/11/2026 | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
+| It3 | Construction | C3 Patients | FR12 (register, modify) | v0.3.0 | 1.5.0 | 1.5.0 | 15/11/2026 | [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
+| It4 | Construction | C4 Clinical orders | FR06, FR07 | v0.4.0 | 1.6.0 → 1.7.0 | 1.6.0 → 1.7.0 | 22/11/2026 | [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) | [Project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) | |
+| It5 | Construction | C5 Appointment planning | FR13, FR15, FR14 | v0.5.0 | 1.8.0 → 1.10.0 | 1.8.0 → 1.10.0 | 22/11/2026 | | | |
+| It6 | Construction | C6 Patient portal | FR01, FR04 | v0.6.0 | 1.11.0 → 1.12.0 | 1.11.0 → 1.12.0 | 29/11/2026 | | | |
+| It7 | Construction | C7 Execution and reports | FR10, FR09 | v0.7.0 | 1.13.0 → 1.14.0 | 1.13.0 → 1.14.0 | 29/11/2026 | | | |
+| It8 | Construction | C6 Patient portal, C3 Patients | FR03, FR05, FR12 (discharge) | v0.8.0 | 1.15.0 → 1.17.0 | 1.15.0 → 1.17.0 | 06/12/2026 | | | |
+| It9 | Construction | C8 Notifications, C4 Clinical Orders | FR02, FR08 | v0.9.0  | 1.18.0 → 1.19.0 | 1.18.0 → 1.19.0 | 06/12/2026 | | | |
 | It10 | Construction | C9 Statistics | FR11, FR16, FR21 | v0.10.0 | 1.20.0 → 1.22.0 | 1.20.0 → 1.22.0 | 09/12/2026 | | | |
 | It11 | Transition | Integration, deployment and user manual | — | **v1.0.0** | — | — | before 15/12/2026 | | — | |
 
 ## Deviations from the calendar
 - **It1 (C1):** it did not end on 28/10 (E-10). Milestone 1 is still due 31/10 ([#57](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/57)) and C1 ended on **07/11/2026** ([#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8)), ten days later than planned. The real `server` and `client` versions are `1.2.0`, with no PATCH fixes. The release came out from `release/0.1.0` ([PR #86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)) and is tagged `v0.1.0` on `main`. `develop` starts It2 with product `0.2.0-SNAPSHOT` and both modules at `1.3.0-SNAPSHOT`.
-- **It2, It3 and It4:** planned for 04/11. The date of Milestone 2 on GitHub is 08/11, and the work has not started (to be reviewed in [[Meeting 6]]).
+- **It2 to It10 (dates of [[Meeting 6]]):** C1 ended on 07/11, so the delivery dates moved to the following Sundays, keeping the end of development on 09/12. Milestone 2 (It2, It3) is due **15/11**, Milestone 3 (It4, It5) **22/11**, Milestone 4 (It6, It7) **29/11**, Milestone 5 (It8) and Milestone 6 (It9) **06/12**, and Milestone 7 (It10) **09/12**. The work on It2 has not started. C4 (It4) moved from Milestone 2 to Milestone 3, so that each milestone holds what is delivered in its week.
 
 ## How to fill in this page
 When an iteration ends:
