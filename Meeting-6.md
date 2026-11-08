@@ -3,80 +3,132 @@
 | | |
 |---|---|
 | **Date** | Sunday, 8 November 2026 |
-| **Time** | 12:00 |
+| **Time** | 12:08 – 13:04 (56 min) |
 | **Place** | Discord, *Meetings* voice channel (recorded with Craig) |
 | **Chair** | Ignacio Romero Torres (coordinator) |
 | **Minutes taken by** | David Calzado Olmo |
-| **Iteration** | Milestone 2 (It2, It3, It4) |
+| **Iteration** | End of Iteration 1 (C1 released); Iterations 2 and 3 (C2, C3) |
 
-*Draft agenda: it will be completed before the meeting, and the minutes will be added after it.*
+*Times in brackets (h:mm:ss) point to the moment in the meeting recording where each topic was discussed.*
 
-## Agenda
-**Main goal:** leave Theory Assignment 1 ready for Friday 13 November. The second part covers other matters that cannot wait.
+## 1. Attendance and conduct
+| Member | Role | Attendance |
+|---|---|---|
+| Ignacio Romero Torres | Coordinator · Requirements | Present |
+| David Calzado Olmo | Requirements · Minutes | Present |
+| Marcos Loro Carrasco | Design | Present |
+| Denis-Alexandru Ionescu Telibasa | Design | Present (did not speak) |
+| Rodrigo Muñoz Martín | Analysis | Present |
+| Adam Gouram El Bouhali | Testing | Present |
+| Javier Villanueva Crespo | Implementation | Present |
 
-**Before the meeting:** each member reads the latest version of the report (Word file sent to the WhatsApp group) and brings their changes, brings their hours per RADIT discipline since Iteration 1 started, and reads PR #81.
+**Conduct of the meeting:**
+- The agenda and the latest version of the theory report were sent to the team before the meeting.
+- The meeting was held mostly in English, with some parts in Spanish.
+- Ignacio shared his screen with the agenda, the traceability page and PR #81.
 
-**Already approved, no need to discuss it:** the client uses Swing and the data stays in memory (D-030).
+## 2. Agenda
+1. Hours worked
+2. Planning: we are behind schedule
+3. Three quality attributes
+4. One client or several
+5. Maven modules: one submodule per component?
+6. Organising the report (PR #81, discount of the optimism of AI, review and upload)
+7. Ignacio's pull requests
+8. Changes in C1
+9. Testing and maintenance plan
+10. Any other business and next meeting
 
-### Part 1: Theory Assignment 1
-1. **Hours worked (10 min).** Each member who has worked says their hours per discipline, and they go in the *Real hours* table of [[Planification]]. Compare them with the estimate of C1 (22 hours with AI).
-2. **Planning: we are behind (15 min).** C1 was released on 7 November instead of 28 October (v0.1.0, #8). Decide the new dates, one owner for each sub-issue and the owners of the components (section 14.3 of the report). Proposal (D-028), keeping the end of development on 9 December:
+## 3. Review of previous decisions and action items (from [[Meeting 5]])
+| Action item | Who | Status at this meeting |
+|---|---|---|
+| Implementation of the C1 use cases | Javier | ✔ Done (PRs [#82](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/82) to [#85](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/85)) |
+| Testing of the C1 use cases | Adam | ✔ Done; C1 released as v0.1.0 with 233 tests ([#86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)) |
+| Change the date of Milestone 1 and record it ([#57](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/57)) | Ignacio | ✔ Done: the real end date of C1 (7 November) is on the traceability page |
+| Create the C4 issues | Ignacio | ✔ Done |
+| Add the Meeting 5 decisions to DECISIONS.md ([#52](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/52)) | Ignacio, David | ✔ Done |
+| Ask Ismael about the estimate and the `common` module ([#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34)) | Ignacio | ⏳ No answer yet (see 4.5) |
+| Rename the `release` and `hotfix` branches ([#53](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/53)) | Ignacio | ✔ Done |
+| Propose three quality attributes ([#54](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/54)) | Ignacio | ✔ Approved in this meeting (see 4.3) |
+| Turn the project context file into `AGENTS.md` ([#55](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/55)) | David | ✔ Done |
+| Requirements of C2 ([#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33)) | Whole team | ✔ Done; the analysis of C2 and C3 is in progress (Rodrigo) |
+| Tell Ignacio the hours worked and fill in the self-assessment | Whole team | ⏳ Partly done (see 4.1) |
 
-   | Week | Deliveries | Hours with AI | Hours per member |
-   |---|---|---|---|
-   | 09/11 to 15/11 | C2 and C3 | 32.5 | 4.6 |
-   | 16/11 to 22/11 | C4 and C5 | 52.8 | 7.5 |
-   | 23/11 to 29/11 | First part of C6, and C7 | 45.1 | 6.4 |
-   | 30/11 to 06/12 | It8 and It9 | 54.1 | 7.7 |
-   | 07/12 to 09/12 | C9 | 36.7 | 5.2 |
+## 4. Discussion and decisions
 
-3. **Three quality attributes (15 min).** The professor asks for three characteristics with at least one subcharacteristic each, and then for their impact on the requirements, a change request and an updated schedule (P.01.03, slide 13). We have to fulfil whatever we choose, so this proposal takes what C1 already does and what does not change the architecture:
+### 4.1 Hours worked
+- Javier has already sent his hours. Rodrigo will send his when he finishes his part of the iteration, and Adam explained which tests he has already done. *(0:00:00–0:02:11)*
+- Everyone sends their hours to David or Ignacio, by WhatsApp or Discord, so that they are recorded in the wiki and the report is coherent. *(0:02:05–0:03:04)*
 
-   | Attribute and subcharacteristic | Why it matters in a hospital | What it requires | What is left to do |
-   |---|---|---|---|
-   | **Security:** Non-repudiation | A clinical record has to prove who did what and when | Each critical operation records the user, date and time, and nobody can change it | Done in C1 (UC19). Each new component records its operations |
-   | **Functional suitability:** Functional appropriateness | Each profile only reaches the functions it needs | Access by role, and a controlled error for unauthorised actions | Done in C1 (UC18). Each new component checks the role |
-   | **Usability:** User error protection | A wrong date or health card number reaches the patient, and the staff work under time pressure | Validate formats and ranges in client and server, and confirm before deactivating or cancelling | Some validation is in C1. A small part of each new form |
+### 4.2 Planning: we are behind schedule
+- Ignacio changed the planned date of C1 from 28 October to 7 November, when it was finished, and made the first release (tag v0.1.0). The dates of the next iterations have to be changed. *(0:03:18–0:05:25)*
+- The proposal of the agenda delivers C2 and C3 in the week from 9 to 15 November. Javier and Rodrigo have exams next week: C2 could be ready by Wednesday, but C3 needs more time, so both are planned for the end of the week. *(0:06:14–0:08:35)*
+- Adam has no laptop this week; he can work in the mornings with another computer. If he cannot do the tests, Javier will have to do the implementation and the tests. *(0:12:14–0:14:32)*
+- **Decided:** C2 and C3 are due next Sunday, 15 November. On Wednesday there is a short meeting to review the final draft of the theory report. Ignacio changes the milestones and the dates after the meeting. *(0:09:57–0:11:15, 0:54:46)*
 
-   - **Who proposed them:** Ignacio has this action (#54), and he can bring his own proposal, because the issue has none yet. In his first version of the report, he gave the highest weights to Functional suitability (20), Security (20) and Reliability (15). David took those three for D-029 (PR #81), and after reading P.01.03 he changed the proposal to replace Reliability with Usability.
-   - **Why not Reliability:** availability of 99 %, circuit breaker, rollback in a database and recovery after a shutdown (slide 10) clash with having the data in memory (D-030). Only Maturity would fit, and C1 has no logging yet.
-   - **Why not the others:** Performance efficiency needs load tests, Compatibility needs real data exchange with systems that we simulate, and Portability adds little with one desktop client. Maintainability is the fallback: Testability with JaCoCo, which we need anyway for the test reports, but nobody has measured whether we reach its 75 % of branch coverage.
-   - **To confirm with Ismael:** the slides are examples, and one of them keeps the audit log in persistent records (slide 11), while ours is in memory (D-030). See the questions below.
-   - **To decide:** the three attributes, their weights and thresholds (sections 22 and 23 of the report), and who writes the impact, the change request and the updated schedule.
-4. **One client or several (5 min).** The assignment describes desktop and mobile clients, and web access with DICOM viewers (p. 1), and the Kickoff speaks of one Maven module per type of client (p. 11). More clients are not in the hours of the plan. Proposal: one desktop client, justified in the report (D-027).
-5. **Maven modules: one submodule per component? (15 min).**
-   - **Module or package:** a *module* is a subproject with its own `pom.xml`: it is built, tested and versioned by itself, and it declares what it depends on. A *package* is only a folder of Java code inside a module.
-   - **What we have (D-016):** three modules, `common`, `server` and `client`. C1 is the package `access` inside each of them, and the other components would be more packages.
-   - **What the documents say:** the assignment says that each component must be an individual Maven submodule (p. 7). The Kickoff speaks of one module per application (p. 11). They do not say the same, and Ismael has not answered (#34).
-   - **Options:**
+### 4.3 Three quality attributes
+- **Approved:** Security (non-repudiation), Functional suitability (functional appropriateness) and Usability (user error protection), as proposed in D-029. They were chosen because they do not force the team to change the plan. *(0:14:40–0:17:23)*
 
-     | Option | Example | For | Against |
-     |---|---|---|---|
-     | Keep one package per component | The packages `access` and `patients` inside `server` | Nothing has to be moved | It may not meet the assignment, and a component has no `pom.xml` or version of its own |
-     | One submodule per component, inside each application | The submodules `server/access`, `server/patients` and `client/access` | It meets both documents, and each component has its own `pom.xml`, version and dependencies | C1 has to be moved and the `pom.xml` files rewritten, there are many more modules to maintain, and those hours are not in the plan |
+### 4.4 One client or several
+- The specification says that the system must support desktop, mobile and web clients. Ignacio proposed keeping one desktop client, because developing more clients would take time that the team does not have. *(0:17:23–0:18:25)*
+- Marcos pointed out that the communication between client and server is simulated with local calls, so several clients would make no sense without a real server. Javier thinks that Ismael may mean that the connection with each type of client should be an interchangeable piece, and that it should be asked. *(0:18:25–0:20:20)*
+- **Decided:** one desktop client (D-027). The question is included in the email to Ismael (see 4.5). *(0:20:34–0:21:20)*
 
-   - **Why tomorrow:** only C1 is written, so moving it now costs the least. The modules also count in the rubric (configuration management, P.00.a, slide 11), and they go in the SCM plan of the report.
-   - **To decide:** what we do until Ismael answers next week. Proposal: if there is no answer by Wednesday 11, we use submodules, because they meet both documents.
-6. **Organising the report (10 min).**
-   - Approve or change PR #81, and confirm D-025.
-   - Agree how we discount the optimism of AI (D-026).
-   - Unless someone objects, the report stays in English, names no model, and leaves the meetings and the report itself out of the cost, as the plan approved in Meeting 4 does.
-   - Ignacio corrects the spreadsheet (E-15): the formula of It3, the estimate of C1 and the days.
-   - Moodle has no activity for this delivery yet (checked on 7 November). Ismael will tell us next week where to upload it and in which format.
-   - Everyone reviews the whole report by Wednesday 11, and the final version is ready on Thursday 12. Ignacio uploads it on Friday 13.
+### 4.5 Maven modules
+- The specification asks for one Maven submodule per component, and the Kickoff speaks of one module per application. Ismael has not answered #34. *(0:21:28–0:22:53)*
+- Javier needs to know it before starting the implementation of C2: one package per component is easier for him, but changing it later would mean rewriting C1 and the next components. Ignacio thinks that one submodule per component is better, because it meets both documents and only C1 has to be moved now. *(0:22:53–0:24:22, 0:28:14)*
+- **Decided:** Ignacio sends Ismael an email on Monday 9 November with all the questions of the agenda (Maven modules, clients and data in memory), and asks him in class if there is no answer. Javier waits for the answer before changing the structure of the modules. *(0:25:01–0:27:55)*
 
-### Questions for Ismael
-We agree them in the meeting, and we ask them next week:
-- **Maven:** the assignment says that each component must be a Maven submodule (p. 7), and the Kickoff speaks of one module per application (p. 11). We have three modules (`common`, `server` and `client`) with one package per component. Is that valid, or do you want one submodule per component?
-- **Clients:** the assignment describes desktop, mobile and web clients (p. 1). We only build a desktop client, and the contracts would allow others. Is that enough if we justify it in the report?
-- **Data in memory:** we do not use a database, so all the data, including the audit log, is kept in memory while the program runs. Is that valid?
+### 4.6 Organising the report
+- **PR #81 approved:** D-026 to D-031 (effect of AI on the plan, one desktop client, plan totals and recovery, critical quality characteristics, Swing and data in memory, operational assumptions). Nobody objected. *(0:29:24–0:31:44)*
+- **Optimism of AI:** David explained the three ways in which the report discounts it: the hours are estimated by the owner of each discipline and include reviewing what the AI produces, the estimate is corrected with the real hours, and a pessimistic scenario is tested in which AI only gives half of the expected saving. Nobody objected, so it stays as proposed (D-026). *(0:31:48–0:36:12)*
+- The report is long (about 50 pages). David will see whether it can be shortened. Everyone reviews it by Wednesday 11 November, and Ignacio uploads it on Friday 13 November. *(0:36:12–0:37:50, 0:55:19)*
 
-### Part 2: other matters
-7. **Ignacio's pull requests (5 min).** Ignacio approves the pull requests of the rest of the team as coordinator, and that stays as it is. His own pull requests #7 and #51, and the release #86, were merged without any approval (E-13). The Kickoff asks for one approval and an empty bypass list, even for the coordinator (pp. 12 and 13). The rule of the repository already asks for one approval, so decide who approves Ignacio's pull requests, and Ignacio checks that the bypass list is empty.
-8. **Changes in C1 (5 min).** UC18 and UC19 changed the contracts and classes (#15, #16 and #17), so Marcos and Denis have to update the diagrams, the `.vpp` and `doc/design/`. Decide whether the audit log should check a permission, as UC18 does, instead of a role.
-9. **Testing and maintenance plan (10 min).** Adam leads the testing. The testing plan, the test cases, the test reports with Maven (Surefire and JaCoCo), the maintenance plan and its reports are delivered on 15 December and are 45 % of the lab rubric, and they are not in the plan yet. Proposal: inside It11. Decide when it starts, and who writes the maintenance plan.
-10. **Any other business and next meeting.**
+### 4.7 Ignacio's pull requests
+- David pointed out that some pull requests of Ignacio were merged without the approval of another member, such as the last change to the component template. Ignacio explained that they were small changes made late at night, and that he cannot ask someone to approve them at that time. *(0:37:50–0:41:58)*
+- David and Adam agreed that Ignacio can merge small changes himself. Javier proposed changing the rule in the guidelines if that is what the team does. Nothing was changed yet: D-001 still asks for the approval of a member who is not the author. *(0:40:08–0:41:05)*
 
-### Reminders, without discussion
-- Each member uploads their own work with their own account, because the professor uses GitHub Insights to see who did what. Adam does not appear as the author of any commit yet.
-- Fill in Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]], and Iteration 0 if it is missing.
+### 4.8 Changes in C1
+- The design of C1 has to be updated with the changes made during the implementation of UC18 and UC19. Marcos asked where to get the latest Visual Paradigm project: it is the one in the `doc` folder of `develop`, which is the single source of truth. *(0:43:57–0:46:30)*
+- Marcos will add the changes of C1 when he does his part of the design of C2. *(0:46:31–0:46:39)*
+
+### 4.9 Review comments on the diagrams
+- Marcos said that the review comments that Javier writes with the help of his AI agent ask for many small corrections, and that fixing each one with its own pull request slows the team down. *(0:46:39–0:48:14)*
+- **Agreed:** minor inaccuracies are written down and fixed together later; only important problems are fixed at once. Rodrigo uploads his analysis first, and then Marcos makes the small corrections. *(0:48:14–0:51:02)*
+
+### 4.10 Rodrigo cannot access GitHub
+- Rodrigo cannot log in to GitHub because of the two-factor verification, so he cannot upload his analysis of C2 and C3. The team helps him after the meeting. *(0:42:57–0:43:54, 0:45:16–0:46:30, 0:51:02–0:51:49)*
+
+### 4.11 Testing and maintenance plan
+- The testing plan, the test cases, the Maven test reports and the maintenance plan are delivered on 15 December, inside Iteration 11. Adam leads this work, and the rest of the team helps him when they finish their own tasks. *(0:51:49–0:53:22)*
+- David pointed out that it is part of the planning, so it should be planned from the beginning. Adam starts it as soon as he has his laptop, this week or next weekend. *(0:53:22–0:54:40)*
+
+### 4.12 Self-assessment and closing
+- David reminded everyone to send their hours, to fill in Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]], and to read the report before Friday. *(0:37:04, 0:42:27, 0:55:19–0:55:47)*
+
+## 5. Action items
+| Who | What | When | Issue |
+|---|---|---|---|
+| Ignacio | Change the dates of the milestones and the traceability page | After this meeting | |
+| Ignacio | Email Ismael the questions about Maven modules, clients and data in memory, and ask him in class if there is no answer | Monday 9 November | [#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34) |
+| Ignacio | Correct the effort spreadsheet: formula of It3, estimate of C1 and days | Before 13 November | |
+| Ignacio | Merge PR #81 | After this meeting | [#80](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/80) |
+| Ignacio | Upload the theory report to Moodle | Friday 13 November | |
+| Whole team | Review the theory report | Wednesday 11 November | |
+| David | See whether the report can be shortened, and apply the team's corrections | Thursday 12 November | |
+| Rodrigo | Upload the analysis of C2 and C3 with a pull request, once he has access to GitHub | As soon as possible | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33) |
+| Marcos, Denis | Design of C2 and C3, including the changes of C1 | Sunday 15 November | |
+| Javier | Implementation of C2 and C3, after the answer about the Maven modules | Sunday 15 November | |
+| Adam | Testing of C2 and C3, and start of the testing and maintenance plan | Sunday 15 November | |
+| Whole team | Send the hours worked and fill in the self-assessment | Before Wednesday 11 November | |
+
+## 6. Hours
+- **Meeting:** 56 min × 7 attendees = **6.5 person-hours**.
+
+## 7. Errors detected
+- The dates of Milestone 2 and the next milestones no longer match the plan, because C1 ended ten days late.
+- Some pull requests were still merged by their author without the approval of another member (E-13).
+- An outdated Visual Paradigm project was shared outside the repository; the valid one is always in `doc/` on `develop`.
+- Rodrigo has lost access to GitHub because of the two-factor verification.
+
+**Next meeting:** Wednesday, 11 November 2026 (short meeting to review the final draft of the theory report).
