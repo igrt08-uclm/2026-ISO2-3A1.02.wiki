@@ -37,10 +37,12 @@ The estimate is kept in the [effort spreadsheet](https://docs.google.com/spreads
 
 Each member sends the hours worked until each milestone (E-03), and they are written here to compare them with the estimate. The estimate is not overwritten.
 
+The detail is kept in the *Real hours* workbook: one row per task with member, iteration, component, RADIT discipline and hours, and a summary by iteration, discipline and member. *Other* covers work outside RADIT, such as planning or preparing the AI agents. Meetings are not counted there, because their hours are in each minutes page. Figures given as a range are counted at the midpoint and marked *to confirm*.
+
 | It | Component | Estimate with AI | Real hours | Reported by |
 |---|---|---|---|---|
-| 1 | C1 | 22 | *pending* | |
-| 2 | C2 | 20.5 | *pending* | |
+| 1 | C1 | 22 | 17.75 so far (D 2, I 9.75, T 1, Other 5) | Javier, Denis, Adam; the rest pending |
+| 2 | C2 | 20.5 | 1 so far (D 1) | Marcos |
 | 3 | C3 (register, modify) | 12 | *pending* | |
 | 4 | C4 | 20.2 | *pending* | |
 
