@@ -43,7 +43,7 @@ The detail is kept in the *Real hours* workbook: one row per task with member, i
 |---|---|---|---|---|
 | 0 | Inception | Fixed cost | 12 so far (R 4, Other 8) | David; the rest pending |
 | 1 | C1 | 22 | 31.75 so far (R 2, D 2, I 9.75, T 1, Other 17) | Javier, Denis, Adam, David; the rest pending |
-| 2 | C2 | 20.5 | 1 so far (D 1) | Marcos |
+| 2 | C2 | 20.5 | 7 so far (A 6, D 1) | Rodrigo, Marcos |
 | 3 | C3 (register, modify) | 12 | *pending* | |
 | 4 | C4 | 20.2 | *pending* | |
 
