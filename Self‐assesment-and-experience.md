@@ -17,7 +17,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
-| **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed |  |  | 😌 Calm |  |  |
+| **It1** – C1 Access and security |  | 😫 Overwhelmed |  | 🤒 Sick | 😌 Calm |  |  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
 | **It4** – C4 Clinical orders |  |  |  |  |  |  |  |
@@ -71,6 +71,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | 29/10/2026 | It0 – Inception | 🤔 Unsure | I'm not sure about how this project is going to develop over time, as if we accidentally made bad decisions, its going to cause a headache later on. |
+| 10/11/2026 | It1 – C1 Access and security | 🤒 Sick | I really dislike the project more and more the longer it goes for. I hope my future self will either work elsewhere or be supervised by someone who will worry about ISO instead. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
