@@ -31,7 +31,7 @@
 3. **Theory Assignment 1, version 0.7 (20 min).** The assignment (p. 8) asks for three things, and the report has them: the plan with its trade-offs justified (Part I), the configuration management plan with the nine elements of the theory (Part II, table 11.6), and the quality plan with the characteristics justified for a hospital and the procedures to inspect, control and improve them (Part III). There is no page limit. What still needs a decision of the team:
    - The **weights** of the quality model (section 22.1) and the **thresholds** of section 23: the three critical characteristics were approved in Meeting 6 (D-029), but not the numbers.
    - The **component owners** (section 14.3): a proposal by discipline affinity; one owner signs off each component.
-   - The **real hours of C1** (section 10.3): 51 hours reported against 22 estimated (Ignacio's are an estimate to confirm), and Implementation took more than twice its estimate. Most of the difference (31 hours) is work outside the estimate: coordination, agendas and minutes, agents and this report. The analysis hours of C1 are still missing.
+   - The **real hours of C1** (section 10.3): 55 hours reported against 22 estimated, from the seven members (Ignacio's are an estimate to confirm), and Implementation took more than twice its estimate. Most of the difference (31 hours) is work outside the estimate: coordination, agendas and minutes, agents and this report.
    - The **component tag** of the component issue template (`<component>-v<version>`): the report (section 19) only defines product tags (`v0.x.0`). Either the line is removed from the template, or the tag is added to the report.
    - D-032 and D-033, if they were not closed in point 2.
 
