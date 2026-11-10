@@ -68,18 +68,34 @@
    - **Testing (Adam): done.** He sets a JaCoCo coverage threshold per release. Adam has already added JaCoCo to the parent pom ([PR #90](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/90), approved, CI green): the coverage of C1 is **93 % of lines and 91 % of branches** (client 90.6 % / 80.8 %, common 92.6 %, server 100 % / 99 %), and the build fails below 80 % of lines and 70 % of branches. To decide: approve that floor as **D-033** and merge #90. He also writes the test cases by hand before coding (for each requirement: one normal case, at least two error cases and one permissions case); it is a good model for the tests of C2 and C3 and for the testing plan of 15 December.
    - **What we already have:** one desktop client (D-027), and two of his quality characteristics match ours (Security with non-repudiation, and Usability with user error protection).
 
-3. **Theory Assignment 1, version 0.7 (20 min).** The assignment (p. 8) asks for three things, and the report has them: the plan with its trade-offs justified (Part I), the configuration management plan with the nine elements of the theory (Part II, table 11.6), and the quality plan with the characteristics justified for a hospital and the procedures to inspect, control and improve them (Part III). There is no page limit. What still needs a decision of the team:
+3. **Review of AGENTS.md with what we saw in class (10 min).** Proposed by Javier. Today AGENTS.md only says that the team designs the tests and the agent writes and runs them (`agents/architecture.md`). What the class adds:
+   - **Tests the way they were explained in class** (lab session S.04.01 *JUnit 6*, topic T.4):
+
+     | Who | What | Source |
+     |---|---|---|
+     | 👥 We | Design the cases in a table: equivalence classes, boundary values and error guessing, combined with *each use* or *pairwise*. Each expected result comes from a requirement, not from what the code does today | S.04.01, slides 19 and 21; T.4 (T.04.04, T.04.05) |
+     | 🤖 Agent | Writes the JUnit 6 code from our table: `org.junit.jupiter` (never JUnit 4), one method per case, `@DisplayName` in English, arrange – act – assert, without touching the production code | S.04.01, slide 22 |
+     | 🤖 Agent | Runs `mvn verify` and explains each failure: is the error in the test or in the code? | S.04.01, slides 22 and 23 |
+     | 👥 We | A bug in the code gets an issue and a `bugfix/…` branch. The expected value is **never** changed just to make a test pass | S.04.01, slide 23 |
+
+     In the assessment, the design of the cases counts for more than the coverage percentage or the JUnit code (S.04.01, slide 19). The testing deliverable of 15 December asks for at least 75 % coverage (slide 25); our floor is 80 % of lines and 70 % of branches (D-033), checked by the build.
+   - **The professor's repository as a reference.** When the agent has a doubt, it may read [IsmaelCaballero/PrISO2-25-26](https://github.com/IsmaelCaballero/PrISO2-25-26), explain how he solved it, and wait for the team to decide. Only as inspiration: never copy code or text. His stack is different (Spring Boot, JavaFX, H2, documents in Spanish), so rule 6 of AGENTS.md (no new dependencies or tools) still applies.
+   - **Also outdated in AGENTS.md if D-032 is approved:** the *Versions* row (one version per component instead of one for server and client) and the code structure in `agents/architecture.md`.
+   - **Branch for the tests:** the slides use `feature/pruebas-<uc>`. Our rule (D-015) puts the tests of a use case in its own branch, `feature/UCxx-server` or `feature/UCxx-client`. Keep ours?
+   - **To decide:** the new rules, and who writes them. Changing AGENTS.md needs the approval of the team (rule 9), in a pull request reviewed by another member.
+
+4. **Theory Assignment 1, version 0.7 (20 min).** The assignment (p. 8) asks for three things, and the report has them: the plan with its trade-offs justified (Part I), the configuration management plan with the nine elements of the theory (Part II, table 11.6), and the quality plan with the characteristics justified for a hospital and the procedures to inspect, control and improve them (Part III). There is no page limit. What still needs a decision of the team:
    - The **weights** of the quality model (section 22.1) and the **thresholds** of section 23: the three critical characteristics were approved in Meeting 6 (D-029), but not the numbers.
    - The **component owners** (section 14.3): a proposal by discipline affinity; one owner signs off each component.
    - The **real hours of C1** (section 10.3): 55 hours reported against 22 estimated, from the seven members (Ignacio's are an estimate to confirm), and Implementation took more than twice its estimate. Most of the difference (31 hours) is work outside the estimate: coordination, agendas and minutes, agents and this report.
    - The **component tag** of the component issue template (`<component>-v<version>`): the report (section 19) only defines product tags (`v0.x.0`). Either the line is removed from the template, or the tag is added to the report.
    - D-032 and D-033, if they were not closed in point 2.
 
-4. **Closing the report (5 min).** David applies the agreed changes on Thursday 12: accept the tracked changes, remove Annex D, the editor's note and the comments, update the table of contents and set version 1.0. Ignacio uploads it on Friday 13 in the format Ismael tells us. If Ismael has not said where, Ignacio asks him on Thursday.
+5. **Closing the report (5 min).** David applies the agreed changes on Thursday 12: accept the tracked changes, remove Annex D, the editor's note and the comments, update the table of contents and set version 1.0. Ignacio uploads it on Friday 13 in the format Ismael tells us. If Ismael has not said where, Ignacio asks him on Thursday.
 
-5. **Status of C2 and C3 (5 min).** What is done and what is missing for Sunday 15: the analysis was merged on 8 November (#87); design (Marcos, Denis), implementation after the move of C1 (Javier) and tests (Adam).
+6. **Status of C2 and C3 (5 min).** What is done and what is missing for Sunday 15: the analysis was merged on 8 November (#87); design (Marcos, Denis), implementation after the move of C1 (Javier) and tests (Adam).
 
-6. **Any other business and next meeting.**
+7. **Any other business and next meeting.**
 
 ### Reminders, without discussion
 
