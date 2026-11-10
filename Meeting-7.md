@@ -42,6 +42,8 @@
 6. **Any other business and next meeting.**
 
 ### Reminders, without discussion
-- Hours: Rodrigo sends the analysis hours of C1 (It1), and Ignacio confirms the estimate of his own hours (31 h). They go in the *Real hours* section of [[Planification]].
+
+- Fill self-assesment please ;(
+
 - [PR #88](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/88) (README) needs one approval.
 - If D-032 is approved, the [[Traceability and releases]] page and the issue titles change to one version per component.
