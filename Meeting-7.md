@@ -21,9 +21,19 @@
 2. **The professor's reference repository (15 min).** What it means for us:
    - **Maven modules (Javier) – proposal D-032, to approve: one submodule per component.** He uses one Maven submodule per component, as the assignment asks (p. 7). Proposal: `server` and `client` become aggregators with one submodule per component (for example `server/c1-access` and `client/c1-access`), and `common` keeps the contracts. Javier moves C1 to its two submodules before implementing C2, in a feature branch with a pull request, and each component gets its own version (C1 1.0.0 → 1.2.0, C2 1.0.0 → 1.1.0…). Version 0.7 of the report is already written this way. To decide: approve D-032, when the move is done and how long it takes.
    - **Database (Ignacio).** He stores the data in an H2 database because **Reliability** is one of his critical characteristics, and recovering the data (recoverability) is part of it. Reliability is not one of ours (D-029), so a database is not needed for our quality plan: the data stays in memory (D-030), unless Ismael says that the assignment requires it. What our three characteristics do ask of us, and what his repository shows for each one:
-     - *Security, non-repudiation:* his audit log cannot be modified and survives a restart. Ours is in memory and disappears when the program closes; the report says so (section 22.2). To decide whether that is acceptable, or whether the audit log alone is written to a file (an append-only text file behind the same interface, a small change).
-     - *Functional suitability, functional appropriateness:* he has one test per operation for a user without the role (deny by default). Our Annex A (item S) and NFR02 ask the same. From C2 on, every use case has a test where a user without the permission gets a controlled error.
-     - *Usability, user error protection:* he validates each form in the view before calling the server, and asks for confirmation before destructive actions. NFR03 asks the same, and the forms of UC17 (parameters and catalogue) are the first ones where it applies.
+
+     | Our quality | 🧑‍🏫 What Ismael has | 📦 What we have now | 🛠️ What we have to do |
+     |---|---|---|---|
+     | 🔒 **Security** · non-repudiation | An audit log that nobody can modify and that survives a restart (database + chained hash) | ⚠️ The audit log of C1 (UC19): the system cannot change it, but it is in memory and is lost when the program closes (the report says so, section 22.2) | **Decide:** accept it as it is, or save only the audit log to a file that is only appended to, behind the same interface (small change) |
+     | ✅ **Functional suitability** · functional appropriateness | One test per operation for a user without the role: everything is denied unless allowed | ✅ C1 checks the role (UC18); Annex A (item S) and NFR02 ask for it | **From C2 on:** every use case has a test where a user without the permission gets a controlled error |
+     | 🧾 **Usability** · user error protection | Each form is validated in the view before calling the server, and destructive actions ask for confirmation | ⚠️ Part of the validation in the forms of C1; NFR03 asks for it in the client and the server | **From UC17 on:** validate formats and ranges in the client and the server, and ask for confirmation before deactivating or cancelling |
+
+     **What we have to do**
+
+     - [ ] Decide on the audit log: in memory, as now, or also in a file (this meeting)
+     - [ ] C2 and C3: one test per use case with a user without the permission (Adam)
+     - [ ] Forms of UC17 and UC12: validation in the client and the server, and confirmation before deactivating (Javier; Adam checks it)
+
    - **Environments and rollback (Ignacio): nothing new to build.** The configuration plan has to say how versions are released (assignment, p. 8; T.2.01, slide 13), and a release plan that does not say what to do when a version fails is incomplete. Ismael's plan has a lot of it because he has a real server and a database. Ours only describes what we already have and already use, so it costs no hours. It is written in section 19.9 of version 0.7:
 
      | | Ismael's repository | Our proposal (section 19.9) |
@@ -34,6 +44,43 @@
      | **Rollback** | Check out the tag, build, deploy that server/client pair and restore the database copy of that version | Three steps: check out the last good tag, `mvn clean verify`, start server and client. No database step, because the data is created again at start-up (D-030) |
      | **Faulty version** | Fixed with a hotfix branch, `0.4.x` or `1.0.x` | The same: the faulty tag is never deleted, and the fix is a new PATCH version (sections 17.5 and 19.6) |
      | **Backups** | Daily copy of the database from the alpha on | Not needed: there is no stored data |
+
+
+     **Environments: his and ours**
+
+     ```mermaid
+     flowchart LR
+       subgraph P["Ismael: 5 environments, each with its own H2 database"]
+         direction LR
+         p1[dev] --> p2[test] --> p3[alpha] --> p4[beta] --> p5[demo]
+       end
+       subgraph O["Us: the 3 places we already use"]
+         direction LR
+         o1["Each laptop<br/>feature branch, -SNAPSHOT"] -->|pull request| o2["CI on GitHub<br/>mvn -B verify"] -->|release| o3["Tag on main<br/>v0.x.0"]
+       end
+     ```
+
+     **Rollback: his and ours**
+
+     ```mermaid
+     flowchart LR
+       subgraph P2["Ismael"]
+         direction LR
+         a1["New version fails"] --> a2["Check out<br/>the last good tag"] --> a3["Build"] --> a4["Deploy server<br/>and client"] --> a5["Restore the copy<br/>of the database"]
+       end
+       subgraph O2["Us"]
+         direction LR
+         b1["New version fails"] --> b2["Check out<br/>the last good tag"] --> b3["mvn clean verify"] --> b4["Run server<br/>and client"]
+         b1 -.->|then| b5["Fix in a hotfix branch:<br/>new PATCH version"]
+       end
+     ```
+
+     **What we have to do**
+
+     - [x] Each laptop, the CI and the tags on `main`: they already exist
+     - [x] Section 19.9 is written in version 0.7 of the report
+     - [ ] Ignacio confirms section 19.9 and the release labels of section 19.8 in this meeting
+     - Nothing to build, install or configure: no deployment profiles, no installer, no database copies
 
      To decide: keep section 19.9 as it is. Ignacio also checks section 19.8 (alpha at the end of It5, beta at the end of It9, release candidate at the end of It10, final 1.0.0 on 15 December), because the release plan is his.
    - **Testing (Adam): done.** He sets a JaCoCo coverage threshold per release. Adam has already added JaCoCo to the parent pom ([PR #90](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/90), approved, CI green): the coverage of C1 is **93 % of lines and 91 % of branches** (client 90.6 % / 80.8 %, common 92.6 %, server 100 % / 99 %), and the build fails below 80 % of lines and 70 % of branches. To decide: approve that floor as **D-033** and merge #90. He also writes the test cases by hand before coding (for each requirement: one normal case, at least two error cases and one permissions case); it is a good model for the tests of C2 and C3 and for the testing plan of 15 December.
