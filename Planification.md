@@ -41,9 +41,9 @@ The detail is kept in the *Real hours* workbook: one row per task with member, i
 
 | It | Component | Estimate with AI | Real hours | Reported by |
 |---|---|---|---|---|
-| 0 | Inception | Fixed cost | 27.25 so far (R 8.25, Other 19) | Ignacio (estimate to confirm), David, Adam; the rest pending |
-| 1 | C1 | 22 | 51 so far (R 4, D 5, I 9.75, T 1.25, Other 31) | Ignacio (estimate to confirm), Javier, Denis, Marcos, Adam, David; analysis pending |
-| 2 | C2 | 20.5 | 7 so far (A 6, D 1) | Rodrigo, Marcos |
+| 0 | Inception | Fixed cost | 29.25 so far (R 8.25, A 2, Other 19) | Ignacio (estimate to confirm), David, Rodrigo, Adam; the rest pending |
+| 1 | C1 | 22 | 55 (R 4, A 4, D 5, I 9.75, T 1.25, Other 31) | All seven members (Ignacio's are an estimate to confirm) |
+| 2 | C2 | 20.5 | 1 so far (D 1) | Marcos |
 | 3 | C3 (register, modify) | 12 | *pending* | |
 | 4 | C4 | 20.2 | *pending* | |
 
