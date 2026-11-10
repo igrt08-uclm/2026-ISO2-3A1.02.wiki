@@ -46,34 +46,16 @@
      | **Backups** | Daily copy of the database from the alpha on | Not needed: there is no stored data |
 
 
-     **Environments: his and ours**
+     **Environments**
 
-     ```mermaid
-     flowchart LR
-       subgraph P["Ismael: 5 environments, each with its own H2 database"]
-         direction LR
-         p1[dev] --> p2[test] --> p3[alpha] --> p4[beta] --> p5[demo]
-       end
-       subgraph O["Us: the 3 places we already use"]
-         direction LR
-         o1["Each laptop<br/>feature branch, -SNAPSHOT"] -->|pull request| o2["CI on GitHub<br/>mvn -B verify"] -->|release| o3["Tag on main<br/>v0.x.0"]
-       end
-     ```
+     - 🧑‍🏫 **Ismael:** 💻 dev → 🧪 test → 🅰️ alpha → 🅱️ beta → 🎬 demo, and each one has its own 🗄️ database
+     - 👥 **Us:** 💻 each laptop (`-SNAPSHOT`) → ⚙️ CI on GitHub (`mvn -B verify`) → 🏷️ tag on `main` (`v0.x.0`)
 
-     **Rollback: his and ours**
+     **Rollback when a new version fails**
 
-     ```mermaid
-     flowchart LR
-       subgraph P2["Ismael"]
-         direction LR
-         a1["New version fails"] --> a2["Check out<br/>the last good tag"] --> a3["Build"] --> a4["Deploy server<br/>and client"] --> a5["Restore the copy<br/>of the database"]
-       end
-       subgraph O2["Us"]
-         direction LR
-         b1["New version fails"] --> b2["Check out<br/>the last good tag"] --> b3["mvn clean verify"] --> b4["Run server<br/>and client"]
-         b1 -.->|then| b5["Fix in a hotfix branch:<br/>new PATCH version"]
-       end
-     ```
+     - 🧑‍🏫 **Ismael:** ❌ new version fails → ⏪ check out the last good tag → 🔨 build → 🚀 deploy server and client → 🗄️ restore the database copy
+     - 👥 **Us:** ❌ new version fails → ⏪ check out the last good tag → 🔨 `mvn clean verify` → ▶️ run server and client
+     - 🩹 **Both:** the faulty tag is never deleted; the fix is a new PATCH version in a hotfix branch
 
      **What we have to do**
 
