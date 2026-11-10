@@ -58,6 +58,8 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | 28/10/2026 | Analysis | 😰 Anxious | I feel anxious because there are several things which I have never dealt with before. I think it is because I am a bit afraid and lost. But I also think things will change along the way. |
+| 10/11/2026 | It1 – C1 Access and security | 😰 Anxious | I am anxious since we are late in the planning. The week of Santa Tecla has been hard. |
+
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
