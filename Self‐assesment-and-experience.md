@@ -17,7 +17,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
-| **It1** – C1 Access and security |  | 😫 Overwhelmed |  | 🤒 Sick | 😌 Calm | 😫 Overwhelmed |  |
+| **It1** – C1 Access and security |  | 😫 Overwhelmed |  | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
 | **It4** – C4 Clinical orders |  |  |  |  |  |  |  |
