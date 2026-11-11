@@ -104,16 +104,17 @@
 | Who | What | When | Issue |
 |---|---|---|---|
 | Ignacio | Wait for Ismael's answer, and tell the team | This afternoon | [#34](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/34) |
-| Javier | Write the audit log to an append-only file, if Ismael does not answer | After the answer | |
-| Javier | Move C1 to its two submodules (D-032), before implementing C2 | Before C2 | |
-| David | Pull request with D-032, D-033 and the changes to AGENTS.md (professor's repository as inspiration, tests designed by the team, Javadoc) | 12 November | |
-| David | Final version of the report: approved weights and thresholds, AI tools, meeting hours, AI saving in implementation, several components per iteration, tests written by other members | 12 November | |
-| Ignacio | Upload the theory report to Moodle | Friday 13 November | |
+| Javier | Write the audit log to an append-only file, if Ismael does not answer | After the answer | [#94](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/94) |
+| Javier | Move C1 to its two submodules (D-032), before implementing C2 | Before C2 | [#93](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/93) |
+| David | Pull request with D-032, D-033 and the changes to AGENTS.md (professor's repository as inspiration, tests designed by the team, Javadoc) | 12 November | [#91](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/91) (merged) |
+| David | Final version of the report: approved weights and thresholds, AI tools, meeting hours, AI saving in implementation, several components per iteration, tests written by other members | 12 November | Done (version 1.0) |
+| Ignacio | Upload the theory report to Moodle | Friday 13 November | [#95](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/95) |
 | Marcos, Denis | Design of C2 and C3 | Today | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33), [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) |
-| Javier | Implementation of C2 and C3 | Sunday 15 November | |
-| Adam | Tests of C2 and C3 | Sunday 15 November | |
-| Ignacio, Javier | Record in the issues of C1 who wrote and who uploaded each test (UC22: Adam, uploaded by Ignacio and Javier; UC19 and UC18: Javier) | Before the report is uploaded | |
-| Whole team | Fill in the self-assessment of Iteration 1, and attend the lab class next week | Next week | |
+| Javier | Implementation of C2 and C3 | Sunday 15 November | [#40](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/40), [#39](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/39), [#43](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/43), [#42](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/42), [#46](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/46), [#45](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/45) |
+| Adam | Tests of C2 and C3 | Sunday 15 November | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33), [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) |
+| Ignacio, Javier | Record in the issues of C1 who wrote and who uploaded each test (UC22: Adam, uploaded by Ignacio and Javier; UC19 and UC18: Javier) | Before the report is uploaded | Done: [#12](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/12) to [#17](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/17), [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) |
+| Whole team | Fill in the self-assessment of Iteration 1, and attend the lab class next week | Next week | [#97](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/97) |
+| Ignacio | Change the issue titles to one version per component (D-032) | When C1 is moved | [#96](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/96) |
 
 ## 6. Hours
 - **Meeting:** 49 min × 6 attendees (Adam only joined at the end) = **4.9 person-hours**.
