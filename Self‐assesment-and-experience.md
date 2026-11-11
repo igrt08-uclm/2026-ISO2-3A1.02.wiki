@@ -107,7 +107,8 @@ Compulsory according to the project wording (page 7): every member writes an ind
 ### Adam Gouram (Testing)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
-| | | | |
+| 11/11/2026 | It0 – Inception: project plan | 😐 Indifferent | In Iteration 0 there was no testing work yet, so my part was only the requirements and the planning meetings. I followed what the team decided, but I did not feel very involved because my discipline starts later. |
+| 11/11/2026 | It1 – C1 Access and security | 😓 Frustrated | My laptop was being repaired during most of this iteration, so I could not work as much as I wanted. I designed the tests of UC22 and the test users of the simulated SSO, but other members had to upload them and Javier wrote the tests of UC19 and UC18. At the end I added JaCoCo to the build. In the next iterations I want to design the test cases earlier and upload my own work. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
