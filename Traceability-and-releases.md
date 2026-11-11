@@ -1,6 +1,6 @@
 # Traceability and releases
 
-> **Status:** approved in [[Meeting 4]] (25/10/2026). The versions follow D-014, and the dates are those of the [[Planification]].
+> **Status:** approved in [[Meeting 4]] (25/10/2026). The versions follow D-014 and D-032, and the dates are those of the milestones after [[Meeting 6]] (D-028).
 
 This page links each iteration with its component, its use cases, the versions it releases, and the diagrams, issues, pull requests and tags that implement it.
 

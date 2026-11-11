@@ -3,14 +3,14 @@
 
 # Welcome to the 2026-ISO2-3A1.02 wiki!
 
-Lab project of **Software Engineering II** (UCLM, academic year 2026/27). We plan and build the **Radiodiagnostics and Medical Imaging Management System** of SESCAM: a client–server application for patients, physicians, admissions staff and system administrators. The project follows the Unified Process, and we use AI agents (GitHub Copilot) to help in each iteration: *the agent suggests, we decide*.
+Lab project of **Software Engineering II** (UCLM, academic year 2026/27). We plan and build the **Radiodiagnostics and Medical Imaging Management System** of SESCAM: a client–server application for patients, physicians, admissions staff and system administrators. The project follows the Unified Process, and we use AI agents (GitHub Copilot, and others when its quota runs out, D-034) to help in each iteration: *the agent suggests, we decide*.
 
 This wiki is the reading guide of the project: every plan, record and decision is linked from here.
 
 ## Where we are
 | | |
 |---|---|
-| **Current phase** | Elaboration – end of Iteration 1 (C1 Access and security) and Iteration 2 (C2 Configuration and integrations) |
+| **Current phase** | Iteration 1 released as v0.1.0 (C1 Access and security). In progress: Iterations 2 and 3 (C2 Configuration and integrations, C3 Patients), due 15 November |
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
 | **Latest meeting** | [[Meeting 7]] – 11 November 2026 |
@@ -52,4 +52,4 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | Marcos Loro Carrasco | Design | [LinkedIn](https://www.linkedin.com/in/marcos-loro-carrasco-0b1b67335/) |
 | Denis-Alexandru Ionescu Telibasa | Design | [LinkedIn](https://www.linkedin.com/in/denis-ionescu-594893404/?isSelfProfile=true) |
 | Javier Villanueva Crespo | Implementation | [LinkedIn](https://www.linkedin.com/in/javier-villanuevacrespo/) |
-| Adam Gouram | Testing | [LinkedIn](https://www.linkedin.com/in/adam-gouram-el-bouhali-a6015a339/) |
+| Adam Gouram El Bouhali | Testing | [LinkedIn](https://www.linkedin.com/in/adam-gouram-el-bouhali-a6015a339/) |

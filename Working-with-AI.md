@@ -1,8 +1,8 @@
 # Working with AI
 
-How the team uses AI agents (GitHub Copilot, D-006) to build the project. The agents follow [AGENTS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/AGENTS.md); this page explains the same way of working to the team.
+How the team uses AI agents (GitHub Copilot, D-006, and other agents when its quota runs out, D-034) to build the project. The agents follow [AGENTS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/AGENTS.md); this page explains the same way of working to the team.
 
-> **Status:** in `AGENTS.md` since 29/10/2026 (PR [#61](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/61)); decision D-025 is to be confirmed in [[Meeting 6]].
+> **Status:** in `AGENTS.md` since 29/10/2026 (PR [#61](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/61)); decision D-025, extended in [[Meeting 7]] by D-034 (tests, Javadoc and the professor's repository).
 
 ## The method: Spec-Driven Development (SDD)
 The AI never writes code on its own. It works from a **specification** (what to build) and a **design** (how), both made by us, and before writing any code it asks its doubts and writes a **plan** that a member approves.
@@ -16,7 +16,7 @@ This is what the assignment asks for: the AI works with development descriptors 
 | Analysis | Analysis diagrams in Visual Paradigm | Can propose PlantUML (D-008) |
 | Design | Design diagrams and contracts; put the approved diagrams in `doc/design/` | Can propose PlantUML (D-008) |
 | Implementation | Approve the plan, review the code and the pull request | Plans and implements what was designed |
-| Testing | Design the tests | Writes and runs the tests |
+| Testing | Design the test cases in a table: equivalence classes, boundary values and error guessing (lab session S.04.01, D-034) | Writes one JUnit 6 test per case and runs them; explains each failure |
 
 The AI suggests and the team decides (D-008): it never takes requirements, design or architecture decisions.
 
@@ -62,5 +62,9 @@ After each step, `mvn -B verify` must be green; the agent commits and ticks the 
 - Never commit to `main` or `develop`; never `git push --force` or `git reset --hard`.
 - Commits with your own name, in the format `feat(UC22): summary (#13)`, without AI signatures.
 - Ask the team before creating packages or modules, or changing a `pom.xml`, the CI or the templates.
+- Never change an expected value to make a test pass. The build fails below 80 % of lines or 70 % of branches (D-033).
+- The agent writes the Javadoc of each class and public method when it writes them (D-034).
+- The professor's repository is only an inspiration: the agent may explain how it solves a problem, but nothing is copied and the team decides (D-034).
+- Always name the component with its version (`C2 1.1.0`), also in the issue titles (D-032).
 - If the agent corrects a mistake that could happen again, add the lesson to [[Errors and lessons learned]].
 - Write down your hours, with AI and the estimate without AI (see [[Planification]]).

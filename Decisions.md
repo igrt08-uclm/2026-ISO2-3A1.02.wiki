@@ -31,7 +31,7 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-022 | No deletion | Records are deactivated or cancelled, never deleted. |
 | D-023 | Data ownership | Each component owns its data; interfaces of later components are simulated (extends D-016). |
 | D-024 | Patient discharge | Discharging a patient deactivates the record and cancels their appointments. |
-| D-025 | Working with AI | Spec-Driven Development: the agent reads, asks, plans and waits for a yes before coding (approved in Meeting 6). |
+| D-025 | Working with AI | Spec-Driven Development: the agent reads, asks, plans and waits for a yes before coding (in force since PR #61; extended by D-034 in Meeting 7). |
 | D-026 | Effect of AI on the plan | Disciplines that AI reduces, estimate in tokens and how the optimism bias is discounted (approved in Meeting 6, PR #81). |
 | D-027 | Client scope | One desktop client; mobile, web and DICOM viewers out of scope (approved in Meeting 6, PR #81). |
 | D-028 | Plan totals and recovery | 243.2 h and 9,080 € with AI, and the hours left in five weeks (approved in Meeting 6, PR #81). |

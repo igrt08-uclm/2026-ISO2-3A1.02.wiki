@@ -6,4 +6,4 @@ Roles by RADIT discipline, agreed in [[Meeting 1]].
 * Marcos Loro Carrasco — Design
 * Rodrigo Muñoz Martín — Analysis
 * Denis-Alexandru Ionescu Telibasa — Design
-* Adam Gouram — Testing
+* Adam Gouram El Bouhali — Testing
