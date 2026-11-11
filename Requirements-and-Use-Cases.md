@@ -87,7 +87,7 @@ The analysis and design of Iteration 1 are in the [analysis decisions](https://g
 
 ## Non-functional requirements
 
-They come from the three quality attributes that the team chooses (#54), following ISO/IEC 25010. *Proposal, to be confirmed in [[Meeting 6]] (D-029).*
+They come from the three quality attributes that the team chooses (#54), following ISO/IEC 25010. *Approved in [[Meeting 6]] (D-029).*
 
 | NFR | Characteristic | Subcharacteristic | Requirement | Where it is |
 |---|---|---|---|---|

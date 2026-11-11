@@ -37,12 +37,12 @@ The estimate is kept in the [effort spreadsheet](https://docs.google.com/spreads
 
 Each member sends the hours worked until each milestone (E-03), and they are written here to compare them with the estimate. The estimate is not overwritten.
 
-The detail is kept in the *Real hours* workbook: one row per task with member, iteration, component, RADIT discipline and hours, and a summary by iteration, discipline and member. *Other* covers work outside RADIT, such as planning or preparing the AI agents. Meetings are not counted there, because their hours are in each minutes page. Figures given as a range are counted at the midpoint and marked *to confirm*.
+The detail is kept in the *Real hours* workbook: one row per task with member, iteration, component, RADIT discipline and hours, and a summary by iteration, discipline and member. *Other* covers work outside RADIT, such as planning or preparing the AI agents. Meetings are not counted there, because their hours are in each minutes page. Figures given as a range are counted at the midpoint.
 
 | It | Component | Estimate with AI | Real hours | Reported by |
 |---|---|---|---|---|
-| 0 | Inception | Fixed cost | 33.25 so far (R 8.25, A 6, Other 19) | Ignacio (estimate to confirm), David, Rodrigo, Adam; the rest pending |
-| 1 | C1 | 22 | 54.5 (R 4, A 3.5, D 5, I 9.75, T 1.25, Other 31) | All seven members (Ignacio's are an estimate to confirm) |
+| 0 | Inception | Fixed cost | 33.25 (R 8.25, A 6, Other 19) | Ignacio, David, Rodrigo, Adam |
+| 1 | C1 | 22 | 54.5 (R 4, A 3.5, D 5, I 9.75, T 1.25, Other 31) | All seven members |
 | 2 | C2 | 20.5 | 1 so far (D 1) | Marcos |
 | 3 | C3 (register, modify) | 12 | *pending* | |
 | 4 | C4 | 20.2 | *pending* | |
