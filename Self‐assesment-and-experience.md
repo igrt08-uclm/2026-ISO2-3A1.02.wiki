@@ -17,7 +17,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
-| **It1** – C1 Access and security |  | 😫 Overwhelmed |  | 🤒 Sick | 😌 Calm |  |  |
+| **It1** – C1 Access and security |  | 😫 Overwhelmed |  | 🤒 Sick | 😌 Calm | 😫 Overwhelmed |  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
 | **It4** – C4 Clinical orders |  |  |  |  |  |  |  |
@@ -96,6 +96,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | 29/10/2026 | It0 – Inception | 😕 Confused | I was new to GitHub and Maven, so at first it was hard to understand how the branches, issues, pull requests and rules fit together. Opening my first pull requests and setting up the rules for working with AI agents helped me to understand the workflow. |
+| 11/11/2026 | It1 – C1 Access and security | 😫 Overwhelmed | There was a lot of work in this iteration. I did the implementation and also had to write some of the tests because Adam had no laptop, and it all came together with the exams of other subjects. This project is very time-consuming, and it is hard to find time for everything at once. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
