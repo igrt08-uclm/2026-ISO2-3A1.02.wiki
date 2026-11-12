@@ -33,6 +33,33 @@ The estimate is kept in the [effort spreadsheet](https://docs.google.com/spreads
 | Implementation | 41.1 | 59.4 | 30.8 % |
 | Testing | 39.1 | 61.1 | 36.0 % |
 
+## Server and client (D-035)
+Ismael asked for the hours of each RADIT discipline to be separated between the client and the server, because they are two different systems (#34). The estimate was made per use case, so its hours are split with one rule per discipline. The totals do not change. From C2 on, each client and server sub-issue records its real hours, and the rule is corrected with them.
+
+| Discipline | Server | Client | Reason |
+|---|---|---|---|
+| Requirements | 50 % | 50 % | One specification per use case, which both sides implement |
+| Analysis | 60 % | 40 % | Control and entity classes belong to the server; boundary classes to the client |
+| Design | 50 % | 50 % | One design class diagram for each side, as in C1 and C2 |
+| Implementation | 40 % | 60 % | In C1 the client has about 500 lines of code, and the server and common about 260 (JaCoCo, 9 November) |
+| Testing | 50 % | 50 % | Each side has its own tests |
+
+| It | Component | Server (h) | Client (h) | Total with AI (h) |
+|---|---|---|---|---|
+| It1 | C1 | 11.05 | 10.95 | 22.0 |
+| It2 | C2 | 10.45 | 10.05 | 20.5 |
+| It3 | C3 | 6.11 | 5.89 | 12.0 |
+| It4 | C4 | 10.12 | 10.08 | 20.2 |
+| It5 | C5 | 16.51 | 16.09 | 32.6 |
+| It6 | C6 | 11.69 | 11.31 | 23.0 |
+| It7 | C7 | 10.98 | 11.12 | 22.1 |
+| It8 | C6 + C3 | 15.25 | 15.05 | 30.3 |
+| It9 | C8 + C4 | 12.01 | 11.79 | 23.8 |
+| It10 | C9 | 18.34 | 18.36 | 36.7 |
+| **Total** | | **122.51** | **120.69** | **243.2** |
+
+Without AI: 160.03 hours for the server and 159.27 for the client (319.3 in total).
+
 ## Real hours
 
 Each member sends the hours worked until each milestone (E-03), and they are written here to compare them with the estimate. The estimate is not overwritten.
