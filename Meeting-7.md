@@ -77,7 +77,7 @@
 - **Group work in class:** after this deliverable, the professor will split each team into small groups in the lab: one implements, one designs the test cases and one implements the tests, and he assesses it in class. Ignacio thinks it will be next Tuesday, so the whole team should attend. *(0:25:46–0:27:00)*
 - **Branches:** the agent of the professor's repository deleted its branches after each pull request, and he was not happy about it. The branches of the pull requests are kept, as the Kickoff says. *(0:27:00–0:29:09)*
 - **GitHub Insights:** Javier explained that the professor will compare the plan and the report with the commits and the network graph of the repository, and that it is better to recognise our mistakes than to say something that is not true. Adam appears with only one commit because his laptop was being repaired during Iteration 1. **Agreed:** this is written in the issues and in the report. *(0:08:28–0:11:46, 0:44:15–0:47:08)*
-  - *Checked in the history after the meeting:* Adam wrote the tests of UC22, Ignacio uploaded them (`7c990b3`) and Javier moved them to the right branches (`a7286a9`, `13593b3`). The tests of UC19 and UC18 were written by Javier with the agent.
+  - *Checked in the history after the meeting:* Adam designed the tests of UC22 and wrote them with an AI agent, Ignacio uploaded them (`7c990b3`) and Javier moved them to the right branches (`a7286a9`, `13593b3`). The tests of UC19 and UC18 were written by Javier with the agent.
 
 ### 4.7 Theory Assignment 1, version 0.7
 - **Weights of the quality model (section 22.1) and thresholds (section 23):** approved. Ignacio had already added the weights to the report. *(0:29:09–0:30:28)*
@@ -120,7 +120,7 @@
 - **Meeting:** 49 min × 6 attendees (Adam only joined at the end) = **4.9 person-hours**.
 
 ## 7. Errors detected
-- The tests of C1 do not appear in the name of the testing owner: those of UC22 were written by Adam but uploaded by Ignacio and Javier, and those of UC19 and UC18 were written by Javier. It was not recorded in the issues (E-16).
+- The tests of C1 do not appear in the name of the testing owner: those of UC22 were designed by Adam and written by him with an AI agent, but uploaded by Ignacio and Javier, and those of UC19 and UC18 were written by Javier. It was not recorded in the issues (E-16).
 - The report said one component per iteration, while Iteration 2 includes the analysis of C2 and C3.
 - A member edited the self-assessment of another member.
 - A member missed the meeting because he overslept.
