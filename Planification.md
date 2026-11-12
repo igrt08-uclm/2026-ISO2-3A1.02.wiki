@@ -64,7 +64,7 @@ Without AI: 160.03 hours for the server and 159.27 for the client (319.3 in tota
 
 Each member sends the hours worked until each milestone (E-03), and they are written here to compare them with the estimate. The estimate is not overwritten.
 
-The detail is kept in the *Real hours* workbook: one row per task with member, iteration, component, RADIT discipline and hours, and a summary by iteration, discipline and member. *Other* covers work outside RADIT, such as planning or preparing the AI agents. Meetings are not counted there, because their hours are in each minutes page. Figures given as a range are counted at the midpoint.
+The detail is kept in the *Real hours* workbook: one row per task with member, iteration, component, RADIT discipline, side (server, client or both, D-035) and hours, and a summary by iteration, discipline and member. *Other* covers work outside RADIT, such as planning or preparing the AI agents. Meetings are not counted there, because their hours are in each minutes page. Figures given as a range are counted at the midpoint.
 
 | It | Component | Estimate with AI | Real hours | Reported by |
 |---|---|---|---|---|
@@ -139,7 +139,7 @@ The plan relies on these assumptions (D-031), as the assignment asks (p. 3). The
 
 | # | Assumption | Consequence if it is false |
 |---|---|---|
-| A1 | Each consultant is available 40 hours per week, and the team has seven members, but not all of them work on every discipline: R and D have two owners; A, I and T have one each. | The critical path of It5 and It10 (the two heaviest iterations) lengthens; the calendar of section 6 of the report is no longer feasible and the end date moves. |
+| A1 | Each consultant is available 40 hours per week, and the team has seven members, but not all of them work on every discipline: R and D have two owners; A, I and T have one each. Ismael confirmed that 8 hours per day can be assumed for simplicity, although an organisation works 43 hours per week (#34). | The critical path of It5 and It10 (the two heaviest iterations) lengthens; the calendar of section 6 of the report is no longer feasible and the end date moves. |
 | A2 | AI assistance is available 24 hours a day, but every AI output needs human review before it is merged; the schedule therefore books the review, not the generation. | A higher AI ratio does not shorten anything: the bottleneck is reviewer availability, not token throughput (E-12, E-13). |
 | A3 | The cost of AI tooling is zero for the team: GitHub Copilot is covered by the university licence. When the monthly Copilot quota runs out, the professor allows other AI agents, which are used under the same rules (AGENTS.md) and whose cost is not charged to the project. | The budget of section 8 of the report must add a licensing line. The 9,080 € figure assumes no tooling cost. |
 | A4 | Visual Paradigm 18.1 is available to all seven members with an academic licence (D-017). | Model exchange between members breaks, and the design discipline becomes a serial bottleneck. |
