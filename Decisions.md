@@ -41,3 +41,4 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-032 | One Maven submodule per component | `server` and `client` become aggregators with one submodule per component, each with its own version (approved in Meeting 7, PR #91). |
 | D-033 | Test coverage threshold | At least 80 % of lines and 70 % of branches per module, checked by JaCoCo in `mvn verify` (approved in Meeting 7, PR #91). |
 | D-034 | Rules for the agents | The professor's repository only as an inspiration, tests as in S.04.01, Javadoc with the code, other agents when the Copilot quota runs out (approved in Meeting 7, PR #91). |
+| D-035 | Server and client hours | The estimate of each discipline is split between the server and the client with one rule per discipline, after Ismael's answer (PR #106). |
