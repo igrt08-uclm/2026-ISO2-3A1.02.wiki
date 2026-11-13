@@ -17,7 +17,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Stage | Ignacio | David | Rodrigo | Marcos | Denis | Javier | Adam |
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
-| **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 😕 Confused | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
+| **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
 | **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
 | **It3** – C3 Patients |  |  |  |  |  |  |  |
 | **It4** – C4 Clinical orders |  |  |  |  |  |  |  |
@@ -59,8 +59,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | 28/10/2026 | Analysis | 😰 Anxious | I feel anxious because there are several things which I have never dealt with before. I think it is because I am a bit afraid and lost. But I also think things will change along the way. |
-
-
+| 13/11/2026 | It1 Analysis | 💪 Proud | I feel proud because I like my team and I feel we are working as champions. I also think we are getting better with the project and we start knowing how should we work. | 
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
