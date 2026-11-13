@@ -1,6 +1,6 @@
 # Working with AI
 
-How the team uses AI agents (GitHub Copilot, D-006, and other agents when its quota runs out, D-034) to build the project. The agents follow [AGENTS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/AGENTS.md); this page explains the same way of working to the team.
+How the team uses AI agents (GitHub Copilot, D-006, and Claude Code for the members who ran out of their Copilot quota, D-034) to build the project. The agents follow [AGENTS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/AGENTS.md); this page explains the same way of working to the team.
 
 > **Status:** in `AGENTS.md` since 29/10/2026 (PR [#61](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/61)); decision D-025, extended in [[Meeting 7]] by D-034 (tests, Javadoc and the professor's repository).
 
