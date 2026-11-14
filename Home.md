@@ -14,7 +14,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
 | **Latest meeting** | [[Meeting 7]] – 11 November 2026 |
-| **Next meeting** | To be agreed (end of Milestone 2, 15 November) |
+| **Next meeting** | Sunday 15 November 11:00 (end of Milestone 2) |
 
 ## Reading guide
 | Page | What you will find |
