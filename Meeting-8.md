@@ -66,7 +66,5 @@ New rules and changes since 11 November. Everyone applies them from C2 on.
 - **Server and client (D-035).** The estimate is split between the server and the client. When you send your hours, say whether they were for the server, the client or both.
 
 ### Reminders, without discussion
-- **Theory Assignment 1:** Ignacio confirms that it was uploaded and closes [#95](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/95).
-- **Self-assessment of Iteration 1:** only Rodrigo is missing ([#97](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/97)).
 - **Hours:** everyone sends the hours of Iterations 2 and 3.
 - **Audit log:** Ismael has not answered yet about the data in memory ([#94](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/94)).
