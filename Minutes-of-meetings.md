@@ -11,6 +11,7 @@ One page per meeting. Meetings are held on Discord and recorded with the Craig b
 | 5 | Wed 28 Oct 2026 | 11:10 – 12:05 (55 min) | 7/7 | 6.2 | End of Iteration 1, hours, review of the proposed decisions, AGENTS.md | D-018 to D-024 approved | [[Meeting 5]] |
 | 6 | Sun 8 Nov 2026 | 12:08 – 13:04 (56 min) | 7/7 | 6.5 | Planning after the delay of C1, quality attributes, clients, Maven modules, Theory Assignment 1 | D-026 to D-031 approved (PR #81) | [[Meeting 6]] |
 | 7 | Wed 11 Nov 2026 | 11:04 – 11:53 (49 min) | 6/7 (Adam joined at the end) | 4.9 | Final version of Theory Assignment 1, the professor's reference repository, AGENTS.md | D-032 and D-033 approved | [[Meeting 7]] |
+| 8 | Sun 15 Nov 2026 | 11:00 (planned) | — | — | *Agenda:* end of Milestone 2, patch of C1, Milestone 3, splitting implementation and testing | — | [[Meeting 8]] |
 
 **Total time in meetings:** 49.2 person-hours (meetings 1–7).
 
