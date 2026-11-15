@@ -70,8 +70,8 @@ The detail is kept in the *Real hours* workbook: one row per task with member, i
 |---|---|---|---|---|
 | 0 | Inception | Fixed cost | 33.25 (R 8.25, A 6, Other 19) | Ignacio, David, Rodrigo, Adam |
 | 1 | C1 | 22 | 54.5 (R 4, A 3.5, D 5, I 9.75, T 1.25, Other 31) | All seven members |
-| 2 | C2 | 20.5 | 20.41 so far (R 1.5, D 2, I 3.91, T 4, Other 9) | Marcos, Javier, Adam, David, Ignacio |
-| 3 | C3 (register, modify) | 12 | 13.5 so far (R 1, D 2, I 1.25, T 2.75, Other 6.5) | Denis, Javier, Adam, David, Ignacio |
+| 2 | C2 | 20.5 | 24.41 (R 1.5, A 4, D 2, I 3.91, T 4, Other 9) | All seven members |
+| 3 | C3 (register, modify) | 12 | 15.5 (R 1, A 2, D 2, I 1.25, T 2.75, Other 6.5) | All seven members |
 | 4 | C4 | 20.2 | *pending* | |
 
 ## Component_1
