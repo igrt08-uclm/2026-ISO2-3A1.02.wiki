@@ -10,11 +10,11 @@ This wiki is the reading guide of the project: every plan, record and decision i
 ## Where we are
 | | |
 |---|---|
-| **Current phase** | Iteration 1 released as v0.1.0 (C1 Access and security). In progress: Iterations 2 and 3 (C2 Configuration and integrations, C3 Patients), due 15 November |
+| **Current phase** | Iteration 1 released as v0.1.0 (C1 Access and security). Iterations 2 and 3 (C2 Configuration and integrations, C3 Patients) implemented and tested on `develop` on 15 November; left: design diagrams (#114), patch C2 1.1.1 (#123) and the releases. In progress: Milestone 3 (C4 Clinical orders, C5 Appointment planning), due 22 November |
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
-| **Latest meeting** | [[Meeting 7]] – 11 November 2026 |
-| **Next meeting** | [[Meeting 8]] - Sunday 15 November 11:00 (end of Milestone 2) |
+| **Latest meeting** | [[Meeting 8]] – 15 November 2026 |
+| **Next meeting** | Meeting 9 – Sunday 22 November (end of Milestone 3) |
 
 ## Reading guide
 | Page | What you will find |
