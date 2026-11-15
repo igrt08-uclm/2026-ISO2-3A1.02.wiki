@@ -33,12 +33,13 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-024 | Patient discharge | Discharging a patient deactivates the record and cancels their appointments. |
 | D-025 | Working with AI | Spec-Driven Development: the agent reads, asks, plans and waits for a yes before coding (in force since PR #61; extended by D-034 in Meeting 7). |
 | D-026 | Effect of AI on the plan | Disciplines that AI reduces, estimate in tokens and how the optimism bias is discounted (approved in Meeting 6, PR #81). |
-| D-027 | Client scope | One desktop client; mobile, web and DICOM viewers out of scope (approved in Meeting 6, PR #81). |
+| D-027 | Client scope | One desktop client; mobile, web and DICOM viewers out of scope (approved in Meeting 6, PR #81; confirmed by Ismael). |
 | D-028 | Plan totals and recovery | 243.2 h and 9,080 € with AI, and the hours left in five weeks (approved in Meeting 6, PR #81). |
 | D-029 | Critical quality characteristics | Security (non-repudiation), Functional suitability (functional appropriateness) and Usability (user error protection) (approved in Meeting 6, PR #81). |
-| D-030 | Swing and data in memory | The client uses Swing and the data stays in memory, with no database (approved, recorded in PR #81). |
+| D-030 | Swing and data in memory | The client uses Swing and the data stays in memory, with no database, also the audit log (approved, recorded in PR #81; confirmed by Ismael, PR #113). |
 | D-031 | Operational assumptions | The ten assumptions of the plan, also on the page Planification (approved in Meeting 6, PR #81). |
-| D-032 | One Maven submodule per component | `server` and `client` become aggregators with one submodule per component, each with its own version (approved in Meeting 7, PR #91). |
+| D-032 | One Maven submodule per component | `server` and `client` become aggregators with one submodule per component, each with its own version (approved in Meeting 7, PR #91; confirmed by Ismael). |
 | D-033 | Test coverage threshold | At least 80 % of lines and 70 % of branches per module, checked by JaCoCo in `mvn verify` (approved in Meeting 7, PR #91). |
 | D-034 | Rules for the agents | The professor's repository only as an inspiration, tests as in S.04.01, Javadoc with the code, other agents when the Copilot quota runs out (approved in Meeting 7, PR #91). |
 | D-035 | Server and client hours | The estimate of each discipline is split between the server and the client with one rule per discipline, after Ismael's answer (PR #106). |
+| D-036 | Patches of a finished component | C1 1.2.1 and 1.2.2 for C2 and C3; a finished component raises PATCH in its own pull request approved by its owner, and `common` raises MINOR when contracts are added (approved in Meeting 8, PR #113). |
