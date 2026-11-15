@@ -83,12 +83,12 @@
 |---|---|---|---|
 | Javier | Patch of C1 1.2.2, in its own pull request | Today | [#112](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/112) |
 | Javier | Implementation of UC20 and UC12, and tell Marcos and Denis what changed | Today | [#43](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/43), [#42](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/42), [#46](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/46), [#45](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/45) |
-| Marcos, Denis | Update the diagrams of C2 and C3 with the changes of the implementation | After the implementation | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33), [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) |
+| Marcos, Denis | Update the diagrams of C2 and C3 with the changes of the implementation | After the implementation | [#114](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/114) |
 | Adam | Tests of UC20 and UC12 | After the implementation | [#33](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/33), [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) |
 | Ignacio | Review and approve D-036 | Today | [#113](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/113) |
 | Ignacio | Create the issues of C5, and tell the team | Today or tomorrow | |
 | Whole team | Start C4 and C5 | Sunday 22 November | [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) |
-| Whole team | Send the hours of Iterations 2 and 3, split between server and client | This week | |
+| Whole team | Send the hours of Iterations 2 and 3, split between server and client | This week | [#115](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/115) |
 
 ## 6. Hours
 - **Meeting:** 20 min × 7 attendees = **2.3 person-hours**.
@@ -96,5 +96,6 @@
 ## 7. Errors detected
 - Ignacio had not seen Ismael's answers to the last four questions.
 - Issue #112 was closed when the patch was approved, before it was done.
+- Implementation is a bottleneck: 25 questions in the sub-issues of C2 and C3 before planning them, most of them about the screens (E-19).
 
 **Next meeting:** Sunday 22 November (end of Milestone 3).
