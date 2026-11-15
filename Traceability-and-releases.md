@@ -6,7 +6,7 @@ This page links each iteration with its component, its use cases, the versions i
 
 ## How versions work (D-014, D-032)
 - **Components:** each component is a Maven submodule on each side (`server/c1-access`, `client/c1-access`…, artifactId `server-c1-access`, `client-c1-access`), with its own version. It starts at **1.0.0** with the first use case of the component, **MINOR** goes up with each new use case of that component and **PATCH** with each fix. While a version is being developed it carries `-SNAPSHOT`. The names and versions are in [agents/components.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/agents/components.md).
-- **Module `common`:** it holds the contracts of every component and has its own version. It still carries the old cumulative number (`1.3.0-SNAPSHOT`), and it goes up when a contract changes.
+- **Module `common`:** it holds the contracts of every component and has its own version. It is `1.4.0-SNAPSHOT` since 15/11/2026, for the contracts added in Iteration 2: MINOR when contracts are added, MAJOR when one is broken (D-036). C1 is at 1.2.1 since its first patch for C2 (#109), and 1.2.2 is approved (#112).
 - **Product** (parent pom): `0.x.0-SNAPSHOT` while an iteration is being developed. At the end of each iteration it goes through `release/0.x.0` and is tagged **`v0.x.0`** on `main`. The final delivery is **`v1.0.0`**.
 
 Release v0.1.0 was built before D-032, with C1 as packages of `server` and `client` at `1.2.0`. On 12/11/2026 C1 was moved to its submodules (#104, #105), with the same version, so its column below is the real one. The versions of the other components are the planned ones, and they are confirmed when each iteration ends.
