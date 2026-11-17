@@ -74,3 +74,15 @@ Ranked by total tokens (new input + cached input + output). Updated when someone
 | It2 + It3 C2, C3 | Opus 5.5 | 27 | 0.33 M | 5.86 M | 0.03 M |
 | It4 + It5 C4, C5 (until 17/11) | Opus 5.5 | 26 | 0.32 M | 8.56 M | 0.03 M |
 | **Total** | | **148** | **0.90 M** | **27.87 M** | **0.13 M** |
+
+## Javier
+
+**Tool:** Claude Code. Implementation of the use cases and patches of C1, C2 and C3 (server and client), plans, issues and wiki. Counted on 17/11/2026.
+
+| Iteration | Models (% of output) | Calls | New input | Cached input | Output |
+|---|---|---:|---:|---:|---:|
+| It0 Plan | Opus 5.5 | 68 | 0.21 M | 7.88 M | 0.04 M |
+| It1 C1 | Opus 5.5 | 750 | 2.88 M | 256.09 M | 0.79 M |
+| It2 + It3 C2, C3 | Sonnet 5.5 (90 %), Opus 5.5 (10 %) | 924 | 6.74 M | 327.92 M | 1.03 M |
+| It4 + It5 C4, C5 (until 17/11) | Sonnet 5.5 | 7 | 0.65 M | 1.25 M | 0.01 M |
+| **Total** | | **1,749** | **10.48 M** | **593.15 M** | **1.86 M** |
