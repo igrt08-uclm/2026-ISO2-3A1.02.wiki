@@ -39,3 +39,27 @@ Each member adds their own section below, with the table made by their agent fro
 | It2 + It3 C2, C3 | Opus 5.5 (84 %), Fable 5.2 (9 %), Fable 5.1 (7 %) | 762 | 8.51 M | 281.27 M | 0.74 M |
 | It4 + It5 C4, C5 (until 17/11) | Opus 5.5 | 314 | 1.19 M | 104.43 M | 0.25 M |
 | **Total** | | **2,288** | **31.04 M** | **940.06 M** | **2.80 M** |
+
+## Adam
+
+**Tool:** not stated. Table counted by his agent and sent to David on 17/11/2026; added by David because Adam could not push to the wiki. The models were not given.
+
+| Iteration | Models (% of output) | Calls | New input | Cached input | Output |
+|---|---|---:|---:|---:|---:|
+| It0 Plan | — | 11 | 0.05 M | 0.87 M | 0.01 M |
+| It1 C1 | — | 81 | 0.71 M | 9.84 M | 0.10 M |
+| It2 + It3 C2, C3 | — | 591 | 6.75 M | 233.82 M | 0.52 M |
+| It4 + It5 C4, C5 (until 17/11) | — | 45 | 0.76 M | 18.52 M | 0.04 M |
+| **Total** | | **728** | **8.27 M** | **263.05 M** | **0.67 M** |
+
+## Rodrigo
+
+**Tool:** not stated. Table counted by his agent and sent to David on 17/11/2026; added by David because Rodrigo could not push to the wiki.
+
+| Iteration | Models (% of output) | Calls | New input | Cached input | Output |
+|---|---|---:|---:|---:|---:|
+| It0 Plan | Opus 5.5 | 13 | 0.04 M | 0.96 M | 0.01 M |
+| It1 C1 | Opus 5.5 | 82 | 0.21 M | 12.50 M | 0.07 M |
+| It2 + It3 C2, C3 | Opus 5.5 | 27 | 0.33 M | 5.86 M | 0.03 M |
+| It4 + It5 C4, C5 (until 17/11) | Opus 5.5 | 26 | 0.32 M | 8.56 M | 0.03 M |
+| **Total** | | **148** | **0.90 M** | **27.87 M** | **0.13 M** |
