@@ -50,7 +50,7 @@ David's cost is calculated message by message with the model of each one; the ot
 | 4 | Denis | 68.57 M | ≈ $34 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that half of the work is gone from the logs. Officially fourth; in reality, nobody knows. Not even Denis. |
 | 5 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | 6 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| ❓ | Everyone else | ? | ? | 👻 **The Ghosts** | No table yet. Suspiciously quiet. What are you hiding? |
+| ❓ | Marcos | ? | ? | 👻 **The Ghost** | The last one without a table. Suspiciously quiet. What are you hiding? |
 
 ## David
 
