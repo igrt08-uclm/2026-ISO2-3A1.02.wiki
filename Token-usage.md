@@ -53,16 +53,17 @@ Ranked by total tokens (new input + cached input + output). Updated when someone
 
 ## Adam
 
-**Tool:** not stated. Table counted by their agent and sent to David on 17/11/2026; added by David because Adam could not push to the wiki. The models were not given.
+**Tool:** Claude Code (personal licence, 0 € for the project, assumption A3). Test case design, JUnit tests, manual tests, defects list and PR descriptions. Counted on 17/11/2026.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
-| It0 Plan | — | 11 | 0.05 M | 0.87 M | 0.01 M |
-| It1 C1 | — | 81 | 0.71 M | 9.84 M | 0.10 M |
-| It2 + It3 C2, C3 | — | 591 | 6.75 M | 233.82 M | 0.52 M |
-| It4 + It5 C4, C5 (until 17/11) | — | 45 | 0.76 M | 18.52 M | 0.04 M |
+| It0 Plan | Opus 5.5 | 11 | 0.05 M | 0.87 M | 0.01 M |
+| It1 C1 | Opus 5.5 | 81 | 0.71 M | 9.84 M | 0.10 M |
+| It2 + It3 C2, C3 | Opus 5.5 | 591 | 6.75 M | 233.82 M | 0.52 M |
+| It4 + It5 C4, C5 (until 17/11) | Opus 5.5 | 45 | 0.76 M | 18.52 M | 0.04 M |
 | **Total** | | **728** | **8.27 M** | **263.05 M** | **0.67 M** |
 
+**Note:** the local logs of my laptop were lost when it was formatted during its repair, so the sessions run on it are not counted. During It1 most of the tests of UC22 were written by Javier with his agent (E-16), so those tokens are in his section.
 ## Rodrigo
 
 **Tool:** not stated. Table counted by their agent and sent to David on 17/11/2026; added by David because Rodrigo could not push to the wiki.
