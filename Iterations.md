@@ -28,7 +28,7 @@ The page of each iteration is written when it starts and completed when it ends.
 
 ```mermaid
 gantt
-    title Iterations and milestones (each window goes from the end of the previous milestone to its own date)
+    title Iterations and milestones
     dateFormat YYYY-MM-DD
     axisFormat %d %b
     section Inception
@@ -53,7 +53,7 @@ gantt
     It11 Integration and delivery        :        it11, 2026-12-10, 2026-12-15
 ```
 
-It1 was planned to end on 28/10 and ended on 07/11 (E-10); the dates after it are the ones of [[Meeting 6]] (D-028).
+Each window goes from the end of the previous milestone to its own date. It1 was planned to end on 28/10 and ended on 07/11 (E-10); the dates after it are the ones of [[Meeting 6]] (D-028).
 
 ## Hours: estimate with AI and real
 
@@ -95,5 +95,7 @@ The boundary, control and entity classes of the use cases analysed so far (D07 o
 | Analysis | Communication diagram of each use case | Visual Paradigm project, analysis decisions |
 | Design | Client and server design class diagrams | [`doc/design/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design) |
 | Implementation | Plan of each sub-issue (D-025) and its pull request | [`doc/plans/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/plans) |
-| Testing | Tests and findings | Pull requests, [`doc/testing/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/testing) |
+| Classes | The classes of the component, with the first line of their Javadoc | The code on `develop` |
+| Testing | Tests and coverage of each module, measured on the release tag, and the findings | Pull requests, [`doc/testing/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/testing) |
+| Quality gates | CI, coverage (D-033), reviews (D-001), Javadoc (D-034), manual tests, diagrams aligned with the code | |
 | Decisions and meetings | What was decided during the iteration | [[Decisions]], [[Minutes of meetings]] |

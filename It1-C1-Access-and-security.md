@@ -77,9 +77,65 @@ Updated with the changes of the implementation in [#98](https://github.com/igrt0
 After the release, C1 was moved to its own Maven submodules ([#104](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/104), [#105](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/105), D-032) and patched for C2 and
 C3 ([#116](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/116), D-036).
 
+## Classes
+The description is the first line of the Javadoc of each class (D-034), and the name links to its source on `develop`. The Javadoc itself will be published on GitHub Pages ([#149](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/149)).
+
+| Module | Package | Class | What it does (first line of its Javadoc) |
+|---|---|---|---|
+| `client/c1-access` | client | [Main](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/client/c1-access/src/main/java/es/uclm/esi/iso2/client/Main.java) | Starts the application: the client calls the server directly, in one program (D-016) |
+| `client/c1-access` | presentation | [IU_Audit](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/client/c1-access/src/main/java/es/uclm/esi/iso2/client/access/presentation/IU_Audit.java) | *no Javadoc yet* |
+| `client/c1-access` | presentation | [IU_Login](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/client/c1-access/src/main/java/es/uclm/esi/iso2/client/access/presentation/IU_Login.java) | *no Javadoc yet* |
+| `client/c1-access` | presentation | [IU_ManageRoles](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/client/c1-access/src/main/java/es/uclm/esi/iso2/client/access/presentation/IU_ManageRoles.java) | *no Javadoc yet* |
+| `client/c1-access` | presentation | [IU_Welcome](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/client/c1-access/src/main/java/es/uclm/esi/iso2/client/access/presentation/IU_Welcome.java) | *no Javadoc yet* |
+| `common` | contracts | [AccessDeniedException](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/contracts/AccessDeniedException.java) | *no Javadoc yet* |
+| `common` | contracts | [AuthenticationException](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/contracts/AuthenticationException.java) | *no Javadoc yet* |
+| `common` | contracts | [AuthenticationFailureReason](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/contracts/AuthenticationFailureReason.java) | *no Javadoc yet* |
+| `common` | contracts | [IAuditRecorder](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/contracts/IAuditRecorder.java) | Leaves a trace of an action in the audit log (UC19) |
+| `common` | contracts | [IAuditService](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/contracts/IAuditService.java) | *no Javadoc yet* |
+| `common` | contracts | [IAuthenticationService](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/contracts/IAuthenticationService.java) | *no Javadoc yet* |
+| `common` | contracts | [IAuthenticatorSystem](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/contracts/IAuthenticatorSystem.java) | The corporate single sign-on (SSO) that checks the credentials |
+| `common` | contracts | [IRoleManagementService](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/contracts/IRoleManagementService.java) | Consults and changes roles and permissions |
+| `common` | domain | [AuditLog](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/domain/AuditLog.java) | One entry of the audit log |
+| `common` | domain | [Permission](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/domain/Permission.java) | *no Javadoc yet* |
+| `common` | domain | [Role](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/domain/Role.java) | *no Javadoc yet* |
+| `common` | domain | [UserAccount](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/access/domain/UserAccount.java) | *no Javadoc yet* |
+| `server/c1-access` | integration | [AuthenticatorSystemSimulator](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/integration/AuthenticatorSystemSimulator.java) | Simulates the corporate SSO (D-016) |
+| `server/c1-access` | persistence | [IAuditLogRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/persistence/IAuditLogRepository.java) | *no Javadoc yet* |
+| `server/c1-access` | persistence | [IPermissionRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/persistence/IPermissionRepository.java) | *no Javadoc yet* |
+| `server/c1-access` | persistence | [IRoleRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/persistence/IRoleRepository.java) | *no Javadoc yet* |
+| `server/c1-access` | persistence | [IUserAccountRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/persistence/IUserAccountRepository.java) | *no Javadoc yet* |
+| `server/c1-access` | persistence | [InMemoryAuditLogRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/persistence/InMemoryAuditLogRepository.java) | Keeps the audit log in memory, like the users: the application does not need persistence for now |
+| `server/c1-access` | persistence | [InMemoryPermissionRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/persistence/InMemoryPermissionRepository.java) | Keeps the permissions in memory: each use case adds its own (MANAGE_ROLES of UC18, CONFIGURE_SYSTEM of UC17, CONFIGURE_INTEGRATIONS of UC20 and MANAGE_PATIENTS of UC12) |
+| `server/c1-access` | persistence | [InMemoryRoleRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/persistence/InMemoryRoleRepository.java) | Keeps the roles in memory, preloaded with the four roles of the system |
+| `server/c1-access` | persistence | [InMemoryUserAccountRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/persistence/InMemoryUserAccountRepository.java) | Keeps the accounts in memory, preloaded with the test users agreed in #13 |
+| `server/c1-access` | service | [AuditService](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/service/AuditService.java) | *no Javadoc yet* |
+| `server/c1-access` | service | [AuthenticationService](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/service/AuthenticationService.java) | *no Javadoc yet* |
+| `server/c1-access` | service | [RoleManagementService](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c1-access/src/main/java/es/uclm/esi/iso2/server/access/service/RoleManagementService.java) | *no Javadoc yet* |
+
+⚠️ The classes of C1 were written before D-034 (11/11/2026), so most of them have no Javadoc yet.
+
 ## Testing
-Tests written with each use case, in its pull request, and coverage checked by JaCoCo since [#90](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/90) (D-033). The
-findings of the tests of C1 are in [defects-C1-C3.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/defects-C1-C3.md).
+Measured with `mvn verify` on the tag **`v0.1.0`** (BUILD SUCCESS). JaCoCo was added after this release
+([#90](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/90)), so the coverage was measured afterwards by attaching it to the same tag, without changing it.
+
+| Module | Tests | Lines | Branches |
+|---|---:|---:|---:|
+| `server` (C1) | 144 | 100 % (204/204) | 99.0 % (97/98) |
+| `client` (C1) | 73 | 90.6 % (455/502) | 80.8 % (63/78) |
+| `common` | 16 | 92.6 % (50/54) | — (no branches) |
+| **Total** | **233** | | |
+
+The CI build of the release ([#86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)) and of the tag is green. The findings of Testing on C1 are in
+[defects-C1-C3.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/defects-C1-C3.md).
+
+## Quality gates
+| Gate | Result |
+|---|:---:|
+| CI build green on the release ([#86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)) | ✅ |
+| Coverage ≥ 80 % of lines and 70 % of branches in every module (D-033) | ✅ measured afterwards (the check did not exist yet) |
+| Every pull request approved by a member who is not its author (D-001); the release by the coordinator (D-038) | ✅ |
+| Javadoc in every class and public method (D-034) | ❌ pending: C1 was written before the rule |
+| Design diagrams aligned with the code ([#98](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/98), [#145](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/145)) | ✅ |
 
 ## Decisions and meetings
 - **Decisions of the iteration:** [D-018](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md) to [D-031](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md), among them records deactivated and never deleted (D-022),

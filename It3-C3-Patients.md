@@ -61,9 +61,45 @@ Drawn in [#107](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/107), updat
 
 The screen of UC12 is opened from the welcome screen of C1 with the button *Manage patients* (client of C1 1.2.3).
 
+## Classes
+The description is the first line of the Javadoc of each class (D-034), and the name links to its source on `develop`. The Javadoc itself will be published on GitHub Pages ([#149](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/149)).
+
+| Module | Package | Class | What it does (first line of its Javadoc) |
+|---|---|---|---|
+| `client/c3-patients` | presentation | [IU_ManagePatients](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/client/c3-patients/src/main/java/es/uclm/esi/iso2/client/patients/presentation/IU_ManagePatients.java) | Screen of UC12: the Admissions staff search for patients, and register a new patient or modify the demographic data of the one that is selected |
+| `common` | contracts | [DuplicatePatientException](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/patients/contracts/DuplicatePatientException.java) | A patient with the same identifier already exists, so nothing was registered: it carries the existing record |
+| `common` | contracts | [IPatientService](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/patients/contracts/IPatientService.java) | Manages the demographic data of the patients (UC12): search, read, register and modify |
+| `common` | domain | [Patient](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/patients/domain/Patient.java) | The demographic data of a patient (UC12) |
+| `common` | domain | [Sex](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/main/java/es/uclm/esi/iso2/common/patients/domain/Sex.java) | The sex of a patient, as it is written in the record (UC12) |
+| `server/c3-patients` | persistence | [IPatientRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c3-patients/src/main/java/es/uclm/esi/iso2/server/patients/persistence/IPatientRepository.java) | Where the patients are kept (UC12) |
+| `server/c3-patients` | persistence | [InMemoryPatientRepository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c3-patients/src/main/java/es/uclm/esi/iso2/server/patients/persistence/InMemoryPatientRepository.java) | Keeps the patients in memory (D-030), so they are lost when the program closes |
+| `server/c3-patients` | service | [PatientSeedData](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c3-patients/src/main/java/es/uclm/esi/iso2/server/patients/service/PatientSeedData.java) | The example patients that the server loads when it starts with no data, so that the components that come next can be tried without registering patients first (UC12) |
+| `server/c3-patients` | service | [PatientService](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c3-patients/src/main/java/es/uclm/esi/iso2/server/patients/service/PatientService.java) | Manages the demographic data of the patients (UC12) |
+
 ## Testing
-The findings of the tests of UC12 and of the manual tests are in [defects-C1-C3.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/defects-C1-C3.md)
-([#122](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/122)); the fixes are tested in [#126](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/126).
+Measured with `mvn verify` on the tag **`v0.3.0`** (BUILD SUCCESS, all the coverage checks met).
+
+| Module | Tests | Lines | Branches |
+|---|---:|---:|---:|
+| `server-c3-patients` 1.0.0 | 143 | 100 % (124/124) | 100 % (74/74) |
+| `client-c3-patients` 1.0.0 | 112 | 97.4 % (302/310) | 95.0 % (132/139) |
+| `common` 1.5.0 | 52 | 99.0 % (200/202) | 100 % (14/14) |
+| `client-c1-access` 1.2.3 | 91 | 87.7 % (476/543) | 83.3 % (75/90) |
+| C2 and `server-c1-access` (unchanged) | 432 | | |
+| **Total** | **830** | | |
+
+C3 adds **255 tests** (143 in the server, 112 in the client). Adam also checked the screen of UC12 by hand on `develop`:
+F-06, F-08 and F-09 are fixed (#45), and they have their own tests (TC12C-36, 38 and 39, [#126](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/126)). Everything is in [defects-C1-C3.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/defects-C1-C3.md).
+
+## Quality gates
+| Gate | Result |
+|---|:---:|
+| CI build green on the release ([#142](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/142)) | ✅ |
+| Coverage ≥ 80 % of lines and 70 % of branches in every module (D-033) | ✅ |
+| Every pull request approved by a member who is not its author (D-001); the release by the coordinator (D-038) | ✅ |
+| Javadoc in every class (D-034) | ✅ |
+| Manual tests of the screen, and their defects fixed (#45) | ✅ |
+| Design diagrams aligned with the code ([#127](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/127), [#145](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/145)) | ✅ |
 
 ## Decisions and meetings
 - **Decisions of the iteration:** [D-037](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md), patient identifier.
