@@ -31,12 +31,23 @@ Each member adds their own section below, with the table made by their agent fro
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
-| # | Member | Total | Title | Why |
-|:---:|---|---:|---|---|
-| 🥇 | David | 973.90 M | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads the whole life story 410,000 tokens at a time, 2,288 times. The cached input alone is 34 times everything Rodrigo used. The planet thanks you. |
-| 🥈 | Adam | 271.99 M | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
-| 🥉 | Rodrigo | 28.90 M | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
-| ❓ | Everyone else | ? | 👻 **The Ghosts** | No table yet. Suspiciously quiet. What are you hiding? |
+*If it were the API*: what the same tokens would cost on the Claude API, in US dollars per million tokens (November 2026). We paid 0 €: Copilot comes with the UCLM licence and the other agents are personal licences (A3, D-034).
+
+| Model | Input | Cache write (≈ 1.25 × input) | Cache read | Output |
+|---|---:|---:|---:|---:|
+| Opus 5.5 | $4 | $5 | $0.20 | $20 |
+| Sonnet 5.5 | $2 | $2.50 | $0.10 | $10 |
+| Fable 5.2 | $8 | $10 | $0.20 | $40 |
+| Fable 5.1 | $10 | $12.50 | $1 | $50 |
+
+David's cost is calculated message by message with the model of each one. Adam's table has no models, so it is priced as Opus 5.5, like Rodrigo's.
+
+| # | Member | Total | If it were the API | Title | Why |
+|:---:|---|---:|---:|---|---|
+| 🥇 | David | 973.90 M | ≈ $418 | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads the whole life story 410,000 tokens at a time, 2,288 times. The cached input alone is 34 times everything Rodrigo used. The planet thanks you. |
+| 🥈 | Adam | 271.99 M | ≈ $107 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
+| 🥉 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| ❓ | Everyone else | ? | ? | 👻 **The Ghosts** | No table yet. Suspiciously quiet. What are you hiding? |
 
 ## David
 
