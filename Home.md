@@ -1,4 +1,4 @@
-![alt](https://imgs.search.brave.com/28WSU7MrvzY3z6YCBUL_TyVHAEjdJnJa2hdDwCVrAdc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91Z2Mu/cHJvZHVjdGlvbi5s/aW5rdHIuZWUvNERY/T0RpU1E4U2hyTktm/MU54UTBfYzBaTWJR/WDdFWTVTMXZYVz9p/bz10cnVlJnNpemU9/YXZhdGFyLXYzXzA)
+<img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/esi-logo.jpg" alt="Logo of the ESI, School of Computer Science of Ciudad Real (UCLM)" width="110"/>
 
 
 # Welcome to the 2026-ISO2-3A1.02 wiki!
@@ -10,7 +10,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 ## Where we are
 | | |
 |---|---|
-| **Current phase** | Iteration 1 released as v0.1.0 (C1 Access and security). Iterations 2 and 3 (C2 Configuration and integrations, C3 Patients) implemented and tested on `develop` on 15 November; left: design diagrams (#114), patch C2 1.1.1 (#123) and the releases. In progress: Milestone 3 (C4 Clinical orders, C5 Appointment planning), due 22 November |
+| **Current phase** | Iterations 1 to 3 released: v0.1.0 (C1 Access and security), v0.2.0 (C2 Configuration and integrations) and v0.3.0 (C3 Patients). In progress: Milestone 3 (C4 Clinical orders, C5 Appointment planning), due 22 November: requirements done, analysis and design starting |
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
 | **Latest meeting** | [[Meeting 8]] – 15 November 2026 |
@@ -22,20 +22,23 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Team and roles]] | Who's who and who is in charge of each RADIT discipline |
 | [[Minutes of meetings]] | One page per meeting: agenda, decisions, action items, hours and conduct |
 | [[Requirements and Use Cases]] | Functional requirements, actors, use cases and diagrams |
+| [[Iterations]] | One page per iteration with its diagrams (use cases, analysis, design), pull requests, tests and decisions |
 | [[Planification]] | Phases, iterations, effort, costs, dates and versions |
 | [[Traceability and releases]] | Release calendar: versions of each iteration, with their issues, diagrams and tags |
 | [[Decisions]] | Link to DECISIONS.md: why the project is the way it is |
 | [[Working with AI]] | How we use the AI agents: Spec-Driven Development, step by step |
+| [[Glossary]] | The words of the hospital, of the method and of the tools, explained |
 | [[Errors and lessons learned]] | Every mistake we made, how we found it and how we corrected it |
-| [[Self-assessment and experience\|Self‐assesment and experience]] | How each member feels at each stage, and their final self-assessment |
+| [[Self-assessment and experience]] | How each member feels at each stage, and their final self-assessment |
 
-**New here?** Start with *Requirements and Use Cases*, then *Planification*, and then the latest meeting.
+**New here?** Start with *Requirements and Use Cases*, then *Iterations*, *Planification*, and then the latest meeting.
 
 ## In the repository
 - [DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md): log of the project decisions
 - [AGENTS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/AGENTS.md): rules for the AI agents, and [plans of each sub-issue](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/plans)
 - [Effort spreadsheet](https://docs.google.com/spreadsheets/d/1bkVS8IKEQhBJjI7nlQjtzXkywqMT65zWisyTdbrx0qE/edit): estimate per iteration and per use case
 - [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1) and [approved design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design)
+- [Javadoc](https://igrt08-uclm.github.io/2026-ISO2-3A1.02/) of all the modules, published from `develop` (D-034)
 - [Analysis decisions of Iteration 1](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-IT1-DECISIONS.md)
 - [Issues](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues): one per use case and per task assigned in a meeting
 - [Milestones](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/milestones): one per delivery date, covering one or more iterations (D-020)

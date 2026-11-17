@@ -18,7 +18,21 @@
 
 ## Use case diagrams
 
-They are in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1): *General_UC* and *Component_1* to *Component_4*. The diagrams of the next components are added in their iterations (D-011).
+They are made in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1), and the diagrams of the next components are added in their iterations (D-011). Each use case is split into its client and server parts, joined through the actors *Client* and *Server* (D-015).
+
+### All the use cases
+
+<a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.jpg" alt="General use case diagram" width="800"/></a>
+
+<sub>Click an image to open it at full size.</sub>
+
+### By component
+
+| | |
+|:---:|:---:|
+| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-1.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-1.jpg" alt="C1" width="420"/></a><br>**[[C1 Access and security\|It1 C1 Access and security]]** | <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-2.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-2.jpg" alt="C2" width="420"/></a><br>**[[C2 Configuration and integrations\|It2 C2 Configuration and integrations]]** |
+| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-3.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-3.jpg" alt="C3" width="420"/></a><br>**[[C3 Patients\|It3 C3 Patients]]** | <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-4.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-4.jpg" alt="C4" width="420"/></a><br>**[[C4 Clinical orders\|It4 C4 Clinical orders]]** |
+| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-5.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-5.jpg" alt="C5" width="420"/></a><br>**[[C5 Appointment planning\|It5 C5 Appointment planning]]** (PR #147) | |
 
 ## Use case specifications
 
@@ -35,8 +49,40 @@ Each specification is in its issue (description, alternative scenarios and accep
 | C4 | UC06 Order a diagnostic procedure | #66 | #67 | #68 |
 | C4 | UC07 Order periodic follow-up procedures | #69 | #70 | #71 |
 | C4 | UC08 Track own orders and consult execution schedules | #72 | #73 | #74 |
+| C5 | UC13 Manage the appointment schedule | #129 | #130 | #131 |
+| C5 | UC15 Manage waitlists, triage priority tiers and calendar openings | #132 | #133 | #134 |
+| C5 | UC14 Prepare the daily schedule and manage the worklists | #135 | #136 | #137 |
 
 The analysis and design of Iteration 1 are in the [analysis decisions](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-IT1-DECISIONS.md) and the [approved design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design).
+
+## Traceability of the requirements
+
+Where each requirement is built. The use case has the number of its requirement. The [[Requirements traceability matrix]] follows each released use case down to its analysis, design, code, tests and release. ✅ Released · 🔄 In progress · ⏳ Planned
+
+| FR | Use case | Actor | Priority | Iteration | Component | |
+|---|---|---|:---:|---|---|:---:|
+| FR18 | UC18 Manage roles and permissions | System administrator | 1 | [[It1 C1 Access and security]] | C1 Access and security | ✅ |
+| FR19 | UC19 Audit system activity and access to clinical data | System administrator | 1 | [[It1 C1 Access and security]] | C1 Access and security | ✅ |
+| FR22 | UC22 Log in to the system through the corporate Single Sign-On | All users | 1 | [[It1 C1 Access and security]] | C1 Access and security | ✅ |
+| FR17 | UC17 Configure system parameters | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
+| FR20 | UC20 Configure and manage integration with other hospital systems | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
+| FR12 | UC12 Manage patient demographic data | Admissions staff | 2 | [[It3 C3 Patients]] (register, modify) · It8 (discharge) | C3 Patients | ✅ |
+| FR06 | UC06 Order a diagnostic procedure | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | 🔄 |
+| FR07 | UC07 Order periodic follow-up procedures with a defined recurrence interval; the system generates the future scheduling needs automatically | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | 🔄 |
+| FR13 | UC13 Manage the appointment schedule | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
+| FR14 | UC14 Prepare the daily schedule and manage the worklists used by medical staff | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
+| FR15 | UC15 Manage patient waitlists | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
+| FR01 | UC01 View and manage own scheduled appointments | Patient | 2 | It6 | C6 Patient portal | ⏳ |
+| FR04 | UC04 Submit incident reports and satisfaction surveys | Patient | 2 | It6 | C6 Patient portal | ⏳ |
+| FR09 | UC09 Write | Physician | 3 | It7 | C7 Execution and reports | ⏳ |
+| FR10 | UC10 Record procedure execution details and document clinical or operational incidents | Physician | 3 | It7 | C7 Execution and reports | ⏳ |
+| FR03 | UC03 Consult the history of own completed diagnostic procedures | Patient | 3 | It8 | C6 Patient portal | ⏳ |
+| FR05 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations and periodic check-ups | Patient | 3 | It8 | C6 Patient portal | ⏳ |
+| FR02 | UC02 Receive automatic notifications and reminders about appointments | Patient (receives) | 3 | It9 | C8 Notifications | ⏳ |
+| FR08 | UC08 Track the fulfillment status of own orders and consult the available execution schedules | Physician | 3 | It9 | C4 Clinical orders | ⏳ |
+| FR11 | UC11 Consult operational metrics about own orders | Physician | 4 | It10 | C9 Statistics | ⏳ |
+| FR16 | UC16 Generate operational reports on schedule occupancy rates | Admissions staff | 4 | It10 | C9 Statistics | ⏳ |
+| FR21 | UC21 Generate global statistics and usage reports | System administrator | 4 | It10 | C9 Statistics | ⏳ |
 
 ## Patients
 

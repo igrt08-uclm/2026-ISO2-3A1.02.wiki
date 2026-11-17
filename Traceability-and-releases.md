@@ -2,7 +2,7 @@
 
 > **Status:** approved in [[Meeting 4]] (25/10/2026). The versions follow D-014 and D-032, and the dates are those of the milestones after [[Meeting 6]] (D-028).
 
-This page links each iteration with its component, its use cases, the versions it releases, and the diagrams, issues, pull requests and tags that implement it.
+This page links each iteration with its component, its use cases, the versions it releases, and the diagrams, issues, pull requests and tags that implement it. The diagrams themselves, and the work of each discipline, are on the page of each iteration: [[Iterations]].
 
 ## How versions work (D-014, D-032)
 - **Components:** each component is a Maven submodule on each side (`server/c1-access`, `client/c1-access`…, artifactId `server-c1-access`, `client-c1-access`), with its own version. It starts at **1.0.0** with the first use case of the component, **MINOR** goes up with each new use case of that component and **PATCH** with each fix. While a version is being developed it carries `-SNAPSHOT`. The names and versions are in [agents/components.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/agents/components.md).

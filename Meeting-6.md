@@ -7,7 +7,7 @@
 | **Place** | Discord, *Meetings* voice channel (recorded with Craig) |
 | **Chair** | Ignacio Romero Torres (coordinator) |
 | **Minutes taken by** | David Calzado Olmo |
-| **Iteration** | End of Iteration 1 (C1 released); Iterations 2 and 3 (C2, C3) |
+| **Iteration** | End of Iteration 1 (C1 released); Iterations 2 and 3 (C2, C3) · pages: [[It1 C1 Access and security]], [[It2 C2 Configuration and integrations]], [[It3 C3 Patients]] |
 
 *Times in brackets (h:mm:ss) point to the moment in the meeting recording where each topic was discussed.*
 
@@ -104,7 +104,7 @@
 - David pointed out that it is part of the planning, so it should be planned from the beginning. Adam starts it as soon as he has his laptop, this week or next weekend. *(0:53:22–0:54:40)*
 
 ### 4.12 Self-assessment and closing
-- David reminded everyone to send their hours, to fill in Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]], and to read the report before Friday. *(0:37:04, 0:42:27, 0:55:19–0:55:47)*
+- David reminded everyone to send their hours, to fill in Iteration 1 in [[Self-assessment and experience]], and to read the report before Friday. *(0:37:04, 0:42:27, 0:55:19–0:55:47)*
 
 ## 5. Action items
 | Who | What | When | Issue |
