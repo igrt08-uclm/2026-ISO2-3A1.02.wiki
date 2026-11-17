@@ -42,7 +42,7 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## Adam
 
-**Tool:** not stated. Table counted by his agent and sent to David on 17/11/2026; added by David because Adam could not push to the wiki. The models were not given.
+**Tool:** not stated. Table counted by their agent and sent to David on 17/11/2026; added by David because Adam could not push to the wiki. The models were not given.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -54,7 +54,7 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## Rodrigo
 
-**Tool:** not stated. Table counted by his agent and sent to David on 17/11/2026; added by David because Rodrigo could not push to the wiki.
+**Tool:** not stated. Table counted by their agent and sent to David on 17/11/2026; added by David because Rodrigo could not push to the wiki.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
