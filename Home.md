@@ -10,7 +10,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 ## Where we are
 | | |
 |---|---|
-| **Current phase** | Iteration 1 released as v0.1.0 (C1 Access and security). Iterations 2 and 3 (C2 Configuration and integrations, C3 Patients) implemented and tested on `develop` on 15 November; left: design diagrams (#114), patch C2 1.1.1 (#123) and the releases. In progress: Milestone 3 (C4 Clinical orders, C5 Appointment planning), due 22 November |
+| **Current phase** | Iterations 1 to 3 released: v0.1.0 (C1 Access and security), v0.2.0 (C2 Configuration and integrations) and v0.3.0 (C3 Patients). In progress: Milestone 3 (C4 Clinical orders, C5 Appointment planning), due 22 November: requirements done, analysis and design starting |
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
 | **Latest meeting** | [[Meeting 8]] – 15 November 2026 |
@@ -22,6 +22,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Team and roles]] | Who's who and who is in charge of each RADIT discipline |
 | [[Minutes of meetings]] | One page per meeting: agenda, decisions, action items, hours and conduct |
 | [[Requirements and Use Cases]] | Functional requirements, actors, use cases and diagrams |
+| [[Iterations]] | One page per iteration with its diagrams (use cases, analysis, design), pull requests, tests and decisions |
 | [[Planification]] | Phases, iterations, effort, costs, dates and versions |
 | [[Traceability and releases]] | Release calendar: versions of each iteration, with their issues, diagrams and tags |
 | [[Decisions]] | Link to DECISIONS.md: why the project is the way it is |
@@ -29,7 +30,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Errors and lessons learned]] | Every mistake we made, how we found it and how we corrected it |
 | [[Self-assessment and experience\|Self‐assesment and experience]] | How each member feels at each stage, and their final self-assessment |
 
-**New here?** Start with *Requirements and Use Cases*, then *Planification*, and then the latest meeting.
+**New here?** Start with *Requirements and Use Cases*, then *Iterations*, *Planification*, and then the latest meeting.
 
 ## In the repository
 - [DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md): log of the project decisions

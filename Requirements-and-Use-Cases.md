@@ -18,7 +18,21 @@
 
 ## Use case diagrams
 
-They are in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1): *General_UC* and *Component_1* to *Component_5* (C5 added in PR #147). The diagrams of the next components are added in their iterations (D-011).
+They are made in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1), and the diagrams of the next components are added in their iterations (D-011). Each use case is split into its client and server parts, joined through the actors *Client* and *Server* (D-015).
+
+### All the use cases
+
+<a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.jpg" alt="General use case diagram" width="800"/></a>
+
+<sub>Click an image to open it at full size.</sub>
+
+### By component
+
+| | |
+|:---:|:---:|
+| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-1.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-1.jpg" alt="C1" width="420"/></a><br>**[[C1 Access and security|It1 C1 Access and security]]** | <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-2.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-2.jpg" alt="C2" width="420"/></a><br>**[[C2 Configuration and integrations|It2 C2 Configuration and integrations]]** |
+| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-3.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-3.jpg" alt="C3" width="420"/></a><br>**[[C3 Patients|It3 C3 Patients]]** | <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-4.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-4.jpg" alt="C4" width="420"/></a><br>**[[C4 Clinical orders|It4 C4 Clinical orders]]** |
+| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-5.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-5.jpg" alt="C5" width="420"/></a><br>**[[C5 Appointment planning|It5 C5 Appointment planning]]** (PR #147) | |
 
 ## Use case specifications
 
