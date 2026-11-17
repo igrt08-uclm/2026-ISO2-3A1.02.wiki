@@ -7,6 +7,7 @@
 - [[Traceability and releases]]
 - [[Decisions]]
 - [[Working with AI]]
+  - [[Token usage]]
 - [[Errors and lessons learned]]
 - [[Glossary]]
 - [[Self-assessment and experience]]
