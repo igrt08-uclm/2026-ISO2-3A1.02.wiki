@@ -47,7 +47,9 @@ David's cost is calculated message by message with the model of each one; the ot
 | 🥇 | David | 973.90 M | ≈ $418 | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads the whole life story 410,000 tokens at a time, 2,288 times. The cached input alone is 34 times everything Rodrigo used. The planet thanks you. |
 | 🥈 | Javier | 605.49 M | ≈ $153 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
 | 🥉 | Adam | 271.99 M | ≈ $107 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
-| 4 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| 4 | Denis | 68.57 M | ≈ $34 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that half of the work is gone from the logs. Officially fourth; in reality, nobody knows. Not even Denis. |
+| 5 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| 6 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
 | ❓ | Everyone else | ? | ? | 👻 **The Ghosts** | No table yet. Suspiciously quiet. What are you hiding? |
 
 ## David
@@ -99,3 +101,24 @@ David's cost is calculated message by message with the model of each one; the ot
 | It2 + It3 C2, C3 | Sonnet 5.5 (90 %), Opus 5.5 (10 %) | 924 | 6.74 M | 327.92 M | 1.03 M |
 | It4 + It5 C4, C5 (until 17/11) | Sonnet 5.5 | 7 | 0.65 M | 1.25 M | 0.01 M |
 | **Total** | | **1,749** | **10.48 M** | **593.15 M** | **1.86 M** |
+
+## Denis
+
+**Tool:** Claude (claude.ai chat with Claude Code, personal account, 0 € for the project, assumption A3). Requirements table, Design estimate, design class diagrams of C1 and C3, answers to the implementation questions and Git and Visual Paradigm help. Counted on 17/11/2026; added by David.
+
+| Iteration | Models (% of output) | Calls | New input | Cached input | Output |
+|---|---|---:|---:|---:|---:|
+| Before It0 (07/10 – 10/10) | Opus 5.5 | 10 | 0.10 M | 1.02 M | 0.00 M |
+| It0 Plan | Opus 5.5 | 26 | 0.47 M | 5.54 M | 0.03 M |
+| It1 C1 | Opus 5.5 | 119 | 1.20 M | 42.40 M | 0.10 M |
+| It2 + It3 C2, C3 | Opus 5.5 | 40 | 1.88 M | 15.81 M | 0.04 M |
+| It4 + It5 C4, C5 (until 17/11) | – | 0 | 0.00 M | 0.00 M | 0.00 M |
+| **Total** | | **195** | **3.65 M** | **64.76 M** | **0.16 M** |
+
+**Note:** the log of the chat stops on 12/11, because the cloud workspace of the chat was reset several times and older parts of the log were lost. The work of 13/11 – 17/11 (the C3 diagrams and the pull request) and some earlier sessions are missing, so these numbers are lower than the real usage.
+
+## Ignacio
+
+**Tool:** free AI models (for example DeepSeek), 0 € for the project. Help with the theory assignment and some pull requests. Added by David on 17/11/2026.
+
+These tools keep no logs that can be counted, so there is no table per iteration. Ignacio's own rough estimate is **about 2 M tokens** in total; it is not measured.
