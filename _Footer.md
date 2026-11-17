@@ -1,0 +1,1 @@
+[[Home]] · [[Iterations]] · [[Requirements and Use Cases]] · [[Minutes of meetings]] · [[Decisions]] · [[Glossary]] · [Repository](https://github.com/igrt08-uclm/2026-ISO2-3A1.02) · [Issues](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues)

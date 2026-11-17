@@ -7,7 +7,7 @@
 | **Place** | Discord, *Meetings* voice channel (recorded with Craig) |
 | **Chair** | Ignacio Romero Torres (coordinator) |
 | **Minutes taken by** | David Calzado Olmo |
-| **Iteration** | End of Milestone 2 (C2, C3) and start of Milestone 3 (C4, C5) |
+| **Iteration** | End of Milestone 2 (C2, C3) and start of Milestone 3 (C4, C5) · pages: [[It2 C2 Configuration and integrations]], [[It3 C3 Patients]], [[It4 C4 Clinical orders]], [[It5 C5 Appointment planning]] |
 
 *Times in brackets (h:mm:ss) point to the moment in the meeting recording where each topic was discussed.*
 

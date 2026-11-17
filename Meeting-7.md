@@ -7,7 +7,7 @@
 | **Place** | Discord, *Meetings* voice channel (recorded with Craig) |
 | **Chair** | Ignacio Romero Torres (coordinator) |
 | **Minutes taken by** | David Calzado Olmo |
-| **Iteration** | Iterations 2 and 3 (C2, C3); closing of Theory Assignment 1 |
+| **Iteration** | Iterations 2 and 3 (C2, C3); closing of Theory Assignment 1 · pages: [[It2 C2 Configuration and integrations]], [[It3 C3 Patients]] |
 
 *Times in brackets (h:mm:ss) point to the moment in the meeting recording where each topic was discussed.*
 
@@ -97,7 +97,7 @@
 - Marcos and Denis do the design of C2 and C3 today. Javier continues the implementation after his exam. If C2 and C3 are not ready on Sunday 15, the milestones would have to move again. *(0:42:48–0:45:20)*
 
 ### 4.10 Self-assessment and closing
-- Rodrigo found text in his self-assessment that he had not written; it was a joke by Ignacio, who has already changed it. Everyone fills in Iteration 1 in [[Self-assessment and experience|Self‐assesment and experience]]. *(0:36:48–0:38:04, 0:48:14–0:48:49)*
+- Rodrigo found text in his self-assessment that he had not written; it was a joke by Ignacio, who has already changed it. Everyone fills in Iteration 1 in [[Self-assessment and experience]]. *(0:36:48–0:38:04, 0:48:14–0:48:49)*
 - Adam joined at the end of the meeting. *(0:48:29)*
 
 ## 5. Action items

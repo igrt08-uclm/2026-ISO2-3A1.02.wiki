@@ -7,7 +7,7 @@
 | **Place** | Discord, *Meetings* voice channel (recorded with Craig) |
 | **Chair** | Ignacio Romero Torres (coordinator) |
 | **Minutes taken by** | David Calzado Olmo |
-| **Iteration** | End of Iteration 1 (C1) – Milestone 1; start of Iteration 2 (C2) |
+| **Iteration** | End of Iteration 1 (C1) – Milestone 1; start of Iteration 2 (C2) · pages: [[It1 C1 Access and security]], [[It2 C2 Configuration and integrations]] |
 
 *Times in brackets (h:mm:ss) point to the moment in the meeting recording where each topic was discussed.*
 
@@ -108,7 +108,7 @@
 - The professor asked the team to choose three quality attributes. Ignacio will read the slides and propose them. *(0:43:28–0:44:21)*
 
 ### 4.10 Self-assessment and work assignment
-- Everybody fills in the [[Self-assessment and experience|Self‐assesment and experience]] page: the table with how they feel at each stage, and a dated comment. *(0:17:16, 0:34:51–0:36:47)*
+- Everybody fills in the [[Self-assessment and experience]] page: the table with how they feel at each stage, and a dated comment. *(0:17:16, 0:34:51–0:36:47)*
 - Next steps: Javier and Adam finish the implementation and testing of C1, everybody reports their hours, and the team starts the requirements of C2. *(0:50:56–0:51:45)*
 
 ## 5. Action items

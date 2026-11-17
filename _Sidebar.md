@@ -8,7 +8,8 @@
 - [[Decisions]]
 - [[Working with AI]]
 - [[Errors and lessons learned]]
-- [[Self-assessment and experience|Self‐assesment and experience]]
+- [[Glossary]]
+- [[Self-assessment and experience]]
 
 <details open>
 <summary><b>📁 Iterations</b></summary>

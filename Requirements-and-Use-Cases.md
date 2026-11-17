@@ -55,6 +55,35 @@ Each specification is in its issue (description, alternative scenarios and accep
 
 The analysis and design of Iteration 1 are in the [analysis decisions](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-IT1-DECISIONS.md) and the [approved design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design).
 
+## Traceability of the requirements
+
+Where each requirement is built. The use case has the number of its requirement. ✅ Released · 🔄 In progress · ⏳ Planned
+
+| FR | Use case | Actor | Priority | Iteration | Component | |
+|---|---|---|:---:|---|---|:---:|
+| FR18 | UC18 Manage roles and permissions | System administrator | 1 | [[It1 C1 Access and security]] | C1 Access and security | ✅ |
+| FR19 | UC19 Audit system activity and access to clinical data | System administrator | 1 | [[It1 C1 Access and security]] | C1 Access and security | ✅ |
+| FR22 | UC22 Log in to the system through the corporate Single Sign-On | All users | 1 | [[It1 C1 Access and security]] | C1 Access and security | ✅ |
+| FR17 | UC17 Configure system parameters | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
+| FR20 | UC20 Configure and manage integration with other hospital systems | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
+| FR12 | UC12 Manage patient demographic data | Admissions staff | 2 | [[It3 C3 Patients]] (register, modify) · It8 (discharge) | C3 Patients | ✅ |
+| FR06 | UC06 Order a diagnostic procedure | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | 🔄 |
+| FR07 | UC07 Order periodic follow-up procedures with a defined recurrence interval; the system generates the future scheduling needs automatically | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | 🔄 |
+| FR13 | UC13 Manage the appointment schedule | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
+| FR14 | UC14 Prepare the daily schedule and manage the worklists used by medical staff | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
+| FR15 | UC15 Manage patient waitlists | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
+| FR01 | UC01 View and manage own scheduled appointments | Patient | 2 | It6 | C6 Patient portal | ⏳ |
+| FR04 | UC04 Submit incident reports and satisfaction surveys | Patient | 2 | It6 | C6 Patient portal | ⏳ |
+| FR09 | UC09 Write | Physician | 3 | It7 | C7 Execution and reports | ⏳ |
+| FR10 | UC10 Record procedure execution details and document clinical or operational incidents | Physician | 3 | It7 | C7 Execution and reports | ⏳ |
+| FR03 | UC03 Consult the history of own completed diagnostic procedures | Patient | 3 | It8 | C6 Patient portal | ⏳ |
+| FR05 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations and periodic check-ups | Patient | 3 | It8 | C6 Patient portal | ⏳ |
+| FR02 | UC02 Receive automatic notifications and reminders about appointments | Patient (receives) | 3 | It9 | C8 Notifications | ⏳ |
+| FR08 | UC08 Track the fulfillment status of own orders and consult the available execution schedules | Physician | 3 | It9 | C4 Clinical orders | ⏳ |
+| FR11 | UC11 Consult operational metrics about own orders | Physician | 4 | It10 | C9 Statistics | ⏳ |
+| FR16 | UC16 Generate operational reports on schedule occupancy rates | Admissions staff | 4 | It10 | C9 Statistics | ⏳ |
+| FR21 | UC21 Generate global statistics and usage reports | System administrator | 4 | It10 | C9 Statistics | ⏳ |
+
 ## Patients
 
 | FR | Description | Actor | Source | Notes | Priority |

@@ -1,4 +1,4 @@
-![alt](https://imgs.search.brave.com/28WSU7MrvzY3z6YCBUL_TyVHAEjdJnJa2hdDwCVrAdc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91Z2Mu/cHJvZHVjdGlvbi5s/aW5rdHIuZWUvNERY/T0RpU1E4U2hyTktm/MU54UTBfYzBaTWJR/WDdFWTVTMXZYVz9p/bz10cnVlJnNpemU9/YXZhdGFyLXYzXzA)
+<img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/esi-logo.jpg" alt="Logo of the ESI, School of Computer Science of Ciudad Real (UCLM)" width="110"/>
 
 
 # Welcome to the 2026-ISO2-3A1.02 wiki!
@@ -27,8 +27,9 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Traceability and releases]] | Release calendar: versions of each iteration, with their issues, diagrams and tags |
 | [[Decisions]] | Link to DECISIONS.md: why the project is the way it is |
 | [[Working with AI]] | How we use the AI agents: Spec-Driven Development, step by step |
+| [[Glossary]] | The words of the hospital, of the method and of the tools, explained |
 | [[Errors and lessons learned]] | Every mistake we made, how we found it and how we corrected it |
-| [[Self-assessment and experience\|Self‐assesment and experience]] | How each member feels at each stage, and their final self-assessment |
+| [[Self-assessment and experience]] | How each member feels at each stage, and their final self-assessment |
 
 **New here?** Start with *Requirements and Use Cases*, then *Iterations*, *Planification*, and then the latest meeting.
 

@@ -24,6 +24,51 @@ taken and the meetings held. The versions and tags of every iteration are in [[T
 
 The page of each iteration is written when it starts and completed when it ends.
 
+## Calendar
+
+```mermaid
+gantt
+    title Iterations and milestones (each window goes from the end of the previous milestone to its own date)
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    section Inception
+    It0 Project plan                     :done,   it0, 2026-10-11, 2026-10-25
+    section Milestone 1
+    It1 C1 Access and security           :done,   it1, 2026-10-26, 2026-11-07
+    section Milestone 2
+    It2 C2 Configuration and integrations :done,  it2, 2026-11-08, 2026-11-15
+    It3 C3 Patients                      :done,   it3, 2026-11-08, 2026-11-15
+    section Milestone 3
+    It4 C4 Clinical orders               :active, it4, 2026-11-16, 2026-11-22
+    It5 C5 Appointment planning          :active, it5, 2026-11-16, 2026-11-22
+    section Milestone 4
+    It6 C6 Patient portal                :        it6, 2026-11-23, 2026-11-29
+    It7 C7 Execution and reports         :        it7, 2026-11-23, 2026-11-29
+    section Milestones 5 and 6
+    It8 C6 and C3                        :        it8, 2026-11-30, 2026-12-06
+    It9 C8 and C4                        :        it9, 2026-11-30, 2026-12-06
+    section Milestone 7
+    It10 C9 Statistics                   :        it10, 2026-12-07, 2026-12-09
+    section Transition
+    It11 Integration and delivery        :        it11, 2026-12-10, 2026-12-15
+```
+
+It1 was planned to end on 28/10 and ended on 07/11 (E-10); the dates after it are the ones of [[Meeting 6]] (D-028).
+
+## Hours: estimate with AI and real
+
+```mermaid
+xychart-beta
+    title "Hours per iteration"
+    x-axis ["It1 C1", "It2 C2", "It3 C3"]
+    y-axis "Hours" 0 --> 60
+    bar [54.5, 24.41, 15.5]
+    line [22, 20.5, 12]
+```
+
+Bars: real hours · line: estimate with AI. The detail is in [[Planification]]; It1 includes the setup of the project
+(31 of its 54.5 hours are outside RADIT).
+
 ## The whole system
 
 ### Use cases
