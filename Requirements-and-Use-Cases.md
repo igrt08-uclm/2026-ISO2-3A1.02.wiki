@@ -18,7 +18,7 @@
 
 ## Use case diagrams
 
-They are in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1): *General_UC* and *Component_1* to *Component_4*. The diagrams of the next components are added in their iterations (D-011).
+The diagrams made until now are in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1): *General_UC* and *Component_1* to *Component_4*. The diagrams of the next components are added in their iterations (D-011) as PlantUML files in `doc/` (D-039).
 
 ## Use case specifications
 
