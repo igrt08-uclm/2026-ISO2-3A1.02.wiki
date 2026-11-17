@@ -18,7 +18,7 @@
 
 ## Use case diagrams
 
-They are in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1): *General_UC* and *Component_1* to *Component_4*. The diagrams of the next components are added in their iterations (D-011).
+They are in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1): *General_UC* and *Component_1* to *Component_5* (C5 added in PR #147). The diagrams of the next components are added in their iterations (D-011).
 
 ## Use case specifications
 
@@ -35,6 +35,9 @@ Each specification is in its issue (description, alternative scenarios and accep
 | C4 | UC06 Order a diagnostic procedure | #66 | #67 | #68 |
 | C4 | UC07 Order periodic follow-up procedures | #69 | #70 | #71 |
 | C4 | UC08 Track own orders and consult execution schedules | #72 | #73 | #74 |
+| C5 | UC13 Manage the appointment schedule | #129 | #130 | #131 |
+| C5 | UC15 Manage waitlists, triage priority tiers and calendar openings | #132 | #133 | #134 |
+| C5 | UC14 Prepare the daily schedule and manage the worklists | #135 | #136 | #137 |
 
 The analysis and design of Iteration 1 are in the [analysis decisions](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-IT1-DECISIONS.md) and the [approved design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design).
 
