@@ -40,13 +40,14 @@ Ranked by total tokens (new input + cached input + output). Updated when someone
 | Fable 5.2 | $8 | $10 | $0.20 | $40 |
 | Fable 5.1 | $10 | $12.50 | $1 | $50 |
 
-David's cost is calculated message by message with the model of each one. Adam's table has no models, so it is priced as Opus 5.5, like Rodrigo's.
+David's cost is calculated message by message with the model of each one; the others, iteration by iteration with the models of their tables (when an iteration mixes models, by their share of the output).
 
 | # | Member | Total | If it were the API | Title | Why |
 |:---:|---|---:|---:|---|---|
 | 🥇 | David | 973.90 M | ≈ $418 | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads the whole life story 410,000 tokens at a time, 2,288 times. The cached input alone is 34 times everything Rodrigo used. The planet thanks you. |
-| 🥈 | Adam | 271.99 M | ≈ $107 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
-| 🥉 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| 🥈 | Javier | 605.49 M | ≈ $153 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
+| 🥉 | Adam | 271.99 M | ≈ $107 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
+| 4 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | ❓ | Everyone else | ? | ? | 👻 **The Ghosts** | No table yet. Suspiciously quiet. What are you hiding? |
 
 ## David
