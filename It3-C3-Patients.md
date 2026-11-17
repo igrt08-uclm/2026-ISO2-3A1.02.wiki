@@ -1,6 +1,6 @@
 # Iteration 3 · C3 Patients
 
-← [[It2 C2 Configuration and integrations]] · [[Iterations|All iterations]] · [[It4 C4 Clinical orders]] →
+← [[It2 C2 Configuration and integrations]] · [[All iterations|Iterations]] · [[It4 C4 Clinical orders]] →
 
 | | |
 |---|---|
@@ -69,4 +69,4 @@ The findings of the tests of UC12 and of the manual tests are in [defects-C1-C3.
 - **Decisions of the iteration:** [D-037](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md), patient identifier.
 - **Meetings:** [[Meeting 7]] (11/11) and [[Meeting 8]] (15/11), shared with Iteration 2.
 
-← [[It2 C2 Configuration and integrations]] · [[Iterations|All iterations]] · [[It4 C4 Clinical orders]] →
+← [[It2 C2 Configuration and integrations]] · [[All iterations|Iterations]] · [[It4 C4 Clinical orders]] →

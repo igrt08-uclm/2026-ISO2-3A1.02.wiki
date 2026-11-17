@@ -1,6 +1,6 @@
 # Iteration 4 · C4 Clinical orders
 
-← [[It3 C3 Patients]] · [[Iterations|All iterations]] · [[It5 C5 Appointment planning]] →
+← [[It3 C3 Patients]] · [[All iterations|Iterations]] · [[It5 C5 Appointment planning]] →
 
 | | |
 |---|---|
@@ -49,4 +49,4 @@ The two pending decisions of Requirements of [#65](https://github.com/igrt08-ucl
 - **Decisions of the iteration:** [D-039](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md) and [D-040](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md) ([#148](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/148)).
 - **Meetings:** Meeting 9 (Sunday 22/11, end of Milestone 3).
 
-← [[It3 C3 Patients]] · [[Iterations|All iterations]] · [[It5 C5 Appointment planning]] →
+← [[It3 C3 Patients]] · [[All iterations|Iterations]] · [[It5 C5 Appointment planning]] →

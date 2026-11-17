@@ -1,6 +1,6 @@
 # Iteration 1 · C1 Access and security
 
-[[Iterations|All iterations]] · [[It2 C2 Configuration and integrations]] →
+[[All iterations|Iterations]] · [[It2 C2 Configuration and integrations]] →
 
 | | |
 |---|---|
@@ -87,4 +87,4 @@ findings of the tests of C1 are in [defects-C1-C3.md](https://github.com/igrt08-
 - **Meetings:** [[Meeting 5]] (28/10) and [[Meeting 6]] (08/11).
 - **Errors:** E-10, the delay of the iteration ([[Errors and lessons learned]]).
 
-[[Iterations|All iterations]] · [[It2 C2 Configuration and integrations]] →
+[[All iterations|Iterations]] · [[It2 C2 Configuration and integrations]] →

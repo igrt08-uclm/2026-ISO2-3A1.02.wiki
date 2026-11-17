@@ -1,6 +1,6 @@
 # Iteration 2 · C2 Configuration and integrations
 
-← [[It1 C1 Access and security]] · [[Iterations|All iterations]] · [[It3 C3 Patients]] →
+← [[It1 C1 Access and security]] · [[All iterations|Iterations]] · [[It3 C3 Patients]] →
 
 | | |
 |---|---|
@@ -78,4 +78,4 @@ see [defects-C1-C3.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/deve
   (D-032), the coverage threshold of 80 % of lines and 70 % of branches (D-033) and the patches of C1 (D-036).
 - **Meetings:** [[Meeting 7]] (11/11) and [[Meeting 8]] (15/11).
 
-← [[It1 C1 Access and security]] · [[Iterations|All iterations]] · [[It3 C3 Patients]] →
+← [[It1 C1 Access and security]] · [[All iterations|Iterations]] · [[It3 C3 Patients]] →

@@ -1,6 +1,6 @@
 # Iteration 5 · C5 Appointment planning
 
-← [[It4 C4 Clinical orders]] · [[Iterations|All iterations]]
+← [[It4 C4 Clinical orders]] · [[All iterations|Iterations]]
 
 | | |
 |---|---|
@@ -53,4 +53,4 @@ its scheduling needs are simulated (D-023).
 ## Decisions and meetings
 - **Meetings:** Meeting 9 (Sunday 22/11, end of Milestone 3).
 
-← [[It4 C4 Clinical orders]] · [[Iterations|All iterations]]
+← [[It4 C4 Clinical orders]] · [[All iterations|Iterations]]
