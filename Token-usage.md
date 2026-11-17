@@ -35,7 +35,7 @@ Ranked by total tokens (new input + cached input + output). Updated when someone
 |:---:|---|---:|---|---|
 | 🥇 | David | 973.90 M | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads the whole life story 410,000 tokens at a time, 2,288 times. The cached input alone is 34 times everything Rodrigo used. The planet thanks you. |
 | 🥈 | Adam | 271.99 M | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
-| 🥉 | Rodrigo | 28.90 M | 🦥 **Lazy Person / The Monk** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| 🥉 | Rodrigo | 28.90 M | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | ❓ | Everyone else | ? | 👻 **The Ghosts** | No table yet. Suspiciously quiet. What are you hiding? |
 
 ## David
