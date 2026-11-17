@@ -36,5 +36,5 @@ Release v0.1.0 was built before D-032, with C1 as packages of `server` and `clie
 ## How to fill in this page
 When an iteration ends:
 1. Write the real version of each component that changed (with any PATCH fixes) and the date.
-2. Link the component issue, the diagrams of the component (the `.vpp` until C3, the `.puml` files since D-039) and the `release/0.x.0` pull request.
+2. Link the component issue, the `.vpp` files of its diagrams and the `release/0.x.0` pull request.
 3. Link the tag `v0.x.0` on `main`.
