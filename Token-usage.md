@@ -27,6 +27,17 @@ Each member adds their own section below, with the table made by their agent fro
 | It2 + It3 C2, C3 | 08/11/2026 – 15/11/2026 |
 | It4 + It5 C4, C5 | 16/11/2026 – 22/11/2026 |
 
+## 🏆 Hall of shame
+
+Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
+
+| # | Member | Total | Title | Why |
+|:---:|---|---:|---|---|
+| 🥇 | David | 973.90 M | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads his whole life story 410,000 tokens at a time, 2,288 times. His cached input alone is 34 times everything Rodrigo used. The planet thanks you. |
+| 🥈 | Adam | 271.99 M | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all his calls). Treats the AI like a Netflix series: all episodes in one go. |
+| 🥉 | Rodrigo | 28.90 M | 🦥 **Lazy Person / The Monk** | 148 calls in six weeks. Either he writes the code by hand like it is 1999, or he is just asleep. Copilot thinks he died. |
+| ❓ | Everyone else | ? | 👻 **The Ghosts** | No table yet. Suspiciously quiet. What are you hiding? |
+
 ## David
 
 **Tool:** Claude Code (personal licence, 0 € for the project, assumption A3). Minutes, wiki, decisions, reviews, requirements and diagrams. Counted on 17/11/2026.
