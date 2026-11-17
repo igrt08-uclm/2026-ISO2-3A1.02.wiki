@@ -29,6 +29,9 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
+> ### 🧮 Team counter: ≈ 1.95 billion tokens · ≈ $725 if it were the API · 0 € paid
+> About 54 times the 36 M tokens estimated in D-026, and Marcos is not counted yet.
+
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
 *If it were the API*: what the same tokens would cost on the Claude API, in US dollars per million tokens (November 2026). We paid 0 €: Copilot comes with the UCLM licence and the other agents are personal licences (A3, D-034).
@@ -51,6 +54,7 @@ David's cost is calculated message by message with the model of each one; the ot
 | 5 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | 6 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
 | ❓ | Marcos | ? | ? | 👻 **The Ghost** | The last one without a table. Suspiciously quiet. What are you hiding? |
+| **Σ** | **Team** | **≈ 1,950.85 M** | **≈ $725** | 🧮 **The Bill** | Measured: 1,948.85 M tokens of five members, plus Ignacio's estimate of 2 M. Marcos not counted yet. |
 
 ## David
 
