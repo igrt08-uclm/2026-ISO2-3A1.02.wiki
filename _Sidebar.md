@@ -5,6 +5,7 @@
 - [[Requirements and Use Cases]]
 - [[Planification]]
 - [[Traceability and releases]]
+  - [[Requirements traceability matrix]]
 - [[Decisions]]
 - [[Working with AI]]
   - [[Token usage]]

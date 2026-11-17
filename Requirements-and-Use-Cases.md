@@ -57,7 +57,7 @@ The analysis and design of Iteration 1 are in the [analysis decisions](https://g
 
 ## Traceability of the requirements
 
-Where each requirement is built. The use case has the number of its requirement. ✅ Released · 🔄 In progress · ⏳ Planned
+Where each requirement is built. The use case has the number of its requirement. The [[Requirements traceability matrix]] follows each released use case down to its analysis, design, code, tests and release. ✅ Released · 🔄 In progress · ⏳ Planned
 
 | FR | Use case | Actor | Priority | Iteration | Component | |
 |---|---|---|:---:|---|---|:---:|
