@@ -29,8 +29,8 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 1.95 billion tokens · ≈ $725 if it were the API · 0 € paid
-> About 54 times the 36 M tokens estimated in D-026, and Marcos is not counted yet.
+> ### 🧮 Team counter: ≈ 2.07 billion tokens · ≈ $725 if it were the API (Claude users) · 0 € paid
+> About 57 times the 36 M tokens estimated in D-026, now with all seven members counted.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
@@ -50,11 +50,11 @@ David's cost is calculated message by message with the model of each one; the ot
 | 🥇 | David | 973.90 M | ≈ $418 | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads the whole life story 410,000 tokens at a time, 2,288 times. The cached input alone is 34 times everything Rodrigo used. The planet thanks you. |
 | 🥈 | Javier | 605.49 M | ≈ $153 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
 | 🥉 | Adam | 271.99 M | ≈ $107 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
-| 4 | Denis | 68.57 M | ≈ $34 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that half of the work is gone from the logs. Officially fourth; in reality, nobody knows. Not even Denis. |
-| 5 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
-| 6 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| ❓ | Marcos | ? | ? | 👻 **The Ghost** | The last one without a table. Suspiciously quiet. What are you hiding? |
-| **Σ** | **Team** | **≈ 1,950.85 M** | **≈ $725** | 🧮 **The Bill** | Measured: 1,948.85 M tokens of five members, plus Ignacio's estimate of 2 M. Marcos not counted yet. |
+| 4 | Marcos | 114.45 M | – | 🐝 **The Swarm Commander** | Emerged from the shadows with 762 calls across Antigravity CLI and multi-agent swarms to tame Visual Paradigm XML and C5 design. Uses Gemini models (not in the Claude API price table). |
+| 5 | Denis | 68.57 M | ≈ $34 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that half of the work is gone from the logs. Officially fifth; in reality, nobody knows. Not even Denis. |
+| 6 | Rodrigo | 28.90 M | ≈ $13 | 🦥 **Lazy Person / The Energy Saver Mode** | 148 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
+| **Σ** | **Team** | **≈ 2,065.30 M** | **≈ $725** | 🧮 **The Bill** | Measured: 2,063.30 M tokens of six members (API estimate covers Claude users only), plus Ignacio's estimate of 2 M. |
 
 ## David
 
@@ -126,3 +126,15 @@ David's cost is calculated message by message with the model of each one; the ot
 **Tool:** free AI models (for example DeepSeek), 0 € for the project. Help with the theory assignment and some pull requests. Added by David on 17/11/2026.
 
 These tools keep no logs that can be counted, so there is no table per iteration. Ignacio's own rough estimate is **about 2 M tokens** in total; it is not measured.
+
+## Marcos
+
+**Tool:** Antigravity CLI (personal licence, 0 € for the project, assumption A3). Exact counts from local session logs. Task planning, issue checks, Visual Paradigm model cleanup, and C5 design class diagrams (client and server). Counted on 20/11/2026.
+
+| Iteration | Models (% of output) | Calls | New input | Cached input | Output |
+|---|---|---:|---:|---:|---:|
+| It0 Plan | – | 0 | 0.00 M | 0.00 M | 0.00 M |
+| It1 C1 | – | 0 | 0.00 M | 0.00 M | 0.00 M |
+| It2 + It3 C2, C3 | unknown (not logged) (51 %), Gemini 4 Hydrogen (XHigh) (49 %) | 341 | 2.38 M | 38.47 M | 0.40 M |
+| It4 + It5 C4, C5 (until 20/11) | Gemini 4 Neon (XHigh) (54 %), Gemini 4 Hydrogen (XHigh) (41 %), Gemini 3.8 Flash (3 %), Gemini 4 Neon (Medium) (1 %), unknown (not logged) (1 %) | 421 | 7.03 M | 65.43 M | 0.74 M |
+| **Total** | | **762** | **9.41 M** | **103.90 M** | **1.14 M** |
