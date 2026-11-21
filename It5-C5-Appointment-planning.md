@@ -27,8 +27,6 @@ through UC13, so UC15 `<<include>>` UC13.
 
 <sub>Click the image to open it at full size.</sub>
 
-<sub>The diagram is in [#147](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/147), waiting for review.</sub>
-
 | Use case | Issue | Client | Server |
 |---|---|---|---|
 | UC13 Manage the appointment schedule | [#129](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/129) | [#130](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/130) | [#131](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/131) |
