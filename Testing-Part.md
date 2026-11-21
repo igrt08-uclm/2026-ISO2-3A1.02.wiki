@@ -1,0 +1,26 @@
+# Testing Part
+
+Second theoretical exercise (T2) and second part of the lab project. Each subgroup implements one program, designs the test cases of another one and implements in JUnit the tests of a third one, so nobody tests their own code. Deadline: **15 December 2026** (#155).
+
+## Problems and repositories
+
+| Problem | Repository | Step 1 – Program | Step 2 – Test design | Step 3 – JUnit tests | Test design PDF |
+|---|---|---|---|---|---|
+| P1 · Parking | *pending* | Pair 1 (#156) | Pair 2 (#157) | Pair 3 (#158) | *pending* |
+| P2 · Scholarships | *pending* | Pair 2 (#159) | Pair 3 (#160) | Pair 1 (#161) | *pending* |
+| P3 · Irrigation | [ISO2-2026-Grupo3A102-Testing-P3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3) | Pair 3 (#162) | Pair 1 (#163) | Pair 2 (#164) | *pending* |
+
+## Subgroups
+
+| Subgroup | Members |
+|---|---|
+| Pair 1 | Marcos Loro Carrasco, Ignacio Romero Torres |
+| Pair 2 | Adam Gouram El Bouhali, Javier Villanueva Crespo |
+| Pair 3 | Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo |
+
+## How we work
+
+- For each problem: program (Step 1) → test design (Step 2) → JUnit tests (Step 3). Each step starts when the previous one is finished.
+- The program is on the `develop` branch of its repository; the tests of Step 3 go on a `hotfix` branch created from `develop`.
+- Coverage of at least 80 % with JaCoCo, including the business logic methods; the Surefire and JaCoCo reports go in the wiki of each repository.
+- The coordinator uploads one ZIP with the three PDFs to the Virtual Campus (#166).

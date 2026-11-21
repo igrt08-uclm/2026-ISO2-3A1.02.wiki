@@ -30,6 +30,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 | [[Glossary]] | The words of the hospital, of the method and of the tools, explained |
 | [[Errors and lessons learned]] | Every mistake we made, how we found it and how we corrected it |
 | [[Self-assessment and experience]] | How each member feels at each stage, and their final self-assessment |
+| [[Testing Part]] | Second theoretical exercise: the three testing repositories, which subgroup did each step, and the test design PDFs |
 
 **New here?** Start with *Requirements and Use Cases*, then *Iterations*, *Planification*, and then the latest meeting.
 
