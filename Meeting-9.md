@@ -24,7 +24,7 @@
    - **To decide:** one patch of C1 (server 1.2.4, after [#172](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/172)) that adds `ORDER_PROCEDURES` ([AN-C4 D29](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-C4-DECISIONS.md)) and `MANAGE_APPOINTMENTS` ([AN-C5 D37](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-C5-DECISIONS.md)). Confirm both decisions.
 
 3. **Milestone 3 (due 22/11).**
-   - **Done:** requirements, analysis ([PR #154](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/154)) and design of C4 ([PR #168](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/168)) and C5 ([PR #169](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/169), waiting for approval).
+   - **Done:** requirements, analysis ([PR #154](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/154)) and design of C4 ([PR #168](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/168)) and C5 ([PR #169](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/169)).
    - **Not started on GitHub:** implementation, tests and the release v0.4.0.
    - **To decide:** the new dates for C4 and C5. As in [[Errors and lessons learned]] (E-10), the due date of Milestone 3 stays as it is, so that the delay can be seen, and the real date is recorded in [[Traceability and releases]].
 
