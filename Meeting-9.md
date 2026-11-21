@@ -18,8 +18,9 @@
    - **To decide:** approve it or not. If it is approved, [AN-C4 D31](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-C4-DECISIONS.md) goes from *To confirm* to *Agreed*, and the analysis diagram is changed.
 
 2. **Milestone 3 (due 22/11).**
-   - State of C4 and C5, and of the analysis of C5 ([PR #154](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/154), merged on 19/11).
-   - **To decide:** whether the release is on time, or the plan changes.
+   - **Done:** requirements, analysis ([PR #154](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/154)) and design of C4 ([PR #168](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/168)) and C5 ([PR #169](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/169), waiting for approval).
+   - **Not started on GitHub:** implementation, tests and the release v0.4.0.
+   - **To decide:** the new dates for C4 and C5. As in [[Errors and lessons learned]] (E-10), the due date of Milestone 3 stays as it is, so that the delay can be seen, and the real date is recorded in [[Traceability and releases]].
 
 3. **Rules after the class of 17/11 (D-041 to D-045, already merged).**
    - Issues *In progress*, and one agent per use case.
