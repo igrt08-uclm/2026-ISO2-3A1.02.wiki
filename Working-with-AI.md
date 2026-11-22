@@ -13,8 +13,8 @@ This is what the assignment asks for: the AI works with development descriptors 
 | RADIT discipline | People | AI agent |
 |---|---|---|
 | Requirements | Write the use case specification (issue and wiki) | Nothing |
-| Analysis | Analysis diagrams in Visual Paradigm | Can propose PlantUML (D-008) |
-| Design | Design diagrams and contracts; put the approved diagrams in `doc/design/` | Can propose PlantUML (D-008) |
+| Analysis | Review and approve analysis PlantUML diagrams in `doc/analysis/` (D-008, D-046) | Can propose PlantUML (D-008) |
+| Design | Design diagrams and contracts; review and approve modular PlantUML diagrams in `doc/design/` (D-008, D-046) | Can propose PlantUML (D-008) |
 | Implementation | Approve the plan, review the code and the pull request | Plans and implements what was designed |
 | Testing | Design the test cases in a table: equivalence classes, boundary values and error guessing (lab session S.04.01, D-034) | Writes one JUnit 6 test per case and runs them; explains each failure |
 

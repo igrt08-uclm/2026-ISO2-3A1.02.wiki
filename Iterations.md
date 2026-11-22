@@ -91,8 +91,8 @@ The boundary, control and entity classes of the use cases analysed so far (D07 o
 | Section | What it shows | Where the source is |
 |---|---|---|
 | Summary | Component, use cases, versions, dates, release, estimated and real hours | [[Traceability and releases]], [[Planification]] |
-| Requirements | Use case diagram of the component, and the issue of each use case with its client and server sub-issues (D-015) | Issues, [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) |
-| Analysis | Communication diagram of each use case | Visual Paradigm project, analysis decisions |
+| Requirements | Use case diagram of the component, and the issue of each use case with its client and server sub-issues (D-015) | Issues, [`doc/use-cases/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/use-cases) (PlantUML, D-046) |
+| Analysis | Analysis class diagram and sequence diagram of each use case | [`doc/analysis/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/analysis) (PlantUML, D-046), analysis decisions |
 | Design | Client and server design class diagrams | [`doc/design/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design) |
 | Implementation | Plan of each sub-issue (D-025) and its pull request | [`doc/plans/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/plans) |
 | Classes | The classes of the component, with the first line of their Javadoc | The code on `develop` |

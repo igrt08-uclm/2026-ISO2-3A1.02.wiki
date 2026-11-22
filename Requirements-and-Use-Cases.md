@@ -18,7 +18,7 @@
 
 ## Use case diagrams
 
-They are made in the [Visual Paradigm project](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/ISO-Project.vpp) (version 18.1), and the diagrams of the next components are added in their iterations (D-011). Each use case is split into its client and server parts, joined through the actors *Client* and *Server* (D-015).
+They are maintained as modular PlantUML (`.puml`) files in [`doc/use-cases/`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/use-cases) (D-046), and the diagrams of the next components are added in their iterations (D-011). Each use case is split into its client and server parts, joined through the actors *Client* and *Server* (D-015).
 
 ### All the use cases
 

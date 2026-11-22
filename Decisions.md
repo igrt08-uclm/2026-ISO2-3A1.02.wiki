@@ -23,7 +23,7 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-014 | Versioning | Product version in the parent pom (tag `vx.y.z` on `main`); independent `server` and `client` versions. |
 | D-015 | Client and server | One sub-issue, branch and pull request each; the server part first. |
 | D-016 | Maven structure | Parent pom, `server`, `client` and `common` modules; simulated communication and hospital systems. |
-| D-017 | Visual Paradigm | Everybody uses version 18.1. |
+| D-017 | Visual Paradigm | Everybody uses version 18.1 (replaced by D-046). |
 | D-018 | Issues in advance | The issues of a component can be created before the previous one is finished (updates D-015). |
 | D-019 | Effort estimate | Kept in the plan and linked from the component issue (updates D-011). |
 | D-020 | Milestones | One milestone per delivery date; a milestone can cover several iterations. |
@@ -47,3 +47,4 @@ It records requirements, analysis, design and architecture decisions, assumption
 | D-038 | The coordinator may approve his own pull requests | With the build green, and saying so in the pull request; every other member still needs another approval (D-001), after Ismael's answer (E-13, PR #117). |
 | D-039 | Orders cannot be edited or cancelled in C4 | FR06 and FR07 do not ask for it; if it is needed later it is a change of status, never a deletion (agreed in #65, PR #148). |
 | D-040 | Scheduling needs of a follow-up order | A follow-up order generates the needs of the next 12 months when it is created, without a timer, and UC13 books them (agreed in #65, PR #148). |
+| D-046 | Migration of UML diagrams to PlantUML | All official UML models live as modular `.puml` files under `doc/` (`doc/use-cases/`, `doc/analysis/`, `doc/design/`) with `!includesub` shared definitions and native Sequence diagrams for analysis; `doc/ISO-Project.vpp` is retired (approved in Meeting 9, #143, #177, PR #181; replaces D-017, updates D-008, retires A4 of D-031). |
