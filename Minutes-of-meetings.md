@@ -14,7 +14,7 @@ One page per meeting. Meetings are held on Discord and recorded with the Craig b
 | 8 | Sun 15 Nov 2026 | 11:07 – 11:28 (20 min) | 7/7 | 2.3 | End of Milestone 2, patch of C1, Milestone 3, new rules since Meeting 7 | Patch of C1 approved (D-036) | [[Meeting 8]] |
 | 9 | Sun 22 Nov 2026 | 12:16 – 12:42 (26 min) | 6/7 (Rodrigo absent, Denis joined late) | 2.6 | Milestone 3 past its due date, permissions for C4 and C5, T2 testing part, PlantUML | Physician of a clinical order (AN-C4 D31), patches of C2 and C3, migration to PlantUML approved | [[Meeting 9]] |
 
-**Total time in meetings:** 49.2 person-hours (meetings 1–7).
+**Total time in meetings:** 54.1 person-hours (meetings 1–9).
 
 ## Structure of every meeting's minutes
 1. **Header:** date, start and end time, place, chair, who takes the minutes, iteration.

@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | 🔄 | ⏳ |
 
 ## Requirements
 The admissions staff turn the orders of the physicians into appointments: they book, reschedule and cancel them
@@ -37,18 +37,24 @@ They are developed in this order, because UC15 and UC14 use the appointments of 
 its scheduling needs are simulated (D-023).
 
 ## Analysis
-*Pending.*
+Analysis decisions in [AN-C5-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-C5-DECISIONS.md) ([#154](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/154)), with one sequence diagram per use case:
+- UC13: [`UC13-manage-appointments-sequence.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC13-manage-appointments-sequence.puml)
+- UC15: [`UC15-manage-waitlist-sequence.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC15-manage-waitlist-sequence.puml)
+- UC14: [`UC14-daily-schedule-sequence.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC14-daily-schedule-sequence.puml)
 
 ## Design
-*Pending.*
+Design class diagrams ([#169](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/169), [#201](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/201)), in PlantUML (D-046):
+- **Server:** [`C5-server-design.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C5-server-design.puml) ([png](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C5-server-design.png))
+- **Client:** [`C5-client-design.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C5-client-design.puml) ([png](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C5-client-design.png))
+- **Shared contracts:** [`C5-common.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/common/C5-common.puml)
 
 ## Implementation
-*Pending.*
+UC13 is in open pull requests: server [#208](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/208) (tests [#209](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/209)) and client [#210](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/210). UC15 and UC14 have not started.
 
 ## Testing
 *Pending.*
 
 ## Decisions and meetings
-- **Meetings:** Meeting 9 (Sunday 22/11, end of Milestone 3).
+- **Meetings:** [[Meeting 9]] (Sunday 22/11, end of Milestone 3).
 
 ← [[It4 C4 Clinical orders]] · [[All iterations|Iterations]] · [[It6 C6 Patient portal]] →

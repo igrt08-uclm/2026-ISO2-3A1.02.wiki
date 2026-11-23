@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | 🔄 | ⏳ |
 
 ## Requirements
 The physician orders diagnostic procedures and periodic follow-up procedures for an active patient. Every order
@@ -34,19 +34,26 @@ The two pending decisions of Requirements of [#65](https://github.com/igrt08-ucl
 ([D-039](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md)), and a follow-up order generates the scheduling needs of the next 12 months ([D-040](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md)).
 
 ## Analysis
-*Pending.*
+Analysis decisions in [AN-C4-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-C4-DECISIONS.md) ([#152](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/152), moved to `doc/` in [#167](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/167)), with one sequence diagram per use case:
+- UC06: [`UC06-order-procedure-sequence.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC06-order-procedure-sequence.puml)
+- UC07: [`UC07-order-followup-sequence.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC07-order-followup-sequence.puml)
+
+The physician who asked for an order is recorded (AN-C4 D31, approved in [[Meeting 9]]); the change is [#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178), still open.
 
 ## Design
-*Pending.*
+Design class diagrams ([#168](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/168), [#201](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/201)), in PlantUML (D-046):
+- **Server:** [`C4-server-design.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C4-server-design.puml) ([png](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C4-server-design.png))
+- **Client:** [`C4-client-design.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C4-client-design.puml) ([png](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C4-client-design.png))
+- **Shared contracts:** [`C4-common.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/common/C4-common.puml)
 
 ## Implementation
-*Pending.*
+In open pull requests: UC06 server [#202](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/202) (tests [#203](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/203)) and client [#204](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/204); UC07 server [#205](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/205) (tests [#206](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/206)) and client [#207](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/207).
 
 ## Testing
 *Pending.*
 
 ## Decisions and meetings
 - **Decisions of the iteration:** [D-039](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md) and [D-040](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md) ([#148](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/148)).
-- **Meetings:** Meeting 9 (Sunday 22/11, end of Milestone 3).
+- **Meetings:** [[Meeting 9]] (Sunday 22/11, end of Milestone 3).
 
 ← [[It3 C3 Patients]] · [[All iterations|Iterations]] · [[It5 C5 Appointment planning]] →

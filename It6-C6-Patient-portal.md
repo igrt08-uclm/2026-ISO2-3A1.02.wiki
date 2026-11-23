@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 🔄 | ⏳ | ⏳ | ⏳ | ⏳ |
 
 ## Requirements
 The patient sees their own scheduled appointments and confirms, cancels or asks to reschedule them (UC01); the
@@ -23,7 +23,7 @@ admissions staff do the rebooking in C5. The patient also sends incident reports
 satisfaction surveys on past ones (UC04). Started in parallel with the end of Milestone 3, as agreed in
 [[Meeting 9]] ([#179](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/179)).
 
-Use case diagram: [`C6-use-cases.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C6-use-cases.puml) ([#211](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211)). Its image is generated in [#146](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/146).
+Use case diagram: `C6-use-cases.puml`, in pull request [#211](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211) ([files](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211/files)), not merged yet. Its image is generated in [#146](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/146).
 
 | Use case | Issue | Client | Server |
 |---|---|---|---|
