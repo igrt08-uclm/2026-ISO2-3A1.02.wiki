@@ -14,12 +14,14 @@
 ## Agenda
 1. **Agents and issue assignment** (proposed by Ignacio, instead of an orchestrator of agents). D-041 already asks the member to assign the sub-issue to themself and move it to *In progress* before starting. Proposal: the agent does it itself when it starts working on an issue, and removes the assignment when it finishes, so that two agents never work on the same issue. To decide: who stays as the owner of the issue once the assignment is removed, or whether a label such as `agent-working` is used instead.
 2. **PlantUML migration follow-up.** D-046 is merged. Review the remaining alternative scenarios in older sequence diagrams and agree on their scope and owner.
-3. **Milestones 3 and 4.** Agree on the C4/C5 integration order, owners for UC14 and UC15, and the C6/C7 handoff to Design. Confirm the remaining UC06 requirements and the UC07 server recurrence limit. Assign an owner for the S.04.02 test reports.
+3. **Milestones 3 and 4.** Review RADIT and acceptance evidence for UC06, UC07 and UC13. Name owners for UC14, UC15, C6/C7 Design and the S.04.02 test reports. Confirm the remaining UC06 requirements.
 4. **C6 and C7 analysis ([#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217), [#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218)).** Review the eight points below. Requirements proposals: use a 1–5 scale for appointment organisation, communication and overall experience in UC04. In UC09, use `READY` for reports submitted for second review if reviewers need a separate queue from drafts.
 5. **T2, testing part:** state of the repositories of P1, P2 and P3 ([[Testing Part]]).
 6. Any other business and next meeting.
 
 ## Points of the analysis of C6 and C7
+
+The analysis PRs are merged. The points below are still for the team to confirm before the corresponding design or contract changes.
 Written by Rodrigo. They are changes outside C6 and C7 that the analysis needs. They are *To confirm* in AN-C6 ([#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217)) and AN-C7 ([#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218)); the diagrams of C1, C3 and C5 are **not** changed until the team approves them.
 
 | # | Component (owner) | Point | Decision |

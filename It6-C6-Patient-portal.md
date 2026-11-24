@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | 🔄 | ⏳ | ⏳ | ⏳ |
+| ✅ | ✅ | ⏳ | ⏳ | ⏳ |
 
 ## Requirements
 The patient sees their own scheduled appointments and confirms, cancels or asks to reschedule them (UC01); the
@@ -36,7 +36,7 @@ The assumptions of Requirements are in section 9 of [#186](https://github.com/ig
 
 ## Analysis
 
-Analysis of UC01 and UC04 is open for review in [#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217).
+Analysis of UC01 and UC04 was merged in [#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217). See [AN-C6-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C6-DECISIONS.md) for the decisions and items to confirm before Design.
 
 ## Design
 *Pending.*
