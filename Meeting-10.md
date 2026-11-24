@@ -17,5 +17,22 @@
 3. **A summary per component** (`doc/plans/Cx-context.md`) that agents read first, to spend fewer tokens.
 4. **PlantUML instead of Visual Paradigm** (agreed in [[Meeting 9]]): the decision in DECISIONS.md, which replaces D-017, and the change in AGENTS.md.
 5. **Milestones 3 and 4:** state of C4 and C5 (implementation, tests and release) and of the requirements of C6 and C7.
-6. **T2, testing part:** state of the repositories of P1, P2 and P3 ([[Testing Part]]).
-7. Any other business and next meeting.
+6. **Analysis of C6 and C7** (Rodrigo): eight points to approve and the alternative scenarios of the sequence diagrams, in the section below.
+7. **T2, testing part:** state of the repositories of P1, P2 and P3 ([[Testing Part]]).
+8. Any other business and next meeting.
+
+## Points of the analysis of C6 and C7
+Written by Rodrigo. They are changes outside C6 and C7 that the analysis needs. They are *To confirm* in AN-C6 ([#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217)) and AN-C7 ([#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218)); the diagrams of C1, C3 and C5 are **not** changed until the team approves them.
+
+| # | Component (owner) | Point | Decision |
+|---|---|---|---|
+| 1 | C1 (Ignacio) | New permissions `USE_PATIENT_PORTAL` (Patient), `RECORD_EXECUTIONS` and `WRITE_REPORTS` (Physician). Patch of C1 (D-036). | AN-C6 D46, AN-C7 D57 |
+| 2 | C1 / C3 | Association `UserAccount` `0..1` — `0..1` `Patient`, so the server knows the logged-in patient. Who creates the link: C1 or C3? | AN-C6 D48 |
+| 3 | C3 | Every patient has an assigned physician (`Patient` `*` — `1` `UserAccount`). Who assigns it? Proposal: admissions staff in UC12. | AN-C7 D59 |
+| 4 | C5 | UC14 worklist per physician (booked appointments of the day of their assigned patients) besides/instead of per room. Resolves AN-C5 D44. | AN-C7 D60 |
+| 5 | C5 | `Appointment` gets `confirmedByPatient` and the status EXECUTED; C5 interfaces for C6/C7 (`getAppointmentsByPatient`, `confirmAppointment`, `cancelAppointment`, `markAppointmentExecuted`). Does UC13 reset the confirmation when it reschedules? | AN-C6 D49, D51; AN-C7 D62, D63 |
+| 6 | C5 | UC13 has no message to read the reschedule requests of UC01 or to mark them HANDLED. | AN-C6 D52 |
+| 7 | C5 | AN-C5 D41 (cancel → need back to PENDING) is still open; UC01 msg 34 depends on it. Same question when a procedure is not performed (UC10). | AN-C6 D53, AN-C7 D62 |
+| 8 | Requirements | Scale and aspects of the survey ratings; is a status READY needed for reports waiting for validation? | AN-C6 D54, AN-C7 D65 |
+
+**Alternative scenarios in the sequence diagrams** (note for Marcos, [#177](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/177)): when the communication diagrams were migrated to PlantUML sequence diagrams (D-046), the alternative scenarios were lost: the `.puml` files of `doc/analysis/` only show the main flow. For C6 and C7 it is proposed to draw them as `alt`/`else` fragments, with the messages of an alternative numbered as the step where it starts plus a letter (`3a`, `3b`). If the team agrees, the diagrams of C1–C5 could be completed the same way in a separate pull request.

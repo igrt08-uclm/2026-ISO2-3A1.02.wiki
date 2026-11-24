@@ -4,7 +4,7 @@
 
 | Column | Meaning |
 |---|---|
-| **Iteration** | The iteration, by the dates in the table below. The iterations that share dates (It2 and It3, It4 and It5) share one row. |
+| **Iteration** | The iteration, by the dates in the table below. The iterations that share dates (It2 and It3, It4 and It5, It6 and It7) share one row. |
 | **Models (% of output)** | The AI models used in that iteration, with the share of the output tokens written by each one. |
 | **Calls** | How many answers the model gave: every time it replies or runs a tool counts as one call. |
 | **New input** | What the model reads for the first time: our messages, the files it opens and the results of the commands it runs (input + cache creation). |
@@ -18,7 +18,7 @@ M = millions of tokens.
 
 The tokens that each member has used with AI agents, grouped by iteration ([D-043](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md)). They are compared with the estimate of D-026 (about 34.4 million input tokens and 1.6 million output tokens) in [[Planification]].
 
-Each member adds their own section below, with the table made by their agent from the logs of their tool. The iterations that share dates (It2 and It3, It4 and It5) cannot be separated.
+Each member adds their own section below, with the table made by their agent from the logs of their tool. The iterations that share dates (It2 and It3, It4 and It5, It6 and It7) cannot be separated.
 
 | Iteration | Dates |
 |---|---|
@@ -26,11 +26,12 @@ Each member adds their own section below, with the table made by their agent fro
 | It1 C1 | 26/10/2026 – 07/11/2026 |
 | It2 + It3 C2, C3 | 08/11/2026 – 15/11/2026 |
 | It4 + It5 C4, C5 | 16/11/2026 – 22/11/2026 |
+| It6 + It7 C6, C7 | 23/11/2026 – 29/11/2026 |
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 2.10 billion tokens · ≈ $739 if it were the API (Claude users) · 0 € paid
-> About 58 times the 36 M tokens estimated in D-026, now with all seven members counted.
+> ### 🧮 Team counter: ≈ 2.12 billion tokens · ≈ $749 if it were the API (Claude users) · 0 € paid
+> About 59 times the 36 M tokens estimated in D-026, now with all seven members counted.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
@@ -47,14 +48,14 @@ David's cost is calculated message by message with the model of each one; the ot
 
 | # | Member | Total | If it were the API | Title | Why |
 |:---:|---|---:|---:|---|---|
-| 🥇 | David | 973.90 M | ≈ $418 | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads the whole life story 410,000 tokens at a time, 2,288 times. The cached input alone is 15 times everything Rodrigo used. The planet thanks you. |
+| 🥇 | David | 973.90 M | ≈ $418 | 🔥 **The Token Furnace** | One single conversation for more than a month. The model re-reads the whole life story 410,000 tokens at a time, 2,288 times. The cached input alone is 11 times everything Rodrigo used. The planet thanks you. |
 | 🥈 | Javier | 605.49 M | ≈ $153 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
 | 🥉 | Adam | 271.99 M | ≈ $107 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
 | 4 | Marcos | 114.45 M | – | 🐝 **The Swarm Commander** | Emerged from the shadows with 762 calls across Antigravity CLI and multi-agent swarms to tame Visual Paradigm XML and C5 design. Uses Gemini models (not in the Claude API price table). |
-| 5 | Denis | 68.57 M | ≈ $34 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that half of the work is gone from the logs. Officially fifth; in reality, nobody knows. Not even Denis. |
-| 6 | Rodrigo | 61.08 M | ≈ $27 | 🦥 **Lazy Person / The Energy Saver Mode** | 220 calls in six weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| 5 | Rodrigo | 81.54 M | ≈ $37 | 🦥 **Lazy Person / The Energy Saver Mode** | 307 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| 6 | Denis | 68.57 M | ≈ $34 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that half of the work is gone from the logs. Officially sixth; in reality, nobody knows. Not even Denis. |
 | 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| **Σ** | **Team** | **≈ 2,097.48 M** | **≈ $739** | 🧮 **The Bill** | Measured: 2,095.48 M tokens of six members (API estimate covers Claude users only), plus Ignacio's estimate of 2 M. |
+| **Σ** | **Team** | **≈ 2,117.94 M** | **≈ $749** | 🧮 **The Bill** | Measured: 2,115.94 M tokens of six members (API estimate covers Claude users only), plus Ignacio's estimate of 2 M. |
 
 ## David
 
@@ -84,7 +85,7 @@ David's cost is calculated message by message with the model of each one; the ot
 **Note:** the local logs of my laptop were lost when it was formatted during its repair, so the sessions run on it are not counted. During It1 most of the tests of UC22 were written by Javier with his agent (E-16), so those tokens are in his section.
 ## Rodrigo
 
-**Tool:** not stated. Table counted by their agent and sent to David on 18/11/2026; added by David because Rodrigo could not push to the wiki.
+**Tool:** not stated. Table counted by their agent and sent to David on 18/11/2026, and the row of It6 + It7 on 23/11/2026; added by David because Rodrigo could not push to the wiki.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -92,7 +93,8 @@ David's cost is calculated message by message with the model of each one; the ot
 | It1 C1 | Opus 5.5 | 82 | 0.21 M | 12.50 M | 0.07 M |
 | It2 + It3 C2, C3 | Opus 5.5 | 27 | 0.33 M | 5.86 M | 0.03 M |
 | It4 + It5 C4, C5 (until 18/11) | Opus 5.5 | 98 | 1.67 M | 39.30 M | 0.10 M |
-| **Total** | | **220** | **2.25 M** | **58.62 M** | **0.21 M** |
+| It6 + It7 C6, C7 (until 23/11) | Opus 5.5 | 87 | 0.68 M | 19.68 M | 0.10 M |
+| **Total** | | **307** | **2.93 M** | **78.30 M** | **0.31 M** |
 
 ## Javier
 
