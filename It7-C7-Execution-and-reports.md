@@ -15,14 +15,16 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| 🔄 | ⏳ | ⏳ | ⏳ | ⏳ |
+| ✅ | 🔄 | ⏳ | ⏳ | ⏳ |
 
 ## Requirements
 The physician records the execution of each procedure of their worklist, with the safety and consent checks and any
 incident (UC10), and then writes its diagnostic report with links to the medical images of RIS/PACS (UC09). Another
 physician validates the report as a second opinion; a validated report is only completed with addenda.
 
-Use case diagram: `C7-use-cases.puml`, in pull request [#211](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211) ([files](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211/files)), not merged yet. Its image is generated in [#146](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/146).
+The C7 use-case diagram was merged in [#211](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211). The [PlantUML source](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C7-use-cases.puml) is available on `develop`, with a rendered PNG below.
+
+![C7 use-case diagram](C7-use-cases.png)
 
 | Use case | Issue | Client | Server |
 |---|---|---|---|
@@ -33,7 +35,8 @@ They are developed in this order, because UC09 needs an executed procedure (UC10
 are in section 9 of [#193](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/193), and the questions left for Analysis and Design in its section 10.
 
 ## Analysis
-*Pending.*
+
+Analysis of UC10 and UC09 is open for review in [#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218).
 
 ## Design
 *Pending.*

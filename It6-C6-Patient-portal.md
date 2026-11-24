@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| 🔄 | ⏳ | ⏳ | ⏳ | ⏳ |
+| ✅ | 🔄 | ⏳ | ⏳ | ⏳ |
 
 ## Requirements
 The patient sees their own scheduled appointments and confirms, cancels or asks to reschedule them (UC01); the
@@ -23,7 +23,9 @@ admissions staff do the rebooking in C5. The patient also sends incident reports
 satisfaction surveys on past ones (UC04). Started in parallel with the end of Milestone 3, as agreed in
 [[Meeting 9]] ([#179](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/179)).
 
-Use case diagram: `C6-use-cases.puml`, in pull request [#211](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211) ([files](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211/files)), not merged yet. Its image is generated in [#146](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/146).
+The C6 use-case diagram was merged in [#211](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211). The [PlantUML source](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C6-use-cases.puml) is available on `develop`, with a rendered PNG below.
+
+![C6 use-case diagram](C6-use-cases.png)
 
 | Use case | Issue | Client | Server |
 |---|---|---|---|
@@ -33,7 +35,8 @@ Use case diagram: `C6-use-cases.puml`, in pull request [#211](https://github.com
 The assumptions of Requirements are in section 9 of [#186](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/186), and the questions left for Analysis and Design in its section 10.
 
 ## Analysis
-*Pending.*
+
+Analysis of UC01 and UC04 is open for review in [#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217).
 
 ## Design
 *Pending.*
