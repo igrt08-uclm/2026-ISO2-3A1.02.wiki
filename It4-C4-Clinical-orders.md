@@ -9,7 +9,7 @@
 | **Use cases** | UC06 Order a diagnostic procedure (FR06) · UC07 Order periodic follow-up procedures (FR07). UC08 comes in Iteration 9 |
 | **Versions** | Planned: C4 1.0.0 (UC06) → 1.1.0 (UC07) |
 | **Dates** | Due 22/11/2026 · Milestone 3 |
-| **Release** | v0.4.0 (pending) |
+| **Release** | [v0.4.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.4.0) ([#234](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/234)), 25/11/2026 |
 | **Effort** | Estimate with AI 20.2 h ([[Planification]]) |
 | **Component issue** | [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) |
 
