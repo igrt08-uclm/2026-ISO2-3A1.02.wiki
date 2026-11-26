@@ -18,10 +18,10 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
-| **It2** – C2 Configuration and integrations |  |  |  |  |  |  |  |
-| **It3** – C3 Patients |  |  |  |  |  |  |  |
-| **It4** – C4 Clinical orders |  |  |  |  |  |  |  |
-| **It5** – C5 Appointment planning |  |  |  |  |  |  |  |
+| **It2** – C2 Configuration and integrations |  |  |  | 😤 Frustrated |  |  |  |
+| **It3** – C3 Patients |  |  |  | 😐 Indifferent |  |  |  |
+| **It4** – C4 Clinical orders |  |  |  | 😌 Calm |  |  |  |
+| **It5** – C5 Appointment planning |  |  |  | 💪 Proud |  |  |  |
 | **It6** – C6 Patient portal (part 1) |  |  |  |  |  |  |  |
 | **It7** – C7 Execution and reports |  |  |  |  |  |  |  |
 | **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
@@ -72,6 +72,10 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|
 | 29/10/2026 | It0 – Inception | 🤔 Unsure | I'm not sure about how this project is going to develop over time, as if we accidentally made bad decisions, its going to cause a headache later on. |
 | 10/11/2026 | It1 – C1 Access and security | 🤒 Sick | I really dislike the project more and more the longer it goes for. I hope my future self will either work elsewhere or be supervised by someone who will worry about ISO instead. |
+| 15/11/2026 | It2 – C2 Configuration and integrations | 😤 Frustrated | I got really frustrated with having to use Visual Paradigm in general—it kept fighting us with merge and XML issues—even though we still managed to get the C2 design merged on time. |
+| 15/11/2026 | It3 – C3 Patients | 😐 Indifferent | Denis took the lead on the C3 design, so I barely had to touch it directly beyond aligning the diagrams. |
+| 25/11/2026 | It4 – C4 Clinical orders | 😌 Calm | Migrating off Visual Paradigm to PlantUML (D-046) was a huge relief and made C4 design updates much easier. It was also reassuring that Ismael agreed with dropping Visual Paradigm. |
+| 26/11/2026 | It5 – C5 Appointment planning | 💪 Proud | I designed the whole C5 component (3 use cases) and we got Milestone 3 released with v0.5.0. We picked up the pace, worked together to clean up the backlog we had piled up (15 open PRs), and took back control of the project. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 

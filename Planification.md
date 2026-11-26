@@ -72,8 +72,9 @@ The detail is kept in the *Real hours* workbook: one row per task with member, i
 | 1 | C1 | 22 | 54.5 (R 4, A 3.5, D 5, I 9.75, T 1.25, Other 31) | All seven members |
 | 2 | C2 | 20.5 | 24.41 (R 1.5, A 4, D 2, I 3.91, T 4, Other 9) | All seven members |
 | 3 | C3 (register, modify) | 12 | 15.5 (R 1, A 2, D 2, I 1.25, T 2.75, Other 6.5) | All seven members |
-| 4 | C4 | 20.2 | 2.58 so far (I 2.58, the patches of C1, C2 and C3 for C4 and C5) | Javier |
-| 6 | C6 | 23.0 | 1.7 so far (A 1.7) | Rodrigo |
+| 4 | C4 | 20.2 | 6.58 so far (D 1, I 2.58, Other 3) | Javier, Marcos |
+| 5 | C5 | 32.6 | 4.5 so far (D 3, Other 1.5) | Marcos |
+| 6 | C6 | 23.0 | 3.7 so far (A 1.7, D 2) | Rodrigo, Marcos |
 | 7 | C7 | 22.1 | 1.3 so far (A 1.3) | Rodrigo |
 
 ## Component_1
