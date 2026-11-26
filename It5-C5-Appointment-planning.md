@@ -7,7 +7,7 @@
 | **Phase** | Construction |
 | **Component** | C5 Appointment planning |
 | **Use cases** | UC13 Manage the appointment schedule (FR13) · UC15 Manage waitlists, triage priority tiers and calendar openings (FR15) · UC14 Prepare the daily schedule and manage the worklists (FR14) |
-| **Versions** | Planned: C5 1.0.0 (UC13) → 1.1.0 (UC15) → 1.2.0 (UC14) |
+| **Versions** | C5 1.0.0 (UC13) → 1.1.0 (UC15) → 1.2.0 (UC14) |
 | **Dates** | Due 22/11/2026 · Milestone 3 |
 | **Release** | v0.5.0 (pending) |
 | **Effort** | Estimate with AI 32.6 h ([[Planification]]) |
@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ✅ | 🔄 | ⏳ |
+| ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Requirements
 The admissions staff turn the orders of the physicians into appointments: they book, reschedule and cancel them
