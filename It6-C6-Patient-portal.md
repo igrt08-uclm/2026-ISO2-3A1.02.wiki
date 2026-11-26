@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ⏳ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | ⏳ | ⏳ |
 
 ## Requirements
 The patient sees their own scheduled appointments and confirms, cancels or asks to reschedule them (UC01); the
@@ -36,10 +36,10 @@ The assumptions of Requirements are in section 9 of [#186](https://github.com/ig
 
 ## Analysis
 
-Analysis of UC01 and UC04 was merged in [#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217). See [AN-C6-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C6-DECISIONS.md) for the decisions and items to confirm before Design.
+Analysis of UC01 and UC04 was merged in [#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217). See [AN-C6-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C6-DECISIONS.md) for the analysis decisions and their background.
 
 ## Design
-*Pending.*
+Design of UC01 and UC04 was merged in [#224](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/224). See the [design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-design.md), [component context](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-context.md), [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-client-design.puml) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-server-design.puml). The design plan lists the cross-component code patches needed for implementation.
 
 ## Implementation
 *Pending.*

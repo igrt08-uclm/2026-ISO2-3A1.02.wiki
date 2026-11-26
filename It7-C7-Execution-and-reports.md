@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ⏳ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | ⏳ | ⏳ |
 
 ## Requirements
 The physician records the execution of each procedure of their worklist, with the safety and consent checks and any
@@ -36,10 +36,10 @@ are in section 9 of [#193](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issue
 
 ## Analysis
 
-Analysis of UC10 and UC09 was merged in [#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218). See [AN-C7-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C7-DECISIONS.md) for the decisions and items to confirm before Design.
+Analysis of UC10 and UC09 was merged in [#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218). See [AN-C7-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C7-DECISIONS.md) for the analysis decisions and their background.
 
 ## Design
-*Pending.*
+Design of UC10 and UC09 was merged in [#225](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/225). See the [design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C7-design.md), [component context](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C7-context.md), [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C7-client-design.puml) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C7-server-design.puml). The design plan lists the cross-component code patches needed for implementation.
 
 ## Implementation
 *Pending.*
