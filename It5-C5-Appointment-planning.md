@@ -8,8 +8,8 @@
 | **Component** | C5 Appointment planning |
 | **Use cases** | UC13 Manage the appointment schedule (FR13) · UC15 Manage waitlists, triage priority tiers and calendar openings (FR15) · UC14 Prepare the daily schedule and manage the worklists (FR14) |
 | **Versions** | C5 1.0.0 (UC13) → 1.1.0 (UC15) → 1.2.0 (UC14) |
-| **Dates** | Due 22/11/2026 · Milestone 3 |
-| **Release** | v0.5.0 (pending) |
+| **Dates** | Due 22/11/2026 → **26/11/2026** · Milestone 3 |
+| **Release** | [v0.5.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.5.0) (26/11/2026) |
 | **Effort** | Estimate with AI 32.6 h ([[Planification]]) |
 | **Component issue** | [#138](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/138) |
 

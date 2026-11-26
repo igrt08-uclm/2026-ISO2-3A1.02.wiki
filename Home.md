@@ -10,7 +10,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 ## Where we are
 | | |
 |---|---|
-| **Current phase** | Iterations 1 to 4 released: v0.1.0 (C1 Access and security), v0.2.0 (C2 Configuration and integrations), v0.3.0 (C3 Patients) and v0.4.0 (C4 Clinical orders). Milestone 3 (C5 Appointment planning) is late: it was due 22 November. UC13 is merged; UC15 and UC14 are not started. Requirements of Milestone 4 (C6 Patient portal, C7 Execution and reports) started |
+| **Current phase** | Iterations 1 to 5 released: v0.1.0 (C1 Access and security), v0.2.0 (C2 Configuration and integrations), v0.3.0 (C3 Patients), v0.4.0 (C4 Clinical orders) and v0.5.0 (C5 Appointment planning). Milestone 3 (C5) was due 22 November and came out on 26 November. Requirements of Milestone 4 (C6 Patient portal, C7 Execution and reports) started |
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
 | **Latest meeting** | [[Meeting 9]] – 22 November 2026 |
