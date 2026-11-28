@@ -72,7 +72,7 @@ David's cost is calculated message by message with the model of each one; the ot
 
 ## Adam
 
-**Tool:** Claude Code (personal licence, 0 € for the project, assumption A3). Test case design, JUnit tests, manual tests, defects list and PR descriptions. Counted on 17/11/2026.
+**Tool:** Claude Code (personal licence, 0 € for the project, assumption A3). Test case design, JUnit tests, manual tests, defects list and PR descriptions. Counted on 25/11/2026.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -80,9 +80,10 @@ David's cost is calculated message by message with the model of each one; the ot
 | It1 C1 | Opus 5.5 | 81 | 0.71 M | 9.84 M | 0.10 M |
 | It2 + It3 C2, C3 | Opus 5.5 | 591 | 6.75 M | 233.82 M | 0.52 M |
 | It4 + It5 C4, C5 (until 17/11) | Opus 5.5 | 45 | 0.76 M | 18.52 M | 0.04 M |
-| **Total** | | **728** | **8.27 M** | **263.05 M** | **0.67 M** |
+| It4 + It5 C4, C5 (cloud, 23–25/11) | Opus 5.5 95.6 %, Haiku 5.5 4.4 % | 429 | 3.03 M | 161.79 M | 0.33 M |
+| **Total** | | **1,157** | **11.30 M** | **424.84 M** | **1.00 M** |
 
-**Note:** the local logs of my laptop were lost when it was formatted during its repair, so the sessions run on it are not counted. During It1 most of the tests of UC22 were written by Javier with his agent (E-16), so those tokens are in his section.
+**Note:** the local logs of my laptop were lost when it was formatted during its repair, so the sessions run on it are not counted. During It1 most of the tests of UC22 were written by Javier with his agent (E-16), so those tokens are in his section. The cloud session of Milestone 3 only kept its logs from 23/11 to 25/11 (the container was restarted), so the work of 18–22/11 is not counted. The tests written with Codex (ChatGPT) are not counted either: it gives no local token logs.
 ## Rodrigo
 
 **Tool:** not stated. Table counted by their agent and sent to David on 18/11/2026, and the row of It6 + It7 on 23/11/2026; added by David because Rodrigo could not push to the wiki.
