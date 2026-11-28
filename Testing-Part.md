@@ -6,7 +6,7 @@ Second theoretical exercise (T2) and second part of the lab project. Each subgro
 
 | Problem | Repository | Step 1 – Program | Step 2 – Test design | Step 3 – JUnit tests | Test design PDF |
 |---|---|---|---|---|---|
-| P1 · Parking | [ISO2-2026-Grupo3A102-Testing-P1](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1) · [wiki](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/wiki) | Pair 1 (#156) | Pair 2 (#157) | Pair 3 (#158) | *pending* |
+| P1 · Parking | [ISO2-2026-Grupo3A102-Testing-P1](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1) · [wiki](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/wiki) | Pair 1 (#156) | Pair 2 (#157) | Pair 3 (#158) | [ISO2-2026-Grupo3A102-Testing-P1.pdf](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/blob/develop/ISO2-2026-Grupo3A102-Testing-P1.pdf) |
 | P2 · Scholarships | [ISO2-2026-Grupo3A102-Testing-P2](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2) · [wiki](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/wiki) | Pair 2 (#159) | Pair 3 (#160) | Pair 1 (#161) | *pending* |
 | P3 · Irrigation | [ISO2-2026-Grupo3A102-Testing-P3](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3) · [wiki](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/wiki) | Pair 3 (#162) | Pair 1 (#163) | Pair 2 (#164) | *pending* |
 
