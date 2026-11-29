@@ -19,11 +19,11 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
 | **It2** – C2 Configuration and integrations |  | 😌 Calm |  | 😤 Frustrated |  |  |  |
-| **It3** – C3 Patients |  | 😎 Confident |  | 😐 Indifferent |  |  |  |
-| **It4** – C4 Clinical orders |  | 🤔 Unsure |  | 😌 Calm |  |  |  |
-| **It5** – C5 Appointment planning |  | 😰 Anxious |  | 💪 Proud |  |  |  |
-| **It6** – C6 Patient portal (part 1) |  | 🤩 Motivated |  |  |  |  |  |
-| **It7** – C7 Execution and reports |  | 💪 Proud |  |  |  |  |  |
+| **It3** – C3 Patients | 😎 Confident | 😎 Confident |  | 😐 Indifferent |  |  |  |
+| **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure |  | 😌 Calm |  |  |  |
+| **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious |  | 💪 Proud |  |  |  |
+| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated |  |  |  |  |  |
+| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud |  |  |  |  |  |
 | **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
 | **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
 | **It10** – C9 Statistics |  |  |  |  |  |  |  |
@@ -35,7 +35,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | 28/10/2026 | It0 - Inception | 😤 Frustrated | Being the coordinator seems to be difficult because everybody has a lot of questions; there are a lot of decisions to be made and it is not easy to do things one way and not know if it will turn out well. The part of creating issues for UCs and Components is also tiring. |
-| 10/11/2026 | It1 – C1 Access and security | 😰 Anxious | I am anxious since we are late in the planning. The week of Santa Tecla has been hard. |
+
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
