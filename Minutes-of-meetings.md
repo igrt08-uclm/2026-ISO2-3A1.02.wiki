@@ -13,6 +13,7 @@ One page per meeting. Meetings are held on Discord and recorded with the Craig b
 | 7 | Wed 11 Nov 2026 | 11:04 – 11:53 (49 min) | 6/7 (Adam joined at the end) | 4.9 | Final version of Theory Assignment 1, the professor's reference repository, AGENTS.md | D-032 and D-033 approved | [[Meeting 7]] |
 | 8 | Sun 15 Nov 2026 | 11:07 – 11:28 (20 min) | 7/7 | 2.3 | End of Milestone 2, patch of C1, Milestone 3, new rules since Meeting 7 | Patch of C1 approved (D-036) | [[Meeting 8]] |
 | 9 | Sun 22 Nov 2026 | 12:16 – 12:42 (26 min) | 6/7 (Rodrigo absent, Denis joined late) | 2.6 | Milestone 3 past its due date, permissions for C4 and C5, T2 testing part, PlantUML | Physician of a clinical order (AN-C4 D31), patches of C2 and C3, migration to PlantUML approved | [[Meeting 9]] |
+| 10 | Sun 29 Nov 2026 | 19:00 (planned) | — | — | *Agenda:* agents and issue assignment, Milestone 3 closed, Milestone 4, points of the analysis of C6 and C7, PlantUML, T2 testing part | — | [[Meeting 10]] |
 
 **Total time in meetings:** 54.1 person-hours (meetings 1–9).
 

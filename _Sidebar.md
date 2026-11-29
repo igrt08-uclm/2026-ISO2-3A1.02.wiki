@@ -41,7 +41,7 @@
 - [[Meeting 7]] · 11 Nov
 - [[Meeting 8]] · 15 Nov
 - [[Meeting 9]] · 22 Nov
-- [[Meeting 10]] · agenda
+- [[Meeting 10]] · 29 Nov
 
 </details>
 
