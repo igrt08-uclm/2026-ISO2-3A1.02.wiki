@@ -2,120 +2,119 @@
 
 | | |
 |---|---|
-| **Fecha** | Domingo, 29 de noviembre de 2026 |
-| **Hora** | 19:00 |
-| **Lugar** | Discord, canal de voz *Meetings* (grabada con Craig) |
-| **Preside** | Ignacio Romero Torres (coordinador) |
-| **Toma el acta** | David Calzado Olmo |
-| **Iteración** | Final de la Milestone 4 (C6, C7) · páginas: [[It6 C6 Patient portal]], [[It7 C7 Execution and reports]] |
+| **Date** | Sunday, 29 November 2026 |
+| **Time** | 19:28 – 19:48 (20 min) |
+| **Place** | Discord, *Meetings* voice channel (recorded with Craig) |
+| **Chair** | Ignacio Romero Torres (coordinator) |
+| **Minutes taken by** | David Calzado Olmo |
+| **Iteration** | End of Milestone 4 (C6, C7) · pages: [[It6 C6 Patient portal]], [[It7 C7 Execution and reports]] |
 
-*Agenda publicada antes de la reunión. Está en español de forma temporal; se pasará a inglés al terminar. El acta se escribirá en esta página después de la reunión.*
+*Times in brackets (h:mm:ss) point to the moment in the meeting recording where each topic was discussed.*
 
-## Agenda
-1. **Agentes y asignación de issues (propuesta de Ignacio).**
-   - D-041 ya pide que el miembro se asigne la sub-issue y la pase a *In progress* antes de empezar.
-   - **Propuesta:** que lo haga el propio agente al empezar con una issue y quite la asignación al terminar, para que dos agentes no trabajen nunca en la misma. Sustituye a la idea de un orquestador de agentes.
-   - **A decidir:** quién queda como responsable de la issue al quitar la asignación, o si en su lugar se usa una etiqueta como `agent-working`.
-
-2. **Milestone 3: cerrada.**
-   - C4 y C5 tienen tag en `main`: [v0.4.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/v0.4.0) (25/11, [#234](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/234)) y [v0.5.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/v0.5.0) (26/11, [#241](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/241)), tres y cuatro días después de la fecha límite (E-21).
-   - **Releases:** solo existen los tags. Falta crear en GitHub la página *Releases* (con las notas de cada versión, como en v0.1.0 a v0.3.0) para v0.4.0 y v0.5.0.
-   - **Médico de la orden ([#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178), Rodrigo):** en la reunión 9 acordamos que cada orden clínica guarda qué médico la pidió. El código ya lo hace (`ClinicalOrder` tiene `requester`, puesto por el servidor). Solo faltan los documentos: AN-C4 D31 sigue en *To confirm* y el diagrama de análisis de C4 no lo muestra. Al actualizar los dos, se puede cerrar #178.
-   - **Informes de test (laboratorio S.04.02):** el profesor pidió publicar los resultados: el informe de Surefire (qué tests pasan o fallan) y el de JaCoCo (cobertura), generados con `mvn site` y enlazados desde una página *Test Reports* de la wiki. Hoy el `pom.xml` padre solo usa JaCoCo para comprobar el 80 % (D-033); no tiene sección `<reporting>` y la wiki no tiene esa página.
-   - **A decidir:** quién crea las dos Releases y quién añade los informes de test.
-
-3. **Milestone 4 (vence hoy, 29/11).**
-   - **Hecho:** requisitos ([#179](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/179)), análisis ([#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217), [#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218)) y diseño ([#224](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/224), [#225](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/225)) de C6 y C7.
-   - **Parches para C6 y C7, todos fusionados hoy:** C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)), C2 1.1.3 ([#254](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/254), cierra [#246](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/246)), C3 1.0.2 ([#250](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/250)), C4 1.1.1 ([#251](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/251)) y C5 1.2.1 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)).
-   - **UC10 (David), con las dos PR abiertas; falta que las apruebe otro miembro:**
-     - Servidor: [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255) (cierra [#196](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/196)), 49 tests del servidor y 3 de `common` de Adam, checks en verde.
-     - Cliente: [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256) (cierra [#195](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/195)), con los tests TC10C-04 a TC10C-40 de Adam, checks en verde. Falta la prueba manual. **Se fusiona después de la #255.**
-     - Diseño tiene que confirmar las preguntas que se indican en cada PR.
-   - **UC01 (Javier y David), en curso:** servidor ([#189](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/189)) y cliente ([#188](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/188)) en [`feature/UC01-server`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/feature/UC01-server) y [`feature/UC01-client`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/feature/UC01-client), con el código de Javier y el diseño y los tests de Adam subidos hoy. **Todavía sin PR**, y las dos ramas tienen conflictos con `develop`.
-   - **Sin empezar:** UC09 ([#197](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/197), espera a que se fusione UC10) y UC04 ([#190](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/190), espera a UC01). Las dos son de David y Adam hace el diseño de tests y los tests. Faltan las versiones v0.6.0 y v0.7.0.
-   - **A decidir:** quién revisa cada PR, las versiones (ver *Dependencias*) y las nuevas fechas. Como en la Milestone 3, la fecha límite no se cambia, para que se vea el retraso.
-
-4. **Preguntas abiertas del análisis de C6 y C7** (Rodrigo). Al analizar C6 y C7 encontró 8 cosas que necesitan de componentes ya terminados (C1, C3, C5) o que solo puede contestar Requisitos. Cinco ya están resueltas con los parches y quedan tres. La lista completa está más abajo.
-   - **Punto 3 – ¿Qué médico tiene cada paciente?** C7 lo necesita (por ejemplo, para que un médico vea la lista de trabajo de sus pacientes), pero `Patient` no tiene médico asignado. **A decidir:** quién lo asigna. Propuesta: el personal de admisiones, al registrar o modificar el paciente en UC12 (un parche de C3).
-   - **Punto 6 – Peticiones de cambio de cita.** En UC01 (C6) el paciente puede pedir que se mueva una cita, pero en UC13 (C5) admisiones no puede ver esas peticiones ni marcarlas como atendidas. El parche de C5 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)) se fusionó sin ello. **A decidir:** hacerlo en un parche nuevo de C5 o dejarlo fuera.
-   - **Punto 8 – Dos preguntas para Requisitos.** Cuántos aspectos tiene la encuesta de satisfacción de UC04 y cómo se puntúan, y si un informe de UC09 necesita un estado *READY* entre *DRAFT* y *VALIDATED*. Los diseños ya eligieron cuatro aspectos de 1 a 5 y solo *DRAFT → VALIDATED*. **A decidir:** confirmarlo.
-
-5. **PlantUML: los caminos de error de los diagramas de secuencia** ([#177](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/177)). Al pasar de Visual Paradigm a PlantUML (D-046), los diagramas de secuencia de análisis se quedaron solo con el flujo principal; se perdieron los caminos alternativos (por ejemplo, un usuario sin permiso o datos no válidos). **Propuesta:** dibujarlos dentro de cada diagrama como cajas `alt`/`else`, numerados según el paso donde empiezan (`3a`, `3b`). **A decidir:** si lo hacemos y quién completa los diagramas de C1 a C5.
-
-6. **T2, parte de testing (entrega 15/12)** ([[Testing Part]]). Cada problema pasa por tres pasos (programa → diseño de pruebas → tests JUnit), cada uno hecho por un pair distinto.
-
-   | Problema | Paso 1 – Programa | Paso 2 – Diseño de pruebas | Paso 3 – Tests JUnit | Siguiente paso |
-   |---|---|---|---|---|
-   | [P1 · Parking](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1) | ✔ Pair 1 | ✔ Pair 2 ([PDF](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/blob/develop/ISO2-2026-Grupo3A102-Testing-P1.pdf), 28/11) | ✔ Pair 3 ([PR #15](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/15), 29/11): 52 tests, 100 % de líneas, [informes](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/wiki/Test-reports) | Terminado: `develop` fusionada en `main` ([PR #16](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/16)); un cambio posterior de documentos ([PR #17](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/17)) está solo en `develop` |
-   | [P2 · Scholarships](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2) | ✔ Pair 2 (24/11) | ✔ Pair 3 ([PDF](https://github.com/JavierVilla5/ISO2-2026-Grupo3A102-Testing-P2/blob/develop/ISO2-2026-Grupo3A102-Testing-P2.pdf), 29/11, 115 casos) | ⏳ Pair 1, sin empezar ([#161](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/161)) | **Pair 1** escribe los tests en una rama `hotfix` desde `develop`; después `develop` → `main` |
-   | [P3 · Irrigation](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3) | ✔ Pair 3 | ✔ Pair 1 ([PDF](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/blob/develop/ISO2-2026-Grupo3A102-Testing-P3.pdf), completado el 29/11 en [PR #25](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/25)) | ✔ Pair 2 ([PR #23](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/23) y [PR #26](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/26), 29/11): 200 tests, 98 % de líneas, [informes](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/wiki/Test-reports) | Terminado: CI añadida ([PR #27](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/27)) y `develop` fusionada en `main` ([PR #24](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/24)); la última actualización de documentos también está en `main` ([PR #32](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/32)) |
-
-   - El Pair 3 (Denis, Rodrigo, David) ha terminado sus dos pasos. Solo queda el paso 3 de P2 (Pair 1), que ya puede empezar.
-   - En el repositorio principal, [#159](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/159) (paso 1 de P2) está cerrada y el PDF de P2 está enlazado en [[Testing Part]].
-   - **Diseño de pruebas de P3 completado (Pair 1):** [PR #25](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/25), fusionada el 29/11, tiene los 10 apartados de TW.02.01 y [#163](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/163) está cerrada. El Pair 2 ya añadió los tests de los casos nuevos.
-   - **A decidir:** las fechas de lo que queda, para acabar antes del 15/12. Propuesta: paso 3 de P2 para el jueves 10/12; Ignacio sube el ZIP con los tres PDF ([#166](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/166)) para el domingo 13/12.
-
-7. **Ruegos y preguntas, y próxima reunión.** Las Milestones 5 (It8) y 6 (It9) vencen el 06/12.
-
-## Dependencias de la Milestone 4 y cómo corregirlas
-
-**Qué espera a qué:**
-
-| Tarea | Espera a |
-|---|---|
-| Fusionar el cliente de UC10 ([#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256)) | Que se fusione el servidor de UC10 ([#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255)) |
-| UC09 (primero servidor, luego cliente) | Que UC10 esté fusionado |
-| Cliente de UC01 (#188) | Que se fusione el servidor de UC01 (#189) |
-| UC04 | Que UC01 esté fusionado |
-
-**Qué hacer, en orden:**
-
-1. **UC10 servidor:** otro miembro revisa y aprueba la PR #255, y se fusiona.
-2. **UC10 cliente:** hacer la prueba manual, otro miembro aprueba la PR #256 y se fusiona.
-3. **UC01 servidor:** avisar a Javier, hacer *merge* de `develop` en `feature/UC01-server` (sin *rebase*), arreglar los conflictos, comprobar con `mvn -B verify` y abrir la PR.
-4. **UC01 cliente:** lo mismo en `feature/UC01-client`, después del servidor.
-5. Después, **UC09** y **UC04**.
-
-**Cómo arreglar los conflictos:**
-
-- **Ahora, UC01 con `develop`:** solo choca `doc/plans/C6-context.md`. En las líneas de UC01 se deja el texto de la rama (quitando «tests of Adam pending», porque ya están) y en las de UC04 el de `develop`. En la rama del servidor, la línea de #188 se deja como en `develop`.
-- **Cuando UC10 esté fusionado:** UC01 chocará además en los `pom.xml`, y en el cliente también en `Main` e `IU_Welcome`. Hay que **conservar las dos partes** (los módulos y botones de UC01 y de UC10).
-- **Versiones:** UC01 y UC10 usan las dos `common` 1.14.0-SNAPSHOT y `client-c1-access` 1.2.10-SNAPSHOT.
-
-**Propuesta para las versiones (a decidir):** la primera que se fusione se queda con el número actual y la segunda coge el siguiente. Como UC10 ya tiene las PR abiertas:
-
-| Módulo | UC10 (primera) | UC01 (segunda) |
+## 1. Attendance and conduct
+| Member | Role | Attendance |
 |---|---|---|
-| `common` | 1.14.0-SNAPSHOT | 1.15.0-SNAPSHOT |
-| `client-c1-access` | 1.2.10-SNAPSHOT | 1.2.11-SNAPSHOT |
+| Ignacio Romero Torres | Coordinator · Requirements | Present |
+| David Calzado Olmo | Requirements · Minutes | Present |
+| Marcos Loro Carrasco | Design | Present |
+| Denis-Alexandru Ionescu Telibasa | Design | Absent |
+| Rodrigo Muñoz Martín | Analysis | Absent |
+| Adam Gouram El Bouhali | Testing | Present |
+| Javier Villanueva Crespo | Implementation | Present |
 
-- Los módulos nuevos no cambian: C6 y C7 empiezan en 1.0.0.
-- Quien fusione segundo cambia el número en los `pom.xml` (incluido el `pom.xml` padre), actualiza los documentos que lo citen y pasa `mvn -B verify`.
-- Si el cliente de UC01 se fusionara antes que el de UC10, en `client-c1-access` se cambian los papeles.
+**Conduct of the meeting:**
+- The agenda was published on this page before the meeting, temporarily in Spanish.
+- The meeting was held in Spanish.
 
-## Registros que faltan por milestone
-Estado a 29/11. Enviad o añadid lo que falte ([[Self-assessment and experience]], [[Token usage]] y las horas reales de [[Planification]]).
+## 2. Agenda
+1. Agents and issue assignment (proposed by Ignacio)
+2. Milestone 3: closed
+3. Milestone 4 (due 29 November)
+4. Open questions of the analysis of C6 and C7
+5. PlantUML: error paths of the sequence diagrams
+6. T2, testing part
+7. Any other business and next meeting
 
-| Milestone | Autoevaluación | Tokens | Horas reales |
+## 3. Review of previous action items (from [[Meeting 9]])
+*Not reviewed one by one in the meeting; status taken from GitHub.*
+
+| Action item | Who | Status at this meeting |
+|---|---|---|
+| Patch of C1 1.2.4 | Javier | ✔ Done ([#173](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/173)) |
+| Patches of C2 and C3 to relax the reads | Javier | ✔ Done ([#174](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/174), [#175](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/175)) |
+| Physician of a clinical order (AN-C4 D31) | Rodrigo | ⏳ Done in the code, documents pending ([#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178), see 4.2) |
+| Requirements of the next milestone | Ignacio | ✔ Done; the issue is still open ([#179](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/179)) |
+| T2 – P1, Step 1: program | Ignacio, Marcos | ✔ Done ([#156](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/156)) |
+| Repository of P1 | Marcos | ✔ Done ([#165](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/165)) |
+| Meeting of pair 3 and pull request of P3 | David, Rodrigo, Denis | ✔ Done ([#162](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/162)) |
+| Migration to PlantUML | Marcos | ✔ Done ([#177](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/177), follow-up in 4.5) |
+
+## 4. Discussion and decisions
+
+### 4.1 Agents and issue assignment
+- Ignacio read his proposal (the agent assigns itself the sub-issue before starting) and agreed with it. David added that the agent should also move the issue to *In progress* by itself, so that it is not done by hand, and create the branch. *(0:00:20–0:00:55)*
+- On the branches, Ignacio said that the agent should not create them, because the rules say so. *(0:00:58–0:01:55)*
+- **Agreed:** the proposal that the agent takes care of the assignment of the issue; nobody objected.
+- Who stays responsible when the assignment is removed, or whether a label is used instead, was not decided.
+
+### 4.2 Milestone 3
+- **Releases:** Ignacio said that the GitHub Releases of v0.4.0 and v0.5.0 have to be there, that he had not remembered them, and that it could be done after the meeting. *(0:02:05–0:02:26)*
+- **UC10 and UC01:** Adam said that he had uploaded the two branches of UC10, server and client, and that the testing of UC10 was finished. David asked not to merge yet, because UC01 and UC10 would conflict. Javier said that both only touch `common` and that they have to be merged in order. *(0:02:37–0:03:12)*
+- **Physician of a clinical order ([#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178)):** only the documents are missing (AN-C4 D31 and the analysis diagram of C4). **Agreed:** Rodrigo does it. *(0:03:50–0:04:46)*
+- **Test reports (S.04.02):** the professor asked to publish the Surefire and JaCoCo reports, generated with `mvn site` and linked from the wiki. **Agreed:** Adam does it ([#258](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/258)). *(0:04:51–0:05:41)*
+
+### 4.3 Milestone 4
+- Ignacio said that Milestone 4 was due that day, that requirements and design were done and the patches merged. *(0:06:23–0:06:46)*
+- **Manual test of the UC10 client:** **Agreed:** Adam does it. *(0:06:46–0:07:31)*
+- David told Marcos that each pull request of UC10 has questions that Design has to confirm. *(0:08:17–0:09:14)*
+- David proposed doing UC09, as he had done UC10, and Javier doing UC04, to try to finish that day. No explicit answer was given. *(0:09:45)*
+- **Dependencies:** the team talked about implementation and testing waiting for each other, both for writing the tests and for merging them. *(0:09:50–0:11:16)*
+- **Reviews:** Ignacio said that he would be awake during the night and could review and approve the pull requests. **Agreed:** Ignacio reviews them. *(0:11:37)*
+- No new dates for the milestone were set.
+
+### 4.4 Open questions of the analysis of C6 and C7
+- **Point 8 (Requirements):** the two requirements questions were confirmed as the designs had chosen: the survey of UC04 has four aspects scored from 1 to 5, and a report of UC09 goes from *DRAFT* to *VALIDATED*, without *READY*. *(0:11:58–0:12:19)*
+- **Points 3 and 6:** the team did not take an explicit decision. At the end of the meeting David said that these questions were left to what the AI agent proposes. *(0:19:05–0:19:50)*
+
+### 4.5 PlantUML: error paths of the sequence diagrams
+- Ignacio read the proposal (draw the alternative paths as `alt`/`else` boxes in each diagram) and agreed with it; Marcos acknowledged it. *(0:12:20–0:13:05)*
+- **Agreed:** the alternative paths are added. Who completes the diagrams was not said.
+
+### 4.6 T2, testing part
+- David said that P1 and P3 were finished. Only step 3 of P2 (pair 1) was left. *(0:13:02–0:13:30)*
+- Ignacio said that he would do it right away and leave a pull request. Marcos said that he would review it. *(0:13:20–0:13:40)*
+- **Dates:** Ignacio read the proposal (step 3 of P2 by 10 December, possibly that same day, and the ZIP by 13 December) and said that he would upload it. *(0:13:44–0:14:10)*
+
+### 4.7 Any other business
+- Javier asked what is left of the project. David said that the last milestone has only one component. *(0:14:04–0:14:50)*
+- **Order of the merges:** first the UC10 server ([#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255)) and then the UC10 client ([#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256)). *(0:16:23–0:16:32)*
+- **Records:** David reminded the team that some self-assessments, tokens and hours were missing. Javier said that he would do it then. *(0:17:40–0:18:08)*
+- **Conflicts of UC01:** David explained to Javier that, before opening the pull requests of UC01, `develop` has to be merged into both branches (without rebase) and the conflicts solved. *(0:18:10–0:18:55)*
+- **Versions:** UC01 and UC10 use the same snapshot versions. David proposed that UC10, merged first, keeps them (`common` 1.14.0-SNAPSHOT, `client-c1-access` 1.2.10-SNAPSHOT) and UC01 takes the next ones (1.15.0 and 1.2.11); nobody objected. *(0:18:55–0:19:26)*
+
+*After the meeting (from GitHub): Ignacio approved and merged [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255) and [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256) (the manual test of the client was still pending in the pull request) and approved [#257](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/257) (UC01 server); Marcos opened [#259](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/259) with the alternative paths.*
+
+## 5. Action items
+| Who | What | When | Issue |
 |---|---|---|---|
-| 1 (It1) | ✔ Todos | ✔ Todos (Ignacio solo una estimación global) | ✔ Todos |
-| 2 (It2, It3) | Ignacio, Rodrigo, Denis, Javier, Adam | ✔ Todos (Ignacio solo una estimación global) | ✔ Todos |
-| 3 (It4, It5) | Ignacio, Rodrigo, Denis, Javier, Adam | Incompleto: Rodrigo (hasta 18/11), Marcos (hasta 20/11), Javier (hasta 17/11), Denis (nada después del 12/11) | Ignacio, Rodrigo, Denis, Adam |
-| 4 (It6, It7) | Ignacio, Rodrigo, Marcos, Denis, Javier, Adam | Ignacio, Denis, Javier, Adam. Incompleto: Rodrigo (hasta 23/11), Marcos (hasta 26/11) | Ignacio, Denis, Javier, Adam |
+| Ignacio | Create the GitHub Releases of v0.4.0 and v0.5.0 | After the meeting | [#261](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/261) |
+| Rodrigo | AN-C4 D31 to *Agreed* and analysis diagram of C4 | Not set | [#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178) |
+| Adam | Test reports (Surefire and JaCoCo) and wiki page | Not set | [#258](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/258) |
+| Adam | Manual test of the UC10 client | Not set | [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256) (merged) |
+| Ignacio | Review and approve the open pull requests | That night | — |
+| Javier | Merge `develop` into the UC01 branches, solve the conflicts and take the next versions | Before the pull requests | [#188](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/188), [#189](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/189) |
+| Marcos | Alternative paths in the sequence diagrams (pull request opened after the meeting) | Not set | [#259](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/259) |
+| Ignacio (Marcos reviews) | T2 – P2, Step 3: JUnit tests | 10 December at the latest | [#161](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/161) |
+| Ignacio | Upload the ZIP with the three PDFs | 13 December | [#166](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/166) |
+| Members with missing records | Self-assessment, tokens and hours | Not set | — |
 
-## Preguntas abiertas del análisis de C6 y C7 (lista completa)
+## 6. Hours
+- **Meeting:** 20 min × 5 attendees = **1.7 person-hours**.
 
-Escritas por Rodrigo en el análisis de C6 ([#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217), AN-C6) y C7 ([#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218), AN-C7). Cada punto es algo que C6 o C7 necesita de otro componente, o una pregunta para Requisitos.
+## 7. Errors detected
+- The GitHub Releases of v0.4.0 and v0.5.0 were not created when the versions were tagged (0:02:05).
+- Milestone 4 was due on the day of the meeting with UC01 not merged and UC09 and UC04 not started (0:06:23).
+- Implementation and testing wait for each other, which delays the use cases (0:09:50).
+- The pull request of the UC10 client was merged with its manual test pending.
 
-| # | Qué hace falta, en corto | Dónde | Estado a 29/11 |
-|---|---|---|---|
-| 1 | Permisos nuevos: el paciente usa el portal (`USE_PATIENT_PORTAL`) y el médico registra ejecuciones y escribe informes (`RECORD_EXECUTIONS`, `WRITE_REPORTS`). | C1 · AN-C6 D46, AN-C7 D57 | ✔ Hecho en el parche de C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)) |
-| 2 | Cuando un paciente inicia sesión, el servidor debe saber qué paciente es: la cuenta se enlaza con un paciente. | C1/C3 · AN-C6 D48 | ✔ Hecho en el parche de C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)) |
-| 3 | Cada paciente tiene un médico asignado. ¿Quién lo asigna? | C3 · AN-C7 D59 | ❓ A decidir (punto 4 de la agenda) |
-| 4 | Lista de trabajo por médico en UC14, no solo por sala (también responde a AN-C5 D44). | C5 · AN-C7 D60 | ✔ Hecho en el parche de C5 1.2.1 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)) |
-| 5 | Citas: el paciente puede confirmarlas (la confirmación se borra si la cita se mueve) y se pueden marcar como realizadas; C5 ofrece estas operaciones a C6 y C7. | C5 · AN-C6 D49, D51; AN-C7 D62, D63 | ✔ Hecho en el parche de C5 1.2.1 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)) |
-| 6 | Admisiones no puede ver en UC13 las peticiones de cambio de cita de los pacientes ni marcarlas como atendidas. | C5 · AN-C6 D52 | ❓ A decidir (punto 4 de la agenda) |
-| 7 | Cuando se cancela una cita, su necesidad vuelve a *pending*, para poder reservarla otra vez. | C4/C5 · AN-C6 D53, AN-C7 D62 | ✔ Hecho en el parche de C4 1.1.1 ([#251](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/251)); las citas realizadas, en el parche de C5 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)) |
-| 8 | Encuesta de UC04: cuántos aspectos y qué escala; informes de UC09: ¿hace falta el estado *READY*? | Requisitos · AN-C6 D54, AN-C7 D65 | ❓ Confirmar lo que eligieron los diseños (punto 4 de la agenda) |
-
-**Escenarios alternativos en los diagramas de secuencia** (nota para Marcos, [#177](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/177)): al migrar los diagramas de comunicación a diagramas de secuencia en PlantUML (D-046), se perdieron los escenarios alternativos: los `.puml` de `doc/analysis/` solo muestran el flujo principal. Para C6 y C7 se propone dibujarlos como fragmentos `alt`/`else`, con los mensajes de una alternativa numerados como el paso donde empieza más una letra (`3a`, `3b`). Si el equipo está de acuerdo, los diagramas de C1–C5 se podrían completar igual en otra pull request.
+**Next meeting:** not discussed; meetings are on Sundays at 12:00 (Meeting 9).
