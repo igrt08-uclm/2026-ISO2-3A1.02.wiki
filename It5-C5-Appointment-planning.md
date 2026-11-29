@@ -49,10 +49,17 @@ Design class diagrams ([#169](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pu
 - **Shared contracts:** [`C5-common.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/common/C5-common.puml)
 
 ## Implementation
-UC13 is in open pull requests: server [#208](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/208) (tests [#209](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/209)) and client [#210](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/210). UC15 and UC14 have not started.
+Merged on `develop`: UC13 server [#208](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/208) and client [#210](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/210); UC15 server [#236](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/236) and client [#237](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/237); UC14 server [#238](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/238) and client [#239](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/239). Released as v0.5.0 ([#241](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/241)).
+
 
 ## Testing
-*Pending.*
+Published on [[Test Reports]] (`mvn clean verify site` on [#260](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/260), 29/11, with the later patches).
+
+| Module | Tests | Lines | Branches |
+|---|---:|---:|---:|
+| `server/c5-appointments` | 227 | 98.7 % | 98.9 % |
+| `client/c5-appointments` | 94 | 95.5 % | 86.0 % |
+
 
 ## Decisions and meetings
 - **Meetings:** [[Meeting 9]] (Sunday 22/11, end of Milestone 3).

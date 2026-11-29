@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ✅ | 🔄 | ⏳ |
+| ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Requirements
 The physician orders diagnostic procedures and periodic follow-up procedures for an active patient. Every order
@@ -47,13 +47,22 @@ Design class diagrams ([#168](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pu
 - **Shared contracts:** [`C4-common.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/common/C4-common.puml)
 
 ## Implementation
-In open pull requests: UC06 server [#202](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/202) (tests [#203](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/203)) and client [#204](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/204); UC07 server [#205](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/205) (tests [#206](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/206)) and client [#207](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/207).
+Merged on `develop`: UC06 server [#202](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/202) and client [#204](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/204); UC07 server [#205](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/205) and client [#207](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/207); later fixes in [#226](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/226) to [#228](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/228). Released as v0.4.0 ([#234](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/234)).
+
 
 ## Testing
-*Pending.*
+Test design and JUnit tests of the server in [#222](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/222) (UC06) and [#206](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/206) (UC07).
+
+Published on [[Test Reports]] (`mvn clean verify site` on [#260](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/260), 29/11, with the later patches).
+
+| Module | Tests | Lines | Branches |
+|---|---:|---:|---:|
+| `server/c4-orders` | 167 | 98.4 % | 100 % |
+| `client/c4-orders` | 115 | 100 % | 98.8 % |
+
 
 ## Decisions and meetings
 - **Decisions of the iteration:** [D-039](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md) and [D-040](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/DECISIONS.md) ([#148](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/148)).
-- **Meetings:** [[Meeting 9]] (Sunday 22/11, end of Milestone 3).
+- **Meetings:** [[Meeting 9]] (Sunday 22/11, end of Milestone 3) · [[Meeting 10]] (Sunday 29/11, the documents of #178).
 
 ← [[It3 C3 Patients]] · [[All iterations|Iterations]] · [[It5 C5 Appointment planning]] →

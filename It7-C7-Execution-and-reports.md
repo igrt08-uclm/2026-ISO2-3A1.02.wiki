@@ -42,14 +42,16 @@ Analysis of UC10 and UC09 was merged in [#218](https://github.com/igrt08-uclm/20
 Design of UC10 and UC09 was merged in [#225](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/225). See the [design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C7-design.md), [component context](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C7-context.md), [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C7-client-design.puml) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C7-server-design.puml). The design plan lists the cross-component code patches needed for implementation.
 
 ## Implementation
-UC10 is in progress: the server ([#196](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/196)) is in pull request [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255), waiting for review; the client ([#195](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/195)) is in pull request [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256), to be merged after it. UC09 has not started.
+UC10 was merged on 29/11: server ([#196](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/196)) in [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255) and client ([#195](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/195)) in [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256). UC09 has not started.
 
 Patches of finished components (D-036), all merged on 29/11: C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)), C2 1.1.3 ([#254](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/254)), C3 1.0.2 ([#250](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/250)) and C5 1.2.1 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)).
 
+
 ## Testing
-UC10 server: 49 tests in `server-c7-reports` (93.8 % of lines, 97.2 % of branches) and 3 in `common`, in [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255). UC10 client: tests TC10C-04 to TC10C-40 in [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256); `client-c7-reports` 99.2 % of lines and 88.5 % of branches.
+UC10 server: 49 tests in `server-c7-reports` (93.8 % of lines, 97.2 % of branches) and 3 in `common`, merged in [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255). UC10 client: tests TC10C-04 to TC10C-40, merged in [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256); `client-c7-reports` 99.2 % of lines and 88.5 % of branches. The manual test of the client was pending when it was merged ([[Meeting 10]]).
+
 
 ## Decisions and meetings
-- **Meetings:** [[Meeting 9]] (Sunday 22/11, the requirements of Milestone 4 start in parallel).
+- **Meetings:** [[Meeting 9]] (Sunday 22/11, the requirements of Milestone 4 start in parallel) · [[Meeting 10]] (Sunday 29/11, state of Milestone 4 and manual test of UC10).
 
 ← [[It6 C6 Patient portal]] · [[All iterations|Iterations]]
