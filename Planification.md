@@ -72,10 +72,12 @@ The detail is kept in the *Real hours* workbook: one row per task with member, i
 | 1 | C1 | 22 | 54.5 (R 4, A 3.5, D 5, I 9.75, T 1.25, Other 31) | All seven members |
 | 2 | C2 | 20.5 | 24.41 (R 1.5, A 4, D 2, I 3.91, T 4, Other 9) | All seven members |
 | 3 | C3 (register, modify) | 12 | 15.5 (R 1, A 2, D 2, I 1.25, T 2.75, Other 6.5) | All seven members |
-| 4 | C4 | 20.2 | 9.08 so far (D 1, I 2.58, Other 5.5) | Javier, Marcos, David |
-| 5 | C5 | 32.6 | 9.5 so far (R 1, D 3, Other 5.5) | Marcos, David |
-| 6 | C6 | 23.0 | 10.2 so far (R 2, A 1.7, D 2, Other 4.5) | Rodrigo, Marcos, David |
-| 7 | C7 | 22.1 | 5.3 so far (R 2, A 1.3, Other 2) | Rodrigo, David |
+| 4 | C4 | 20.2 | 22.08 so far (R 0.5, A 0.5, D 3, I 7.08, T 3.5, Other 7.5) | All seven members |
+| 5 | C5 | 32.6 | 24 so far (R 1.5, A 3, D 3, I 6, T 2.5, Other 8) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
+| 6 | C6 | 23.0 | 18.2 so far (R 3, A 1.7, D 2, I 3.5, T 2, Other 6) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
+| 7 | C7 | 22.1 | 16.3 so far (R 3, A 1.3, D 2, I 3, T 2.5, Other 4.5) | Ignacio, David, Rodrigo, Denis, Adam |
+
+The hours of It4 to It7 added on 29/11 were estimated from the merged pull requests and then confirmed by each member.
 
 ## Component_1
 | UC (with AI) | R | A | D | I | T | UC (without AI) | R | A | D | I | T |

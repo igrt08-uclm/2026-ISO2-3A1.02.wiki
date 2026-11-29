@@ -19,11 +19,11 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
 | **It2** – C2 Configuration and integrations |  | 😌 Calm |  | 😤 Frustrated |  |  |  |
-| **It3** – C3 Patients |  | 😌 Calm |  | 😐 Indifferent |  |  |  |
-| **It4** – C4 Clinical orders |  | 😌 Calm |  | 😌 Calm |  |  |  |
-| **It5** – C5 Appointment planning |  | 😌 Calm |  | 💪 Proud |  |  |  |
-| **It6** – C6 Patient portal (part 1) |  | 😌 Calm |  |  |  |  |  |
-| **It7** – C7 Execution and reports |  | 😌 Calm |  |  |  |  |  |
+| **It3** – C3 Patients |  | 😎 Confident |  | 😐 Indifferent |  |  |  |
+| **It4** – C4 Clinical orders |  | 🤔 Unsure |  | 😌 Calm |  |  |  |
+| **It5** – C5 Appointment planning |  | 😰 Anxious |  | 💪 Proud |  |  |  |
+| **It6** – C6 Patient portal (part 1) |  | 🤩 Motivated |  |  |  |  |  |
+| **It7** – C7 Execution and reports |  | 💪 Proud |  |  |  |  |  |
 | **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
 | **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
 | **It10** – C9 Statistics |  |  |  |  |  |  |  |
@@ -48,7 +48,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|
 | 25/10/2026 | It0 – Inception | 😫 Overwhelmed | There are too many rules to follow and too many issues and pages to create. It is hard to follow all the guidelines without forgetting something or making mistakes. |
 | 07/11/2026 | It1 – C1 Access and security | 😫 Overwhelmed | I did not have too much to do in Requirements in this iteration, only a couple of diagrams. Even so, I am still very stressed by how vast the project is, the delivery of 13 November and all the things we have to keep in mind. |
-| 29/11/2026 | It2 – It7 | 😌 Calm | I feel calm now. We already know how the work is done (issues, branches, pull requests and the wiki), so everything goes much faster than at the beginning. |
+| 29/11/2026 | It2 – It3 | 😌 Calm, 😎 Confident | We started to know how the work is done (issues, branches, pull requests and the wiki), so everything went much faster than at the beginning. |
+| 29/11/2026 | It4 – It5 | 🤔 Unsure, 😰 Anxious | There were new rules and changes, and Milestone 3 went past its due date with C4 and C5 not finished. |
+| 29/11/2026 | It6 – It7 | 🤩 Motivated, 💪 Proud | I moved from requirements to implementing UC10, and seeing it merged made me want to finish the rest, although Milestone 4 is still tight. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
