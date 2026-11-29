@@ -37,7 +37,7 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 2.52 billion tokens · ≈ $873 if it were the API (Claude users) · 0 € paid
+> ### 🧮 Team counter: ≈ 2.53 billion tokens · ≈ $873 if it were the API (Claude users) · 0 € paid
 > About 70 times the 36 M tokens estimated in D-026, now with all seven members counted.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
@@ -58,11 +58,11 @@ David's cost is calculated message by message with the model of each one (Codex 
 | 🥇 | David | 1,184.08 M | ≈ $488 | 🔥 **The Token Furnace** | One conversation for more than a month, and then many more. The model re-reads about 335,000 tokens at a time, more than 3,500 times. The cached input alone is 14 times everything Rodrigo used. The planet thanks you. |
 | 🥈 | Javier | 605.49 M | ≈ $153 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
 | 🥉 | Adam | 437.14 M | ≈ $161 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
-| 4 | Marcos | 140.31 M | – | 🐝 **The Swarm Commander** | Emerged from the shadows with 1,013 calls across Antigravity CLI and multi-agent swarms to tame Visual Paradigm XML, C5 design and C4/C5 PR reviews. Uses Gemini models (not in the Claude API price table). |
+| 4 | Marcos | 153.00 M | – | 🐝 **The Swarm Commander** | Emerged from the shadows with 1,104 calls across Antigravity CLI and multi-agent swarms to tame Visual Paradigm XML, C5 design and C4/C5 PR reviews. Uses Gemini models (not in the Claude API price table). |
 | 5 | Rodrigo | 81.54 M | ≈ $37 | 🦥 **Lazy Person / The Energy Saver Mode** | 307 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | 6 | Denis | 68.57 M | ≈ $34 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that half of the work is gone from the logs. Officially sixth; in reality, nobody knows. Not even Denis. |
 | 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| **Σ** | **Team** | **≈ 2,519.13 M** | **≈ $873** | 🧮 **The Bill** | Measured: 2,517.13 M tokens of six members (API estimate covers Claude only), plus Ignacio's estimate of 2 M. |
+| **Σ** | **Team** | **≈ 2,531.82 M** | **≈ $873** | 🧮 **The Bill** | Measured: 2,529.82 M tokens of six members (API estimate covers Claude only), plus Ignacio's estimate of 2 M. |
 
 ## David
 
@@ -141,7 +141,7 @@ These tools keep no logs that can be counted, so there is no table per iteration
 
 ## Marcos
 
-**Tool:** Antigravity CLI (personal licence, 0 € for the project, assumption A3). Exact counts from local session logs. Task planning, issue checks, Visual Paradigm model cleanup, C5 design class diagrams (client and server), PR reviews/merges and coordination. Updated on 26/11/2026 (Linux logs until 24/11 plus Windows sessions on 26/11).
+**Tool:** Antigravity CLI (personal licence, 0 € for the project, assumption A3). Exact counts from local session logs. Task planning, issue checks, Visual Paradigm model cleanup, C5 design class diagrams (client and server), PR reviews/merges and coordination. Updated on 29/11/2026 (Linux logs until 24/11 plus Windows sessions on 26–29/11).
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -149,5 +149,5 @@ These tools keep no logs that can be counted, so there is no table per iteration
 | It1 C1 | – | 0 | 0.00 M | 0.00 M | 0.00 M |
 | It2 + It3 C2, C3 | unknown (not logged) (51 %), Gemini 4 Hydrogen (XHigh) (49 %) | 341 | 2.38 M | 38.47 M | 0.40 M |
 | It4 + It5 C4, C5 (until 20/11) | Gemini 4 Neon (XHigh) (54 %), Gemini 4 Hydrogen (XHigh) (41 %), Gemini 3.8 Flash (3 %), Gemini 4 Neon (Medium) (1 %), unknown (not logged) (1 %) | 421 | 7.03 M | 65.43 M | 0.74 M |
-| It6 + It7 C6, C7 (until 24/11 + Windows 26/11) | Gemini 4 Neon (Medium) (34 %), Gemini 4 Carbon (Medium) (24 %), Gemini 4 Hydrogen (High) (19 %), Gemini 4 Neon (High) (14 %), Gemini 3.5 Flash Lite (9 %) | 251 | 3.12 M | 22.53 M | 0.21 M |
-| **Total** | | **1,013** | **12.53 M** | **126.43 M** | **1.35 M** |
+| It6 + It7 C6, C7 (until 24/11 + Windows 26–29/11) | Gemini 4 Neon (High) (40 %), Gemini 4 Neon (Medium) (26 %), Gemini 4 Carbon (Medium) (16 %), Gemini 4 Hydrogen (High) (12 %), Gemini 3.5 Flash Lite (6 %) | 342 | 3.65 M | 34.58 M | 0.32 M |
+| **Total** | | **1,104** | **13.06 M** | **138.48 M** | **1.46 M** |

@@ -22,8 +22,8 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It3** – C3 Patients | 😎 Confident | 😎 Confident |  | 😐 Indifferent |  |  |  |
 | **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure |  | 😌 Calm |  |  |  |
 | **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious |  | 💪 Proud |  |  |  |
-| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated |  |  |  |  |  |
-| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud |  |  |  |  |  |
+| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated |  | 🤔 Unsure |  |  |  |
+| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud |  | 🤔 Unsure |  |  |  |
 | **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
 | **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
 | **It10** – C9 Statistics |  |  |  |  |  |  |  |
@@ -82,6 +82,8 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 15/11/2026 | It3 – C3 Patients | 😐 Indifferent | Denis took the lead on the C3 design, so I barely had to touch it directly beyond aligning the diagrams. |
 | 25/11/2026 | It4 – C4 Clinical orders | 😌 Calm | Migrating off Visual Paradigm to PlantUML (D-046) was a huge relief and made C4 design updates much easier. It was also reassuring that Ismael agreed with dropping Visual Paradigm. |
 | 26/11/2026 | It5 – C5 Appointment planning | 💪 Proud | I designed the whole C5 component (3 use cases) and we got Milestone 3 released with v0.5.0. We picked up the pace, worked together to clean up the backlog we had piled up (15 open PRs), and took back control of the project. |
+| 29/11/2026 | It6 – C6 Patient portal (part 1) | 🤔 Unsure | I feel like there have been too many patches and retroactive modifications, and I am unsure whether that is because of mistakes we made earlier or if the working methodology is supposed to be like that. |
+| 29/11/2026 | It7 – C7 Execution and reports | 🤔 Unsure | I am unsure whether we are going to finish the project smoothly or fall into the patches spiral again. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
