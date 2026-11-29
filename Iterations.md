@@ -40,10 +40,10 @@ gantt
     It3 C3 Patients                      :done,   it3, 2026-11-08, 2026-11-15
     section Milestone 3
     It4 C4 Clinical orders               :done,   it4, 2026-11-16, 2026-11-25
-    It5 C5 Appointment planning          :active, it5, 2026-11-16, 2026-11-22
+    It5 C5 Appointment planning          :done,   it5, 2026-11-16, 2026-11-26
     section Milestone 4
-    It6 C6 Patient portal                :        it6, 2026-11-23, 2026-11-29
-    It7 C7 Execution and reports         :        it7, 2026-11-23, 2026-11-29
+    It6 C6 Patient portal                :active,        it6, 2026-11-23, 2026-11-29
+    It7 C7 Execution and reports         :active,        it7, 2026-11-23, 2026-11-29
     section Milestones 5 and 6
     It8 C6 and C3                        :        it8, 2026-11-30, 2026-12-06
     It9 C8 and C4                        :        it9, 2026-11-30, 2026-12-06

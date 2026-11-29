@@ -42,7 +42,7 @@ Analysis of UC01 and UC04 was merged in [#217](https://github.com/igrt08-uclm/20
 Design of UC01 and UC04 was merged in [#224](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/224). See the [design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-design.md), [component context](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-context.md), [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-client-design.puml) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-server-design.puml). The design plan lists the cross-component code patches needed for implementation.
 
 ## Implementation
-*Pending.*
+The use cases are not implemented yet. Patches of finished components (D-036): C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)) and C4 1.1.1 ([#251](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/251)) merged on 29/11; C5 1.2.1 ([#245](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/245)) and C2 1.1.3 ([#246](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/246)) pending.
 
 ## Testing
 *Pending.*

@@ -42,7 +42,7 @@ Analysis of UC10 and UC09 was merged in [#218](https://github.com/igrt08-uclm/20
 Design of UC10 and UC09 was merged in [#225](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/225). See the [design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C7-design.md), [component context](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C7-context.md), [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C7-client-design.puml) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C7-server-design.puml). The design plan lists the cross-component code patches needed for implementation.
 
 ## Implementation
-*Pending.*
+The use cases are not implemented yet. Patches of finished components (D-036): C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)) and C3 1.0.2 ([#250](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/250)) merged on 29/11; C5 1.2.1 ([#245](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/245)) and C2 1.1.3 ([#246](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/246)) pending.
 
 ## Testing
 *Pending.*

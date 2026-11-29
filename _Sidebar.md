@@ -21,8 +21,8 @@
 - ✅ [[It1 · C1 Access|It1 C1 Access and security]]
 - ✅ [[It2 · C2 Configuration|It2 C2 Configuration and integrations]]
 - ✅ [[It3 · C3 Patients|It3 C3 Patients]]
-- 🔄 [[It4 · C4 Clinical orders|It4 C4 Clinical orders]]
-- 🔄 [[It5 · C5 Appointments|It5 C5 Appointment planning]]
+- ✅ [[It4 · C4 Clinical orders|It4 C4 Clinical orders]]
+- ✅ [[It5 · C5 Appointments|It5 C5 Appointment planning]]
 - 🔄 [[It6 · C6 Patient portal|It6 C6 Patient portal]]
 - 🔄 [[It7 · C7 Execution and reports|It7 C7 Execution and reports]]
 
