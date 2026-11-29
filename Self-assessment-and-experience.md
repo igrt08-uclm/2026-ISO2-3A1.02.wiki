@@ -35,7 +35,10 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | 28/10/2026 | It0 - Inception | 😤 Frustrated | Being the coordinator seems to be difficult because everybody has a lot of questions; there are a lot of decisions to be made and it is not easy to do things one way and not know if it will turn out well. The part of creating issues for UCs and Components is also tiring. |
-
+| 10/11/2026 | It1 – C1 Access and security | 😰 Anxious | I am anxious since we are late in the planning. The week of Santa Tecla has been hard. |
+| 16/11/2026 | It2 – It3 |  😎 Confident | Work has been smoother and less challenging. |
+| 25/11/2026 | It4 – It5 |  😰 Anxious | Milestone 3 is still not finished. |
+| 29/11/2026 | It6 – It7 |  💪 Proud | Milestone 4 is nearly finished, so everything goes well. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
