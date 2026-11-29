@@ -18,12 +18,12 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
-| **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm |  | 😤 Frustrated | 😤 Frustrated |  | 😫 Overwhelmed |
-| **It3** – C3 Patients | 😎 Confident | 😎 Confident |  | 😐 Indifferent | 💪 Proud |  | 😫 Overwhelmed |
-| **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure |  | 😌 Calm | 😕 Confused |  | 😫 Overwhelmed |
-| **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious |  | 💪 Proud | 😌 Calm |  | 😫 Overwhelmed |
-| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated |  | 🤔 Unsure | 🤔 Unsure |  | 😫 Overwhelmed |
-| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud |  | 🤔 Unsure | 💪 Proud |  | 😫 Overwhelmed |
+| **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm |  | 😤 Frustrated | 😤 Frustrated | 😌 Calm | 😫 Overwhelmed |
+| **It3** – C3 Patients | 😎 Confident | 😎 Confident |  | 😐 Indifferent | 💪 Proud | 😌 Calm | 😫 Overwhelmed |
+| **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure |  | 😌 Calm | 😕 Confused | 😫 Overwhelmed | 😫 Overwhelmed |
+| **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious |  | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
+| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated |  | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
+| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud |  | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
 | **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
 | **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
 | **It10** – C9 Statistics |  |  |  |  |  |  |  |
@@ -111,6 +111,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|
 | 29/10/2026 | It0 – Inception | 😕 Confused | I was new to GitHub and Maven, so at first it was hard to understand how the branches, issues, pull requests and rules fit together. Opening my first pull requests and setting up the rules for working with AI agents helped me to understand the workflow. |
 | 11/11/2026 | It1 – C1 Access and security | 😫 Overwhelmed | There was a lot of work in this iteration. I did the implementation and also had to write some of the tests because Adam had no laptop, and it all came together with the exams of other subjects. This project is very time-consuming, and it is hard to find time for everything at once. |
+| 29/11/2026 | It2 – It3 | 😌 Calm, 💪 Proud | I knew the workflow better than at the start and the work with the AI agent and the Git rules became routine, so C2 and C3 went much faster than C1. |
+| 29/11/2026 | It4 – It5 | 😫 Overwhelmed, 💪 Proud | C4 and C5 were a lot of work, with many pull requests to fix and review at the same time, and Milestone 3 went past its due date. Even so, I closed both components with all their pull requests merged. |
+| 29/11/2026 | It6 – It7 | 😰 Anxious, 😎 Confident | The patches for C6 and C7 and the UC01 pull requests piled up and the time was tight. Once the five patches were merged and UC01 was implemented with Design's answers, I felt much more in control. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
