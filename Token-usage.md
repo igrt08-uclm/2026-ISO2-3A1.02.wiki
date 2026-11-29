@@ -37,8 +37,8 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 2.53 billion tokens · ≈ $873 if it were the API (Claude users) · 0 € paid
-> About 70 times the 36 M tokens estimated in D-026, now with all seven members counted.
+> ### 🧮 Team counter: ≈ 2.68 billion tokens · ≈ $951 if it were the API (Claude users) · 0 € paid
+> About 74 times the 36 M tokens estimated in D-026, now with all seven members counted.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
@@ -58,11 +58,11 @@ David's cost is calculated message by message with the model of each one (Codex 
 | 🥇 | David | 1,184.08 M | ≈ $488 | 🔥 **The Token Furnace** | One conversation for more than a month, and then many more. The model re-reads about 335,000 tokens at a time, more than 3,500 times. The cached input alone is 14 times everything Rodrigo used. The planet thanks you. |
 | 🥈 | Javier | 605.49 M | ≈ $153 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
 | 🥉 | Adam | 437.14 M | ≈ $161 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
-| 4 | Marcos | 153.00 M | – | 🐝 **The Swarm Commander** | Emerged from the shadows with 1,104 calls across Antigravity CLI and multi-agent swarms to tame Visual Paradigm XML, C5 design and C4/C5 PR reviews. Uses Gemini models (not in the Claude API price table). |
-| 5 | Rodrigo | 81.54 M | ≈ $37 | 🦥 **Lazy Person / The Energy Saver Mode** | 307 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
-| 6 | Denis | 68.57 M | ≈ $34 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that half of the work is gone from the logs. Officially sixth; in reality, nobody knows. Not even Denis. |
+| 4 | Denis | ≈ 213.92 M | ≈ $112 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that the logs stop on 12/11 and the later rows are calculated from the work done. Officially fourth; in reality, nobody knows. Not even Denis. |
+| 5 | Marcos | 153.00 M | – | 🐝 **The Swarm Commander** | Emerged from the shadows with 1,104 calls across Antigravity CLI and multi-agent swarms to tame Visual Paradigm XML, C5 design and C4/C5 PR reviews. Uses Gemini models (not in the Claude API price table). |
+| 6 | Rodrigo | 81.54 M | ≈ $37 | 🦥 **Lazy Person / The Energy Saver Mode** | 307 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| **Σ** | **Team** | **≈ 2,531.82 M** | **≈ $873** | 🧮 **The Bill** | Measured: 2,529.82 M tokens of six members (API estimate covers Claude only), plus Ignacio's estimate of 2 M. |
+| **Σ** | **Team** | **≈ 2,677.17 M** | **≈ $951** | 🧮 **The Bill** | Measured or calculated: 2,675.17 M tokens of six members (API estimate covers Claude only), plus Ignacio's estimate of 2 M. |
 
 ## David
 
