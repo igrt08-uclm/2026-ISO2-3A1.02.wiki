@@ -18,12 +18,12 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
-| **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm |  | 😤 Frustrated | 😤 Frustrated |  |  |
-| **It3** – C3 Patients | 😎 Confident | 😎 Confident |  | 😐 Indifferent | 💪 Proud |  |  |
-| **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure |  | 😌 Calm | 😕 Confused |  |  |
-| **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious |  | 💪 Proud | 😌 Calm |  |  |
-| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated |  | 🤔 Unsure | 🤔 Unsure |  |  |
-| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud |  | 🤔 Unsure | 💪 Proud |  |  |
+| **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm |  | 😤 Frustrated | 😤 Frustrated |  | 😫 Overwhelmed |
+| **It3** – C3 Patients | 😎 Confident | 😎 Confident |  | 😐 Indifferent | 💪 Proud |  | 😫 Overwhelmed |
+| **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure |  | 😌 Calm | 😕 Confused |  | 😫 Overwhelmed |
+| **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious |  | 💪 Proud | 😌 Calm |  | 😫 Overwhelmed |
+| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated |  | 🤔 Unsure | 🤔 Unsure |  | 😫 Overwhelmed |
+| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud |  | 🤔 Unsure | 💪 Proud |  | 😫 Overwhelmed |
 | **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
 | **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
 | **It10** – C9 Statistics |  |  |  |  |  |  |  |
@@ -123,6 +123,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|
 | 11/11/2026 | It0 – Inception: project plan | 😐 Indifferent | In Iteration 0 there was no testing work yet, so my part was only the requirements and the planning meetings. I followed what the team decided, but I did not feel very involved because my discipline starts later. |
 | 11/11/2026 | It1 – C1 Access and security | 😓 Frustrated | My laptop was being repaired during most of this iteration, so I could not work as much as I wanted. I designed the tests of UC22 and the test users of the simulated SSO, but other members had to upload them and Javier wrote the tests of UC19 and UC18. At the end I added JaCoCo to the build. In the next iterations I want to design the test cases earlier and upload my own work. |
+| 16/11/2026 | It2 – It3 | 😫 Overwhelmed | My laptop came back and I designed the tests of C2 and C3 myself, but almost all the work came in the same week, together with the exams of other subjects. |
+| 25/11/2026 | It4 – It5 | 😫 Overwhelmed | The pull requests of C4 and C5 were stacked and Implementation and Testing changed the same files (E-25), so I spent many hours on merges and on tests that had to be redone. |
+| 29/11/2026 | It6 – It7 | 😫 Overwhelmed | In one weekend I tested the five patches, UC10, UC01 and the server of UC09, set up the test reports and did the manual test of UC10, with the milestone already late (E-28). |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
