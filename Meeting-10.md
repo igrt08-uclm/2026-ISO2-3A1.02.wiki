@@ -56,6 +56,31 @@
 
 7. **Any other business and next meeting.** Milestones 5 (It8) and 6 (It9) are due on 06/12.
 
+## Dependencias de la Milestone 4 y cómo corregirlas
+
+**Qué espera a qué:**
+
+| Tarea | Espera a |
+|---|---|
+| Cliente de UC10 (#195) | Que se fusione el servidor de UC10 (PR #255) y que estén sus tests |
+| UC09 (primero servidor, luego cliente) | Que UC10 esté fusionado |
+| Cliente de UC01 (#188) | Que se fusione el servidor de UC01 (#189) |
+| UC04 | Que UC01 esté fusionado |
+
+**Qué hacer, en orden:**
+
+1. **UC10 servidor:** otro miembro revisa y aprueba la PR #255, y se fusiona.
+2. **UC10 cliente:** Adam sube los tests, se abre la PR y se fusiona.
+3. **UC01 servidor:** avisar a Javier, hacer *merge* de `develop` en `feature/UC01-server` (sin *rebase*), arreglar los conflictos, comprobar con `mvn -B verify` y abrir la PR.
+4. **UC01 cliente:** lo mismo en `feature/UC01-client`, después del servidor.
+5. Después, **UC09** y **UC04**.
+
+**Cómo arreglar los conflictos:**
+
+- **Ahora, UC01 con `develop`:** solo choca `doc/plans/C6-context.md`. En las líneas de UC01 se deja el texto de la rama (quitando «tests of Adam pending», porque ya están) y en las de UC04 el de `develop`. En la rama del servidor, la línea de #188 se deja como en `develop`.
+- **Cuando UC10 esté fusionado:** UC01 chocará además en los `pom.xml`, y en el cliente también en `Main` e `IU_Welcome`. Hay que **conservar las dos partes** (los módulos y botones de UC01 y de UC10).
+- **Versiones:** UC01 y UC10 usan las dos `common` 1.14.0-SNAPSHOT y `client-c1-access` 1.2.10-SNAPSHOT. El coordinador decide qué número usa la que se fusione segunda.
+
 ## Records still missing by milestone
 State on 29/11. Please send or add what is missing ([[Self-assessment and experience]], [[Token usage]] and the real hours of [[Planification]]).
 
