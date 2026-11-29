@@ -18,12 +18,12 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
-| **It2** – C2 Configuration and integrations |  |  |  | 😤 Frustrated |  |  |  |
-| **It3** – C3 Patients |  |  |  | 😐 Indifferent |  |  |  |
-| **It4** – C4 Clinical orders |  |  |  | 😌 Calm |  |  |  |
-| **It5** – C5 Appointment planning |  |  |  | 💪 Proud |  |  |  |
-| **It6** – C6 Patient portal (part 1) |  |  |  |  |  |  |  |
-| **It7** – C7 Execution and reports |  |  |  |  |  |  |  |
+| **It2** – C2 Configuration and integrations |  | 😌 Calm |  | 😤 Frustrated |  |  |  |
+| **It3** – C3 Patients |  | 😌 Calm |  | 😐 Indifferent |  |  |  |
+| **It4** – C4 Clinical orders |  | 😌 Calm |  | 😌 Calm |  |  |  |
+| **It5** – C5 Appointment planning |  | 😌 Calm |  | 💪 Proud |  |  |  |
+| **It6** – C6 Patient portal (part 1) |  | 😌 Calm |  |  |  |  |  |
+| **It7** – C7 Execution and reports |  | 😌 Calm |  |  |  |  |  |
 | **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
 | **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
 | **It10** – C9 Statistics |  |  |  |  |  |  |  |
@@ -48,6 +48,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|
 | 25/10/2026 | It0 – Inception | 😫 Overwhelmed | There are too many rules to follow and too many issues and pages to create. It is hard to follow all the guidelines without forgetting something or making mistakes. |
 | 07/11/2026 | It1 – C1 Access and security | 😫 Overwhelmed | I did not have too much to do in Requirements in this iteration, only a couple of diagrams. Even so, I am still very stressed by how vast the project is, the delivery of 13 November and all the things we have to keep in mind. |
+| 29/11/2026 | It2 – It7 | 😌 Calm | I feel calm now. We already know how the work is done (issues, branches, pull requests and the wiki), so everything goes much faster than at the beginning. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 

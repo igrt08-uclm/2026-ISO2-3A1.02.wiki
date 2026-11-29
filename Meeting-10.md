@@ -52,6 +52,16 @@
 
 7. **Any other business and next meeting.** Milestones 5 (It8) and 6 (It9) are due on 06/12.
 
+## Records still missing by milestone
+State on 29/11. Please send or add what is missing ([[Self-assessment and experience]], [[Token usage]] and the real hours of [[Planification]]).
+
+| Milestone | Self-assessment | Tokens | Real hours |
+|---|---|---|---|
+| 1 (It1) | ✔ All | ✔ All (Ignacio only a global estimate) | ✔ All |
+| 2 (It2, It3) | Ignacio, Rodrigo, Denis, Javier, Adam | ✔ All (Ignacio only a global estimate) | ✔ All |
+| 3 (It4, It5) | Ignacio, Rodrigo, Denis, Javier, Adam | Incomplete: Rodrigo (until 18/11), Marcos (until 20/11), Javier (until 17/11), Denis (nothing after 12/11) | Ignacio, Rodrigo, Denis, Adam |
+| 4 (It6, It7) | Ignacio, Rodrigo, Marcos, Denis, Javier, Adam | Ignacio, Denis, Javier, Adam. Incomplete: Rodrigo (until 23/11), Marcos (until 26/11) | Ignacio, Denis, Javier, Adam |
+
 ## Open questions of the analysis of C6 and C7 (full list)
 
 Written by Rodrigo in the analysis of C6 ([#217](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/217), AN-C6) and C7 ([#218](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/218), AN-C7). Each point is something that C6 or C7 needs from another component, or a question for Requirements.
