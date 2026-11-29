@@ -112,15 +112,16 @@ David's cost is calculated message by message with the model of each one (Codex 
 
 ## Javier
 
-**Tool:** Claude Code. Implementation of the use cases and patches of C1, C2 and C3 (server and client), plans, issues and wiki. Counted on 17/11/2026.
+**Tool:** Claude Code. Implementation of the use cases and patches of C1, C2 and C3 (server and client), plans, issues and wiki. Counted on 29/11/2026 from the logs of Claude Code (subagents included).
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
 | It0 Plan | Opus 5.5 | 68 | 0.21 M | 7.88 M | 0.04 M |
 | It1 C1 | Opus 5.5 | 750 | 2.88 M | 256.09 M | 0.79 M |
 | It2 + It3 C2, C3 | Sonnet 5.5 (90 %), Opus 5.5 (10 %) | 924 | 6.74 M | 327.92 M | 1.03 M |
-| It4 + It5 C4, C5 (until 17/11) | Sonnet 5.5 | 7 | 0.65 M | 1.25 M | 0.01 M |
-| **Total** | | **1,749** | **10.48 M** | **593.15 M** | **1.86 M** |
+| It4 + It5 C4, C5 | Sonnet 5.5 (61 %), Opus 5.5 (26 %), Haiku 5.5 (12 %) | 829 | 5.14 M | 196.31 M | 0.79 M |
+| It6 + It7 C6, C7 | Sonnet 5.5 (63 %), Haiku 5.5 (35 %), Opus 5.5 (2 %) | 1,547 | 11.31 M | 303.03 M | 1.58 M |
+| **Total** | | **4,118** | **26.28 M** | **1,091.24 M** | **4.22 M** |
 
 ## Denis
 
