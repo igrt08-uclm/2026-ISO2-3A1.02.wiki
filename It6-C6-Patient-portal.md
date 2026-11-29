@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ✅ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | 🔄 | 🔄 |
 
 ## Requirements
 The patient sees their own scheduled appointments and confirms, cancels or asks to reschedule them (UC01); the
@@ -42,10 +42,12 @@ Analysis of UC01 and UC04 was merged in [#217](https://github.com/igrt08-uclm/20
 Design of UC01 and UC04 was merged in [#224](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/224). See the [design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-design.md), [component context](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-context.md), [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-client-design.puml) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-server-design.puml). The design plan lists the cross-component code patches needed for implementation.
 
 ## Implementation
-The use cases are not implemented yet. Patches of finished components (D-036): C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)) and C4 1.1.1 ([#251](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/251)) merged on 29/11; C5 1.2.1 ([#245](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/245)) and C2 1.1.3 ([#246](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/246)) pending.
+UC01 is in progress: server ([#189](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/189)) on [`feature/UC01-server`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/feature/UC01-server) and client ([#188](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/188)) on [`feature/UC01-client`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/feature/UC01-client), without pull requests yet. UC04 has not started.
+
+Patches of finished components (D-036), all merged on 29/11: C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)), C2 1.1.3 ([#254](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/254)), C4 1.1.1 ([#251](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/251)) and C5 1.2.1 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)).
 
 ## Testing
-*Pending.*
+The test design and the JUnit tests of UC01 are on its branches (29/11), not merged yet.
 
 ## Decisions and meetings
 - **Meetings:** [[Meeting 9]] (Sunday 22/11, the requirements of Milestone 4 start in parallel).
