@@ -79,7 +79,18 @@
 
 - **Ahora, UC01 con `develop`:** solo choca `doc/plans/C6-context.md`. En las líneas de UC01 se deja el texto de la rama (quitando «tests of Adam pending», porque ya están) y en las de UC04 el de `develop`. En la rama del servidor, la línea de #188 se deja como en `develop`.
 - **Cuando UC10 esté fusionado:** UC01 chocará además en los `pom.xml`, y en el cliente también en `Main` e `IU_Welcome`. Hay que **conservar las dos partes** (los módulos y botones de UC01 y de UC10).
-- **Versiones:** UC01 y UC10 usan las dos `common` 1.14.0-SNAPSHOT y `client-c1-access` 1.2.10-SNAPSHOT. El coordinador decide qué número usa la que se fusione segunda.
+- **Versiones:** UC01 y UC10 usan las dos `common` 1.14.0-SNAPSHOT y `client-c1-access` 1.2.10-SNAPSHOT.
+
+**Propuesta para las versiones (a decidir):** la primera que se fusione se queda con el número actual y la segunda coge el siguiente. Como UC10 ya tiene la PR abierta:
+
+| Módulo | UC10 (primera) | UC01 (segunda) |
+|---|---|---|
+| `common` | 1.14.0-SNAPSHOT | 1.15.0-SNAPSHOT |
+| `client-c1-access` | 1.2.10-SNAPSHOT | 1.2.11-SNAPSHOT |
+
+- Los módulos nuevos no cambian: C6 y C7 empiezan en 1.0.0.
+- Quien fusione segundo cambia el número en los `pom.xml` (incluido el `pom.xml` padre), actualiza los documentos que lo citen y pasa `mvn -B verify`.
+- Si el cliente de UC01 se fusionara antes que el de UC10, en `client-c1-access` se cambian los papeles.
 
 ## Records still missing by milestone
 State on 29/11. Please send or add what is missing ([[Self-assessment and experience]], [[Token usage]] and the real hours of [[Planification]]).
