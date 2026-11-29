@@ -96,6 +96,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|
 | 30/10/2026 | It0 - Inception | 🤔 Unsure | I`m not sure about my skills using Visual Paradigm yet, being the first time using it, I will do my best to learn it so I will not hold back my team |
 | 05/11/2026 | It1 - C1 Access and security | 😌 Calm | I got used to the workspace, I fell great with my team and we are all helping each other when needed |
+| 15/11/2026 | It2 – It3 | 😤 Frustrated, 💪 Proud | Visual Paradigm fought us (binary file, two copies of the project, exports), but I led the C3 design and it was merged. |
+| 25/11/2026 | It4 – It5 | 😕 Confused, 😌 Calm | The C4 design needed a second pull request because of the .vpp location; after that, reviewing Marcos's C5 design and answering the implementation questions went smoothly. |
+| 29/11/2026 | It6 – It7 | 🤔 Unsure, 💪 Proud | Moving to PlantUML changed the workflow, but I designed the whole C7 (UC10 and UC09), fixed the review in one round, and UC10 was implemented and merged on top of my design. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
