@@ -81,7 +81,7 @@ David's cost is calculated message by message with the model of each one (Codex 
 
 ## Adam
 
-**Tool:** Claude Code (personal licence, 0 € for the project, assumption A3). Test case design, JUnit tests, manual tests, defects list and PR descriptions. Counted on 25/11/2026.
+**Tool:** Claude Code (personal licence, 0 € for the project, assumption A3) for test designs, reviews and prompts; Codex (ChatGPT) from 24/11 and Antigravity (Gemini Pro licence) from 29/11 for test designs, JUnit tests, merges and wiki pages. Counted on 29/11/2026.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -90,9 +90,13 @@ David's cost is calculated message by message with the model of each one (Codex 
 | It2 + It3 C2, C3 | Opus 5.5 | 591 | 6.75 M | 233.82 M | 0.52 M |
 | It4 + It5 C4, C5 (until 17/11) | Opus 5.5 | 45 | 0.76 M | 18.52 M | 0.04 M |
 | It4 + It5 C4, C5 (cloud, 23–25/11) | Opus 5.5 95.6 %, Haiku 5.5 4.4 % | 429 | 3.03 M | 161.79 M | 0.33 M |
-| **Total** | | **1,157** | **11.30 M** | **424.84 M** | **1.00 M** |
+| It4 + It5 C4, C5 (Codex, 24–25/11) | GPT-6.2 Astra 100 % | 182 | 0.13 M | 20.61 M | 0.04 M |
+| It6 + It7 C6, C7 (cloud, 26–29/11) | Opus 5.5 99.5 %, Haiku 5.5 0.5 % | 451 | 1.84 M | 166.73 M | 0.24 M |
+| It6 + It7 C6, C7 (Codex, 26–29/11) | GPT-6.2 Sol 67.8 %, GPT-6 Luna 18.6 %, GPT-6.2 Astra 13.6 % | 816 | 1.94 M | 66.52 M | 0.25 M |
+| It6 + It7 C6, C7 (Antigravity, 29/11) | Gemini 4 Neon 54 %, Gemini 4 Hydrogen 39 %, Claude Sonnet 4.6 7 % | 222 | 1.16 M | 16.77 M | 0.16 M |
+| **Total** | | **2,828** | **16.37 M** | **695.47 M** | **1.69 M** |
 
-**Note:** the local logs of my laptop were lost when it was formatted during its repair, so the sessions run on it are not counted. During It1 most of the tests of UC22 were written by Javier with his agent (E-16), so those tokens are in his section. The cloud session of Milestone 3 only kept its logs from 23/11 to 25/11 (the container was restarted), so the work of 18–22/11 is not counted. The tests written with Codex (ChatGPT) are not counted either: it gives no local token logs.
+**Note:** the local logs of my laptop were lost when it was formatted during its repair, so the sessions run on it are not counted. During It1 most of the tests of UC22 were written by Javier with his agent (E-16), so those tokens are in his section. The cloud session of Milestone 3 only kept its logs from 23/11 to 25/11 (the container was restarted), so the work of 18–22/11 is not counted. The usage of Codex and Antigravity was counted by each tool from its own records.
 ## Rodrigo
 
 **Tool:** not stated. Table counted by their agent and sent to David on 18/11/2026, and the row of It6 + It7 on 23/11/2026; added by David because Rodrigo could not push to the wiki.
