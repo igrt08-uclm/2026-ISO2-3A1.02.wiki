@@ -13,6 +13,7 @@
 - [[Glossary]]
 - [[Self-assessment and experience]]
 - [[Testing Part]]
+  - [[Test Reports]]
 
 <details open>
 <summary><b>📁 Iterations</b></summary>
