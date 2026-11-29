@@ -28,6 +28,13 @@ Each member adds their own section below, with the table made by their agent fro
 | It4 + It5 C4, C5 | 16/11/2026 – 22/11/2026 |
 | It6 + It7 C6, C7 | 23/11/2026 – 29/11/2026 |
 
+## How we reduced the tokens
+
+- **We saw the problem.** When we counted the tokens from our logs (17/11/2026), each call re-read about 370,000 tokens of the conversation, and that re-reading was 97 % of all our tokens: we were burning them without noticing.
+- **First rules.** One task per conversation and read only what is needed (D-045, [`agents/token-efficiency.md`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/agents/token-efficiency.md)).
+- **Routing skill.** We then started to use a routing skill that chooses the model for each task: a strong model such as Opus orchestrates (plans, splits the work and checks the result) and a cheaper one such as Sonnet does the work.
+- **Not measured yet.** We have not compared the tokens or the quality before and after the skill.
+
 ## 🏆 Hall of shame
 
 > ### 🧮 Team counter: ≈ 2.52 billion tokens · ≈ $873 if it were the API (Claude users) · 0 € paid
