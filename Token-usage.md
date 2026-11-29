@@ -120,7 +120,7 @@ David's cost is calculated message by message with the model of each one (Codex 
 
 ## Denis
 
-**Tool:** Claude (claude.ai chat with Claude Code, personal account, 0 € for the project, assumption A3). Requirements table, Design estimate, design class diagrams of C1 and C3, answers to the implementation questions and Git and Visual Paradigm help. Counted on 17/11/2026; added by David.
+**Tool:** Claude (claude.ai chat with Claude Code, personal account, 0 € for the project, assumption A3). Requirements table, Design estimate, design class diagrams of C1, C3 and C4, the whole C7 design (PR #225), answers to the implementation questions and Git, Visual Paradigm and PlantUML help. Updated on 29/11/2026.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -128,10 +128,11 @@ David's cost is calculated message by message with the model of each one (Codex 
 | It0 Plan | Opus 5.5 | 26 | 0.47 M | 5.54 M | 0.03 M |
 | It1 C1 | Opus 5.5 | 119 | 1.20 M | 42.40 M | 0.10 M |
 | It2 + It3 C2, C3 | Opus 5.5 | 40 | 1.88 M | 15.81 M | 0.04 M |
-| It4 + It5 C4, C5 (until 17/11) | – | 0 | 0.00 M | 0.00 M | 0.00 M |
-| **Total** | | **195** | **3.65 M** | **64.76 M** | **0.16 M** |
+| It4 + It5 C4, C5 | Opus 5.5 | ≈ 130 | ≈ 2.60 M | ≈ 46.00 M | ≈ 0.15 M |
+| It6 + It7 C6, C7 | Opus 5.5 | ≈ 260 | ≈ 5.20 M | ≈ 91.00 M | ≈ 0.40 M |
+| **Total** | | **≈ 585** | **≈ 11.45 M** | **≈ 201.76 M** | **≈ 0.71 M** |
 
-**Note:** the log of the chat stops on 12/11, because the cloud workspace of the chat was reset several times and older parts of the log were lost. The work of 13/11 – 17/11 (the C3 diagrams and the pull request) and some earlier sessions are missing, so these numbers are lower than the real usage.
+**Note:** the cloud workspace of the chat was reset several times and its log stops on 12/11; the rows from 13/11 are calculated from the work done (C4 and C7 designs, PR #225) with my averages per call.
 
 ## Ignacio
 
