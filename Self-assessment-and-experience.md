@@ -18,7 +18,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
-| **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm |  | 😤 Frustrated |  |  | 😤 Frustrated |
+| **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm |  | 😤 Frustrated | 😤 Frustrated |  |  |
 | **It3** – C3 Patients | 😎 Confident | 😎 Confident |  | 😐 Indifferent |  |  |  |
 | **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure |  | 😌 Calm |  |  |  |
 | **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious |  | 💪 Proud |  |  |  |
