@@ -84,10 +84,10 @@ Where each requirement is built. The use case has the number of its requirement.
 | FR13 | UC13 Manage the appointment schedule | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | ✅ |
 | FR14 | UC14 Prepare the daily schedule and manage the worklists used by medical staff | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | ✅ |
 | FR15 | UC15 Manage patient waitlists | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | ✅ |
-| FR01 | UC01 View and manage own scheduled appointments | Patient | 2 | [[It6 C6 Patient portal]] | C6 Patient portal | 🔄 |
-| FR04 | UC04 Submit incident reports and satisfaction surveys | Patient | 2 | [[It6 C6 Patient portal]] | C6 Patient portal | 🔄 |
-| FR09 | UC09 Write, edit and review diagnostic reports, together with the associated medical images, for assigned patients | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | 🔄 |
-| FR10 | UC10 Record procedure execution details and document clinical or operational incidents | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | 🔄 |
+| FR01 | UC01 View and manage own scheduled appointments | Patient | 2 | [[It6 C6 Patient portal]] | C6 Patient portal | ✅ |
+| FR04 | UC04 Submit incident reports and satisfaction surveys | Patient | 2 | [[It6 C6 Patient portal]] | C6 Patient portal | ✅ |
+| FR09 | UC09 Write, edit and review diagnostic reports, together with the associated medical images, for assigned patients | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | ✅ |
+| FR10 | UC10 Record procedure execution details and document clinical or operational incidents | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | ✅ |
 | FR03 | UC03 Consult the history of own completed diagnostic procedures | Patient | 3 | It8 | C6 Patient portal | ⏳ |
 | FR05 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations and periodic check-ups | Patient | 3 | It8 | C6 Patient portal | ⏳ |
 | FR02 | UC02 Receive automatic notifications and reminders about appointments | Patient (receives) | 3 | It9 | C8 Notifications | ⏳ |

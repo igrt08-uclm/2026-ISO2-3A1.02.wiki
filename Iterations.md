@@ -13,11 +13,11 @@ taken and the meetings held. The versions and tags of every iteration are in [[T
 | ✅ | [[It1 C1 Access and security]] | C1 Access and security | UC22, UC18, UC19 | Milestone 1 | 07/11/2026 | [v0.1.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.1.0) |
 | ✅ | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | UC17, UC20 | Milestone 2 | 15/11/2026 | [v0.2.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.2.0) |
 | ✅ | [[It3 C3 Patients]] | C3 Patients | UC12 (register, modify) | Milestone 2 | 15/11/2026 | [v0.3.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.3.0) |
-| ✅ | [[It4 C4 Clinical orders]] | C4 Clinical orders | UC06, UC07 | Milestone 3 | 25/11/2026 | [v0.4.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.4.0) |
+| ✅ | [[It4 C4 Clinical orders]] | C4 Clinical orders | UC06, UC07 | Milestone 3 | 22/11/2026 → **25/11/2026** | [v0.4.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.4.0) |
 | ✅ | [[It5 C5 Appointment planning]] | C5 Appointment planning | UC13, UC15, UC14 | Milestone 3 | 22/11/2026 → **26/11/2026** | [v0.5.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.5.0) |
 | ✅ | [[It6 C6 Patient portal]] | C6 Patient portal | UC01, UC04 | Milestone 4 | 29/11/2026 → **30/11/2026** | [v0.6.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.6.0) |
 | ✅ | [[It7 C7 Execution and reports]] | C7 Execution and reports | UC10, UC09 | Milestone 4 | 29/11/2026 → **30/11/2026** | [v0.7.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.7.0) |
-| 🔄 | It8 | C6 Patient portal, C3 Patients | UC03, UC05, UC12 (discharge) | Milestone 5 | 06/12/2026 | v0.8.0 |
+| 🔄 | [[It8 C6 Portal and C3 Patients]] | C6 Patient portal, C3 Patients | UC03, UC05, UC12 (discharge) | Milestone 5 | 06/12/2026 | v0.8.0 |
 | ⏳ | It9 | C8 Notifications, C4 Clinical orders | UC02, UC08 | Milestone 6 | 06/12/2026 | v0.9.0 |
 | ⏳ | It10 | C9 Statistics | UC11, UC16, UC21 | Milestone 7 | 09/12/2026 | v0.10.0 |
 | ⏳ | It11 · Transition | Integration, deployment and user manual | — | — | before 15/12/2026 | **v1.0.0** |
@@ -42,10 +42,10 @@ gantt
     It4 C4 Clinical orders               :done,   it4, 2026-11-16, 2026-11-25
     It5 C5 Appointment planning          :done,   it5, 2026-11-16, 2026-11-26
     section Milestone 4
-    It6 C6 Patient portal                :active,        it6, 2026-11-23, 2026-11-29
-    It7 C7 Execution and reports         :active,        it7, 2026-11-23, 2026-11-29
+    It6 C6 Patient portal                :done,          it6, 2026-11-23, 2026-11-30
+    It7 C7 Execution and reports         :done,          it7, 2026-11-23, 2026-11-30
     section Milestones 5 and 6
-    It8 C6 and C3                        :        it8, 2026-11-30, 2026-12-06
+    It8 C6 and C3                        :active, it8, 2026-11-30, 2026-12-06
     It9 C8 and C4                        :        it9, 2026-11-30, 2026-12-06
     section Milestone 7
     It10 C9 Statistics                   :        it10, 2026-12-07, 2026-12-09
@@ -60,13 +60,13 @@ Each window goes from the end of the previous milestone to its own date. It1 was
 ```mermaid
 xychart-beta
     title "Hours per iteration"
-    x-axis ["It1 C1", "It2 C2", "It3 C3"]
+    x-axis ["It1 C1", "It2 C2", "It3 C3", "It4 C4", "It5 C5", "It6 C6", "It7 C7"]
     y-axis "Hours" 0 --> 60
-    bar [54.5, 24.41, 15.5]
-    line [22, 20.5, 12]
+    bar [54.5, 24.41, 15.5, 22.08, 24, 18.2, 18.3]
+    line [22, 20.5, 12, 20.2, 32.6, 23.0, 22.1]
 ```
 
-Bars: real hours · line: estimate with AI. The detail is in [[Planification]]; It1 includes the setup of the project
+Bars: real hours · line: estimate with AI. The real hours of It4 to It7 are the ones reported so far. The detail is in [[Planification]]; It1 includes the setup of the project
 (31 of its 54.5 hours are outside RADIT).
 
 ## The whole system

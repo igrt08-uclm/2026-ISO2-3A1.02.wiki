@@ -1,6 +1,6 @@
 # Iteration 7 · C7 Execution and reports
 
-← [[It6 C6 Patient portal]] · [[All iterations|Iterations]]
+← [[It6 C6 Patient portal]] · [[All iterations|Iterations]] · [[It8 C6 Portal and C3 Patients]] →
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@
 | **Versions** | C7 1.1.0 (server) / 1.1.1 (client), from 1.0.0 (UC10), 1.1.0 (UC09) and the #265 client patch |
 | **Dates** | Due 29/11/2026 · Milestone 4 |
 | **Release** | [v0.7.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.7.0) (30/11/2026); issue [#193](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/193) closed |
-| **Effort** | Estimate with AI 22.1 h ([[Planification]]) |
+| **Effort** | Estimate with AI 22.1 h · real 18.3 h so far ([[Planification]]) |
 | **Component issue** | [#193](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/193) |
 
 | Requirements | Analysis | Design | Implementation | Testing |
@@ -48,10 +48,10 @@ Patches of finished components (D-036), all merged on 29/11: C1 1.2.5 ([#249](ht
 
 
 ## Testing
-UC10: tests merged in [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255) and [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256), completed in [#268](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/268); the manual check of the client passed (comment in [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256)). UC09: tests of the server merged in [#266](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/266) and completed in [#268](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/268), and tests of the client merged in [#273](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/273), whose manual check passed (comment of Testing). With the code merged on 30/11, `server-c7-reports` has 138 tests (98.6 % of lines, 98.7 % of branches) and `client-c7-reports` 74 tests (99.6 % of lines, 94.0 % of branches).
+UC10: tests merged in [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255) and [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256), completed in [#268](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/268); the manual check of the client passed (comment in [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256)). UC09: tests of the server merged in [#266](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/266) and completed in [#268](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/268), and tests of the client merged in [#273](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/273), whose manual check passed (comment of Testing). With `v0.7.0`, `server-c7-reports` has 138 tests (98.6 % of lines, 98.7 % of branches) and `client-c7-reports` 88 tests (99.6 % of lines, 95.2 % of branches). They include the cases TC7P-01 to 14 of the patch 1.1.1 ([test design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C7-patch-1.1.1-test-design.md)), merged in [#306](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/306), whose manual check passed (comment of Testing).
 
 
 ## Decisions and meetings
 - **Meetings:** [[Meeting 9]] (Sunday 22/11, the requirements of Milestone 4 start in parallel) · [[Meeting 10]] (Sunday 29/11, state of Milestone 4 and manual test of UC10).
 
-← [[It6 C6 Patient portal]] · [[All iterations|Iterations]]
+← [[It6 C6 Patient portal]] · [[All iterations|Iterations]] · [[It8 C6 Portal and C3 Patients]] →

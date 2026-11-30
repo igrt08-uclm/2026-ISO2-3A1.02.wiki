@@ -10,7 +10,7 @@
 | **Versions** | C5 1.0.0 (UC13) → 1.1.0 (UC15) → 1.2.0 (UC14) |
 | **Dates** | Due 22/11/2026 → **26/11/2026** · Milestone 3 |
 | **Release** | [v0.5.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.5.0) (26/11/2026) |
-| **Effort** | Estimate with AI 32.6 h ([[Planification]]) |
+| **Effort** | Estimate with AI 32.6 h · real 24 h so far ([[Planification]]) |
 | **Component issue** | [#138](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/138) |
 
 | Requirements | Analysis | Design | Implementation | Testing |

@@ -24,9 +24,9 @@
 - ✅ [[It3 · C3 Patients|It3 C3 Patients]]
 - ✅ [[It4 · C4 Clinical orders|It4 C4 Clinical orders]]
 - ✅ [[It5 · C5 Appointments|It5 C5 Appointment planning]]
-- 🔄 [[It6 · C6 Patient portal|It6 C6 Patient portal]]
-- 🔄 [[It7 · C7 Execution and reports|It7 C7 Execution and reports]]
-- 🔄 [[It8 · C6 Portal and C3 Patients|Iterations]]
+- ✅ [[It6 · C6 Patient portal|It6 C6 Patient portal]]
+- ✅ [[It7 · C7 Execution and reports|It7 C7 Execution and reports]]
+- 🔄 [[It8 · C6 Portal and C3 Patients|It8 C6 Portal and C3 Patients]]
 - ⏳ [[It9 · C8 Notifications and C4|Iterations]]
 - ⏳ [[It10 · C9 Statistics|Iterations]]
 

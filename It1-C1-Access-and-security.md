@@ -134,7 +134,7 @@ The CI build of the release ([#86](https://github.com/igrt08-uclm/2026-ISO2-3A1.
 | CI build green on the release ([#86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)) | ✅ |
 | Coverage ≥ 80 % of lines and 70 % of branches in every module (D-033) | ✅ measured afterwards (the check did not exist yet) |
 | Every pull request approved by a member who is not its author (D-001); the release by the coordinator (D-038) | ✅ |
-| Javadoc in every class and public method (D-034) | ❌ pending: C1 was written before the rule ([#150](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/150)) |
+| Javadoc in every class and public method (D-034) | ✅ added after the release, on 21/11, in [#171](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/171) ([#150](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/150)): C1 was written before the rule |
 | Design diagrams aligned with the code ([#98](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/98), [#145](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/145)) | ✅ |
 
 ## Decisions and meetings

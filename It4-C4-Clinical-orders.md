@@ -10,7 +10,7 @@
 | **Versions** | Planned: C4 1.0.0 (UC06) → 1.1.0 (UC07) |
 | **Dates** | Due 22/11/2026 · Milestone 3 |
 | **Release** | [v0.4.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.4.0) ([#234](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/234)), 25/11/2026 |
-| **Effort** | Estimate with AI 20.2 h ([[Planification]]) |
+| **Effort** | Estimate with AI 20.2 h · real 22.08 h so far ([[Planification]]) |
 | **Component issue** | [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) |
 
 | Requirements | Analysis | Design | Implementation | Testing |
