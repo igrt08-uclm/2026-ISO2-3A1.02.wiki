@@ -75,7 +75,7 @@ Bars: real hours · line: estimate with AI. The detail is in [[Planification]]; 
 Every use case of the iterations done so far, with its actors. *User* holds the login, and the roles inherit
 from it (D-004); *Physician* inherits from *Patient*.
 
-<a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.jpg" alt="General use case diagram" width="800"/></a>
+<a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.png"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.png" alt="General use case diagram" width="800"/></a>
 
 <sub>Click the image to open it at full size.</sub>
 

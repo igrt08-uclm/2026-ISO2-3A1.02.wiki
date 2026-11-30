@@ -22,7 +22,7 @@ They are maintained as modular PlantUML (`.puml`) files in [`doc/use-cases/`](ht
 
 ### All the use cases
 
-<a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.jpg" alt="General use case diagram" width="800"/></a>
+<a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.png"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-general.png" alt="General use case diagram" width="800"/></a>
 
 <sub>Click an image to open it at full size.</sub>
 
@@ -32,7 +32,8 @@ They are maintained as modular PlantUML (`.puml`) files in [`doc/use-cases/`](ht
 |:---:|:---:|
 | <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-1.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-1.jpg" alt="C1" width="420"/></a><br>**[[C1 Access and security\|It1 C1 Access and security]]** | <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-2.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-2.jpg" alt="C2" width="420"/></a><br>**[[C2 Configuration and integrations\|It2 C2 Configuration and integrations]]** |
 | <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-3.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-3.jpg" alt="C3" width="420"/></a><br>**[[C3 Patients\|It3 C3 Patients]]** | <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-4.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-4.jpg" alt="C4" width="420"/></a><br>**[[C4 Clinical orders\|It4 C4 Clinical orders]]** |
-| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-5.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-5.jpg" alt="C5" width="420"/></a><br>**[[C5 Appointment planning\|It5 C5 Appointment planning]]** | |
+| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-5.jpg"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/uc-component-5.jpg" alt="C5" width="420"/></a><br>**[[C5 Appointment planning\|It5 C5 Appointment planning]]** |<a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/C6-use-cases.png"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/C6-use-cases.png" alt="C6" width="420"/></a><br>**[[C6 Patient portal\|It6 C6 Patient portal]]** |
+| <a href="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/C7-use-cases.png"><img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/C7-use-cases.png" alt="C7" width="420"/></a><br>**[[C7 Execution and reports\|It7 C7 Execution and reports]]** | |
 
 ## Use case specifications
 
