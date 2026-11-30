@@ -7,9 +7,9 @@
 | **Phase** | Construction |
 | **Component** | C7 Execution and reports |
 | **Use cases** | UC10 Record procedure execution details and document incidents (FR10) · UC09 Write, edit and review diagnostic reports (FR09) |
-| **Versions** | C7 1.0.0 (UC10) → 1.1.0 (UC09); client 1.1.1 with the patch #265, pending |
+| **Versions** | C7 1.1.0 (server) / 1.1.1 (client), from 1.0.0 (UC10), 1.1.0 (UC09) and the #265 client patch |
 | **Dates** | Due 29/11/2026 · Milestone 4 |
-| **Release** | v0.7.0 (pending; includes the C7 1.1.1 client patch) |
+| **Release** | [v0.7.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.7.0) (30/11/2026); issue [#193](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/193) closed |
 | **Effort** | Estimate with AI 22.1 h ([[Planification]]) |
 | **Component issue** | [#193](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/193) |
 
@@ -42,7 +42,7 @@ Analysis of UC10 and UC09 was merged in [#218](https://github.com/igrt08-uclm/20
 Design of UC10 and UC09 was merged in [#225](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/225). See the [design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C7-design.md), [component context](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C7-context.md), [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C7-client-design.puml) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C7-server-design.puml). The design plan lists the cross-component code patches needed for implementation.
 
 ## Implementation
-UC10 was merged on 29/11: server ([#196](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/196)) in [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255) and client ([#195](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/195)) in [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256). UC09: server ([#199](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/199)) merged on 29/11 in [#266](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/266), and client ([#198](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/198)) merged on 30/11 in [#273](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/273). The patch C7 1.1.1 of the UC10 client ([#265](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/265)) is pending: the tests are in 7390fd8 and the code is pending. `v0.6.0` published C7 server 1.1.0 / client 1.0.0; `v0.7.0` will publish the client 1.1.1.
+UC10 was merged on 29/11: server ([#196](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/196)) in [#255](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/255) and client ([#195](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/195)) in [#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256). UC09: server ([#199](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/199)) merged on 29/11 in [#266](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/266), and client ([#198](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/198)) merged on 30/11 in [#273](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/273). The patch C7 1.1.1 of the UC10 client ([#265](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/265)) is merged in [#306](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/306): the tests are in 7390fd8 and the code in d574650. `v0.6.0` published C7 server 1.1.0 / client 1.0.0; `v0.7.0` published C7 server 1.1.0 / client 1.1.1 and was tagged on 30/11 ([PR #311](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/311)).
 
 Patches of finished components (D-036), all merged on 29/11: C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)), C2 1.1.3 ([#254](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/254)), C3 1.0.2 ([#250](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/250)) and C5 1.2.1 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)).
 

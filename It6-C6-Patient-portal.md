@@ -9,7 +9,7 @@
 | **Use cases** | UC01 View and manage own scheduled appointments (FR01) · UC04 Submit incident reports and satisfaction surveys (FR04). UC03 and UC05 come in Iteration 8 |
 | **Versions** | Planned: C6 1.0.0 (UC01) → 1.1.0 (UC04) |
 | **Dates** | Due 29/11/2026 · Milestone 4 |
-| **Release** | [v0.6.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.6.0) (30/11/2026) |
+| **Release** | [v0.6.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.6.0) (30/11/2026); issue [#186](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/186) closed |
 | **Effort** | Estimate with AI 23.0 h ([[Planification]]) |
 | **Component issue** | [#186](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/186) |
 

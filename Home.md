@@ -10,7 +10,7 @@ This wiki is the reading guide of the project: every plan, record and decision i
 ## Where we are
 | | |
 |---|---|
-| **Current phase** | Iterations 1 to 6 released: v0.1.0 (C1 Access and security), v0.2.0 (C2 Configuration and integrations), v0.3.0 (C3 Patients), v0.4.0 (C4 Clinical orders), v0.5.0 (C5 Appointment planning) and v0.6.0 (C6 Patient portal, 30 November). Milestone 4 (C6 Patient portal, C7 Execution and reports), due 29 November and late: v0.6.0 carries C6 complete and the C7 work merged in parallel (UC10 and the UC09 server); the patch C7 1.1.1 ([#265](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/265)) and v0.7.0 are pending |
+| **Current phase** | Iterations 1 to 7 released: v0.1.0 (C1 Access and security), v0.2.0 (C2 Configuration and integrations), v0.3.0 (C3 Patients), v0.4.0 (C4 Clinical orders), v0.5.0 (C5 Appointment planning), v0.6.0 (C6 Patient portal) and v0.7.0 (C7 Execution and reports, 30 November). Milestone 4 is complete: v0.7.0 includes UC10, UC09 and the C7 client patch 1.1.1 ([#265](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/265), [#306](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/306)). Next: Milestone 5 (It8: C6 UC03/UC05 and C3 UC12 discharge), due 6 December, for v0.8.0 |
 | **Project plan** | 13 November 2026 (Theory Assignment 1) |
 | **Final delivery** | 15 December 2026 |
 | **Latest meeting** | [[Meeting 10]] – 29 November 2026 |
