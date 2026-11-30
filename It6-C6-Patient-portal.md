@@ -9,7 +9,7 @@
 | **Use cases** | UC01 View and manage own scheduled appointments (FR01) · UC04 Submit incident reports and satisfaction surveys (FR04). UC03 and UC05 come in Iteration 8 |
 | **Versions** | Planned: C6 1.0.0 (UC01) → 1.1.0 (UC04) |
 | **Dates** | Due 29/11/2026 · Milestone 4 |
-| **Release** | v0.6.0 (pending) |
+| **Release** | [v0.6.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.6.0) (30/11/2026) |
 | **Effort** | Estimate with AI 23.0 h ([[Planification]]) |
 | **Component issue** | [#186](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/186) |
 
@@ -46,6 +46,8 @@ UC01 was merged on 29/11: server ([#189](https://github.com/igrt08-uclm/2026-ISO
 
 Patches of finished components (D-036), all merged on 29/11: C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)), C2 1.1.3 ([#254](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/254)), C4 1.1.1 ([#251](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/251)) and C5 1.2.1 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)).
 
+
+v0.6.0 was tagged on 30/11/2026 from `b7ef516` ([PR #303](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/303)). Because C7 was merged in parallel, the release also carries C7 UC10 (server and client) and the UC09 server; the UC09 client and the C7 1.1.1 patch are in v0.7.0.
 
 ## Testing
 UC01: test designs and JUnit tests of the server ([#257](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/257)) and the client ([#264](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/264)). UC04: the same for the server ([#270](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/270)) and the client ([#271](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/271)). With the code of `develop` on 30/11 (`b7ef516`), `server-c6-portal` has 91 tests (100 % of lines and branches) and `client-c6-portal` 62 tests (96.1 % of lines, 75.7 % of branches).
