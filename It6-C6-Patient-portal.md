@@ -23,7 +23,7 @@ admissions staff do the rebooking in C5. The patient also sends incident reports
 satisfaction surveys on past ones (UC04). Started in parallel with the end of Milestone 3, as agreed in
 [[Meeting 9]] ([#179](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/179)).
 
-The C6 use-case diagram was merged in [#211](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211). The [PlantUML source](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C6-use-cases.puml) is available on `develop`, with a rendered PNG below.
+The C6 use-case diagram was merged in [#211](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/211). The [PlantUML source](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C6-use-cases.puml) is available on `develop`, with a rendered PNG below. It also shows UC03 and UC05, of Iteration 8, added in [#297](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/297).
 
 ![C6 use-case diagram](C6-use-cases.png)
 
