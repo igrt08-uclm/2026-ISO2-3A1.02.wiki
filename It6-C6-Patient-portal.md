@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ✅ | 🔄 | 🔄 |
+| ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Requirements
 The patient sees their own scheduled appointments and confirms, cancels or asks to reschedule them (UC01); the
@@ -42,13 +42,13 @@ Analysis of UC01 and UC04 was merged in [#217](https://github.com/igrt08-uclm/20
 Design of UC01 and UC04 was merged in [#224](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/224). See the [design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-design.md), [component context](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-context.md), [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-client-design.puml) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-server-design.puml). The design plan lists the cross-component code patches needed for implementation.
 
 ## Implementation
-The server of UC01 ([#189](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/189)) was merged on 29/11 in [#257](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/257). The client ([#188](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/188)) is on [`feature/UC01-client`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/feature/UC01-client). UC04 has not started.
+UC01 was merged on 29/11: server ([#189](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/189)) in [#257](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/257) and client ([#188](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/188)) in [#264](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/264). UC04: server ([#192](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/192)) merged on 29/11 in [#270](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/270), and client ([#191](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/191)) merged on 30/11 in [#271](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/271).
 
 Patches of finished components (D-036), all merged on 29/11: C1 1.2.5 ([#249](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/249)), C2 1.1.3 ([#254](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/254)), C4 1.1.1 ([#251](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/251)) and C5 1.2.1 ([#253](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/253)).
 
 
 ## Testing
-UC01 server: test design (46 cases) and JUnit tests merged in [#257](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/257); `server-c6-portal` 100 % of lines and branches. The tests of the client are on its branch, not merged yet.
+UC01: test designs and JUnit tests of the server ([#257](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/257)) and the client ([#264](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/264)). UC04: the same for the server ([#270](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/270)) and the client ([#271](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/271)). With the code of `develop` on 30/11 (`b7ef516`), `server-c6-portal` has 91 tests (100 % of lines and branches) and `client-c6-portal` 62 tests (96.1 % of lines, 75.7 % of branches).
 
 
 ## Decisions and meetings

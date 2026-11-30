@@ -46,6 +46,7 @@ Each specification is in its issue (description, alternative scenarios and accep
 | C2 | UC17 Configure system parameters and exam catalogue | #38 | #39 | #40 |
 | C2 | UC20 Configure integrations with other hospital systems | #41 | #42 | #43 |
 | C3 | UC12 Manage patient demographic data (register and modify) | #44 | #45 | #46 |
+| C3 | UC12 Manage patient demographic data (discharge) | #280 | #281 | #282 |
 | C4 | UC06 Order a diagnostic procedure | #66 | #67 | #68 |
 | C4 | UC07 Order periodic follow-up procedures | #69 | #70 | #71 |
 | C4 | UC08 Track own orders and consult execution schedules | #72 | #73 | #74 |
@@ -56,6 +57,12 @@ Each specification is in its issue (description, alternative scenarios and accep
 | C6 | UC04 Submit incident reports and satisfaction surveys | #190 | #191 | #192 |
 | C7 | UC10 Record procedure execution details and document incidents | #194 | #195 | #196 |
 | C7 | UC09 Write, edit and review diagnostic reports | #197 | #198 | #199 |
+| C6 | UC03 Consult the history of own completed diagnostic procedures | #274 | #275 | #276 |
+| C6 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations | #277 | #278 | #279 |
+| C8 | UC02 Receive automatic notifications and reminders about appointments | #284 | #285 | #286 |
+| C9 | UC11 Consult operational metrics about own orders | #288 | #289 | #290 |
+| C9 | UC16 Generate operational reports on schedule occupancy rates | #291 | #292 | #293 |
+| C9 | UC21 Generate global statistics and usage reports | #294 | #295 | #296 |
 
 The analysis and design of Iteration 1 are in the [analysis decisions](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-IT1-DECISIONS.md) and the [approved design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design).
 
@@ -71,11 +78,11 @@ Where each requirement is built. The use case has the number of its requirement.
 | FR17 | UC17 Configure system parameters | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
 | FR20 | UC20 Configure and manage integration with other hospital systems | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
 | FR12 | UC12 Manage patient demographic data | Admissions staff | 2 | [[It3 C3 Patients]] (register, modify) · It8 (discharge) | C3 Patients | ✅ |
-| FR06 | UC06 Order a diagnostic procedure | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | 🔄 |
-| FR07 | UC07 Order periodic follow-up procedures with a defined recurrence interval; the system generates the future scheduling needs automatically | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | 🔄 |
-| FR13 | UC13 Manage the appointment schedule | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
-| FR14 | UC14 Prepare the daily schedule and manage the worklists used by medical staff | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
-| FR15 | UC15 Manage patient waitlists | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | 🔄 |
+| FR06 | UC06 Order a diagnostic procedure | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | ✅ |
+| FR07 | UC07 Order periodic follow-up procedures with a defined recurrence interval; the system generates the future scheduling needs automatically | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | ✅ |
+| FR13 | UC13 Manage the appointment schedule | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | ✅ |
+| FR14 | UC14 Prepare the daily schedule and manage the worklists used by medical staff | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | ✅ |
+| FR15 | UC15 Manage patient waitlists | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | ✅ |
 | FR01 | UC01 View and manage own scheduled appointments | Patient | 2 | [[It6 C6 Patient portal]] | C6 Patient portal | 🔄 |
 | FR04 | UC04 Submit incident reports and satisfaction surveys | Patient | 2 | [[It6 C6 Patient portal]] | C6 Patient portal | 🔄 |
 | FR09 | UC09 Write, edit and review diagnostic reports, together with the associated medical images, for assigned patients | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | 🔄 |
