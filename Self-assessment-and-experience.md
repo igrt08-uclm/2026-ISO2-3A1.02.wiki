@@ -18,12 +18,12 @@ Compulsory according to the project wording (page 7): every member writes an ind
 |---|---|---|---|---|---|---|---|
 | **It0** – Inception: project plan |😤 Frustrated| 😫 Overwhelmed | 😰 Anxious | 🤔 Unsure | 🤔 Unsure | 😕 Confused |😐 Indifferent |
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
-| **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm |  | 😤 Frustrated | 😤 Frustrated | 😌 Calm | 😫 Overwhelmed |
-| **It3** – C3 Patients | 😎 Confident | 😎 Confident |  | 😐 Indifferent | 💪 Proud | 😌 Calm | 😫 Overwhelmed |
-| **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure |  | 😌 Calm | 😕 Confused | 😫 Overwhelmed | 😫 Overwhelmed |
-| **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious |  | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
-| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated |  | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
-| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud |  | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
+| **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm | 😤 Frustrated | 😤 Frustrated | 😤 Frustrated | 😌 Calm | 😫 Overwhelmed |
+| **It3** – C3 Patients | 😎 Confident | 😎 Confident | 😤 Frustrated | 😐 Indifferent | 💪 Proud | 😌 Calm | 😫 Overwhelmed |
+| **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure | 😌 Calm | 😌 Calm | 😕 Confused | 😫 Overwhelmed | 😫 Overwhelmed |
+| **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
+| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
+| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
 | **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
 | **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
 | **It10** – C9 Statistics |  |  |  |  |  |  |  |
@@ -65,7 +65,10 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
 | 28/10/2026 | Analysis | 😰 Anxious | I feel anxious because there are several things which I have never dealt with before. I think it is because I am a bit afraid and lost. But I also think things will change along the way. |
-| 13/11/2026 | It1 Analysis | 💪 Proud | I feel proud because I like my team and I feel we are working as champions. I also think we are getting better with the project and we start knowing how should we work. | 
+| 13/11/2026 | It1 Analysis | 💪 Proud | I feel proud because I like my team and I feel we are working as champions. I also think we are getting better with the project and we start knowing how should we work. |
+| 30/11/2026 | It2 – It3 | 😤 Frustrated | I analysed C2 and C3 in the same iteration, but I lost access to GitHub because of the two-factor verification and could not upload my analysis until the team helped me (#87). |
+| 30/11/2026 | It4 – It5 | 😌 Calm | The analysis was already routine, so C4 and C5 went smoothly (#152, #154), and I proposed recording the physician who asks for a clinical order (AN-C4 D31). |
+| 30/11/2026 | It6 – It7 | 😎 Confident | I finished the analysis of C6 and C7 and fixed message 8 of UC06 (#216–#218), so Analysis is ahead of the other disciplines. I still have to close #178. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
