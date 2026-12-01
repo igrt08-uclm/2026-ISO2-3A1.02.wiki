@@ -31,4 +31,4 @@ The second part of the lab project also covers maintenance (#308).
 
 - [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/322): draft under review in pull request #322; it will be `doc/maintenance-plan.md` once merged.
 - Maintenance report with PMD and SpotBugs (#323): `mvn -Pmaintenance clean verify`.
-- Preventive maintenance of duplicated code and SpotBugs findings: [#325](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/325).
+- Preventive maintenance ([#325](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/325), 1 December 2026): SpotBugs findings from 50 to 0, PMD from 4 to 2 and duplicated blocks from 11 to 1 (the one of C6 is pending).
