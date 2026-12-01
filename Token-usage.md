@@ -38,8 +38,8 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 2.69 billion tokens · ≈ $957 if it were the API (Claude users) · 0 € paid
-> About 75 times the 36 M tokens estimated in D-026, now with all seven members counted.
+> ### 🧮 Team counter: ≈ 2.96 billion tokens · ≈ $1,005 if it were the API (Claude users) · 0 € paid
+> About 82 times the 36 M tokens estimated in D-026, now with all seven members counted.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
@@ -56,18 +56,18 @@ David's cost is calculated message by message with the model of each one (Codex 
 
 | # | Member | Total | If it were the API | Title | Why |
 |:---:|---|---:|---:|---|---|
-| 🥇 | David | 1,184.08 M | ≈ $488 | 🔥 **The Token Furnace** | One conversation for more than a month, and then many more. The model re-reads about 335,000 tokens at a time, more than 3,500 times. The cached input alone is 12 times everything Rodrigo used. The planet thanks you. |
+| 🥇 | David | 1,454.29 M | ≈ $536 | 🔥 **The Token Furnace** | One conversation for more than a month, and then many more. The model re-reads about 300,000 tokens at a time, more than 4,600 times. The cached input alone is 15 times everything Rodrigo used. The planet thanks you. |
 | 🥈 | Javier | 605.49 M | ≈ $153 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
 | 🥉 | Adam | 437.14 M | ≈ $161 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
 | 4 | Denis | ≈ 213.92 M | ≈ $112 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that the logs stop on 12/11 and the later rows are calculated from the work done. Officially fourth; in reality, nobody knows. Not even Denis. |
 | 5 | Marcos | 153.00 M | – | 🐝 **The Swarm Commander** | Emerged from the shadows with 1,104 calls across Antigravity CLI and multi-agent swarms to tame Visual Paradigm XML, C5 design and C4/C5 PR reviews. Uses Gemini models (not in the Claude API price table). |
 | 6 | Rodrigo | 95.83 M | ≈ $42 | 🦥 **Lazy Person / The Energy Saver Mode** | 449 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| **Σ** | **Team** | **≈ 2,691.46 M** | **≈ $957** | 🧮 **The Bill** | Measured or calculated: 2,689.46 M tokens of six members (API estimate covers Claude only), plus Ignacio's estimate of 2 M. |
+| **Σ** | **Team** | **≈ 2,961.67 M** | **≈ $1,005** | 🧮 **The Bill** | Measured or calculated: 2,959.67 M tokens of six members (API estimate covers Claude only), plus Ignacio's estimate of 2 M. |
 
 ## David
 
-**Tool:** Claude Code and, since 24/11, Codex (personal licences, 0 € for the project, assumption A3). Minutes, wiki, decisions, reviews, requirements, diagrams and the testing repositories. Exact counts from the local session logs, up to 29/11/2026.
+**Tool:** Claude Code and, since 24/11, Codex (personal licences, 0 € for the project, assumption A3). Minutes, wiki, decisions, reviews, requirements, diagrams and the testing repositories. Exact counts from the local session logs, up to 01/12/2026.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -76,9 +76,10 @@ David's cost is calculated message by message with the model of each one (Codex 
 | It1 C1 | Opus 5.5 | 659 | 11.02 M | 302.02 M | 1.10 M |
 | It2 + It3 C2, C3 | Opus 5.5 (84 %), Fable 5.2 (9 %), Fable 5.1 (7 %) | 762 | 8.51 M | 281.27 M | 0.74 M |
 | It4 + It5 C4, C5 | Opus 5.5 | 742 | 3.91 M | 178.14 M | 0.59 M |
-| It6 + It7 C6, C7 (until 29/11, Claude Code) | Opus 5.5 (67 %), Sonnet 5.5 (27 %), Sonnet 5 (6 %) | 584 | 3.17 M | 91.97 M | 0.54 M |
+| It6 + It7 C6, C7 (until 29/11, Claude Code) | Sonnet 5.5 (65 %), Opus 5.5 (32 %), Sonnet 5 (3 %) | 1,234 | 5.54 M | 237.05 M | 1.14 M |
 | It6 + It7 C6, C7 (24–29/11, Codex) | gpt-6.2-sol (90 %), codex-auto-review (10 %) | 272 | 1.39 M | 36.27 M | 0.07 M |
-| **Total** | | **3,572** | **38.32 M** | **1,142.01 M** | **3.75 M** |
+| It8 C3, C6 (30/11 – 01/12) | Sonnet 5.5 | 407 | 2.46 M | 119.33 M | 0.37 M |
+| **Total** | | **4,629** | **43.15 M** | **1,406.42 M** | **4.72 M** |
 
 ## Adam
 
