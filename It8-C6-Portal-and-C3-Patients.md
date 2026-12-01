@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | ⏳ | ⏳ |
 
 ## Requirements
 The requirements of the three use cases were agreed on 30/11 by Requirements and the Coordinator; the scenarios are in each issue.
@@ -40,10 +40,14 @@ Patches of finished components that these use cases need (D-036):
 | C5 1.2.2: cancel the appointments and waitlist entries of a discharged patient (version to be confirmed) | UC12 | [#302](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/302) |
 
 ## Analysis
-Pending.
+Analysis of UC03 and UC05 was merged in [#315](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/315) and of the discharge of UC12 in [#316](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/316), both on 30/11. See [AN-C6-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C6-DECISIONS.md) (D68–D75) and [AN-C2-C3-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-C2-C3-DECISIONS.md) (D76–D80), with the sequence diagrams of [UC03](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC03-procedure-history-sequence.puml), [UC05](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC05-follow-up-guidelines-sequence.puml) and [UC12](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC12-manage-patients-sequence.puml). In the same iteration, [#314](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/314) recorded in the analysis of C4 the physician who asks for each order ([#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178), AN-C4 D31).
 
 ## Design
-Pending.
+Design of UC03 and UC05 was merged in [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317) ([design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-design.md), C6 [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-client-design.png) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-server-design.png)) and design of the discharge of UC12 in [#318](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/318) ([design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C3-design.md), C3 [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C3-client-design.png) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C3-server-design.png)), both on 30/11. The contracts that the discharge needs from C4 and C5 are in their diagrams.
+
+Open points:
+- The reads that UC03 and UC05 need from C7 and C4, and the imaging contract of C2, still need their patch issues and the approval of each owner (D-036); see the review of [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317).
+- What happens to a reschedule request whose appointment is cancelled by a discharge is still a question for Requirements (AN-C2-C3 D79). In this design it does not change.
 
 ## Implementation
 Pending.

@@ -88,8 +88,8 @@ Where each requirement is built. The use case has the number of its requirement.
 | FR04 | UC04 Submit incident reports and satisfaction surveys | Patient | 2 | [[It6 C6 Patient portal]] | C6 Patient portal | ✅ |
 | FR09 | UC09 Write, edit and review diagnostic reports, together with the associated medical images, for assigned patients | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | ✅ |
 | FR10 | UC10 Record procedure execution details and document clinical or operational incidents | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | ✅ |
-| FR03 | UC03 Consult the history of own completed diagnostic procedures | Patient | 3 | It8 | C6 Patient portal | ⏳ |
-| FR05 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations and periodic check-ups | Patient | 3 | It8 | C6 Patient portal | ⏳ |
+| FR03 | UC03 Consult the history of own completed diagnostic procedures | Patient | 3 | It8 | C6 Patient portal | 🔄 |
+| FR05 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations and periodic check-ups | Patient | 3 | It8 | C6 Patient portal | 🔄 |
 | FR02 | UC02 Receive automatic notifications and reminders about appointments | Patient (receives) | 3 | It9 | C8 Notifications | ⏳ |
 | FR08 | UC08 Track the fulfillment status of own orders and consult the available execution schedules | Physician | 3 | It9 | C4 Clinical orders | ⏳ |
 | FR11 | UC11 Consult operational metrics about own orders | Physician | 4 | It10 | C9 Statistics | ⏳ |
