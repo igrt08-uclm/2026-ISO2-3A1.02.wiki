@@ -43,7 +43,7 @@ Each member adds their own section below, with the table made by their agent fro
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
-*If it were the API*: what the same tokens would cost on the Claude API, in US dollars per million tokens (November 2026). We paid 0 €: Copilot comes with the UCLM licence and the other agents are personal licences (A3, D-034).
+*If it were the API*: what the same tokens would cost on the API of the company of each model, in US dollars per million tokens (standard rates of November 2026). We paid 0 €: Copilot comes with the UCLM licence and the other agents are personal licences (A3, D-034).
 
 | Model | Input | Cache write (≈ 1.25 × input) | Cache read | Output |
 |---|---:|---:|---:|---:|
@@ -51,8 +51,18 @@ Ranked by total tokens (new input + cached input + output). Updated when someone
 | Sonnet 5.5 | $2 | $2.50 | $0.10 | $10 |
 | Fable 5.2 | $8 | $10 | $0.20 | $40 |
 | Fable 5.1 | $10 | $12.50 | $1 | $50 |
+| GPT-6.2 Astra | $8 | $10 | $0.40 | $40 |
+| GPT-6.2 Sol | $2 | $2.50 | $0.10 | $10 |
+| GPT-6 Luna | $0.10 | $0.125 | $0.01 | $0.50 |
+| Gemini 4 Carbon | $2 | – | $0.10 | $10 |
+| Gemini 4 Neon | $3 | – | $0.15 | $15 |
+| Gemini 4 Hydrogen | $1.50 | – | $0.075 | $7.50 |
+| Gemini 3.8 Flash | $0.75 | – | $0.075 | $3.75 |
+| Gemini 3.5 Flash-Lite | $0.30 | – | $0.03 | $2.50 |
 
-David's cost is calculated message by message with the model of each one (Codex and Sonnet 5 are not in the price table and are not priced); the others, iteration by iteration with the models of their tables (when an iteration mixes models, by their share of the output).
+Sources, checked on 01/12/2026: [OpenAI](https://developers.openai.com/api/docs/pricing) and [Gemini](https://ai.google.dev/gemini-api/docs/pricing) price pages. OpenAI prices are for short contexts. From 01/12/2026 Gemini 4 Carbon costs $4, $0.20 and $20; the price of Gemini 3.8 Flash is introductory until 31/12/2026. Gemini has no cache write price in this table.
+
+David's cost is calculated message by message with the model of each one (Codex and Sonnet 5 are not priced); the others, iteration by iteration with the models of their tables (when an iteration mixes models, by their share of the output). The costs of the ranking still count the Claude models only: the OpenAI and Gemini prices have not been applied to them yet, and `codex-auto-review` has no price in these pages.
 
 | # | Member | Total | If it were the API | Title | Why |
 |:---:|---|---:|---:|---|---|
