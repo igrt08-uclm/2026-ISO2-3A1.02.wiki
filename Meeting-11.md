@@ -18,7 +18,10 @@
    - Roles: who requests, accepts or rejects, plans and implements a change.
    - Impact and cost analysis, acceptance tests and documentation of each change.
    - What we record for each change: type, location, size, effort, root cause and lessons.
-4. **Maintainability.** Indicators to report, and what to do with the duplicated code found (one issue per change, who and when). Whether to add a tool such as PMD: ask the professor first what the practice of T.05 requires.
+4. **Maintainability.** Indicators to report, and what to do with the duplicated code found (one issue per change, who and when).
+   - Maven report with PMD and SpotBugs ([#323](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/323)): approve the new tools; ask the professor what the practice of T.05 requires.
+   - Unused code removed in C5 ([#324](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/324)): who approves it and whether the C5 versions are raised.
+   - Duplicated code and SpotBugs findings still open.
 5. **Proposed decision D-049, maintenance process:** points 3 and 4.
 6. **Course guidelines document** (`doc/guidelines.md`, [#321](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/321)): review, agree to follow it and decide whether `AGENTS.md` links it.
 7. **Final delivery (15 December).** Add the testing plan and the maintenance plan to It11 in [[Iterations]] and [[Traceability and releases]]; who writes the user manual.
