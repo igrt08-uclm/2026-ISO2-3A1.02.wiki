@@ -40,6 +40,8 @@ This wiki is the reading guide of the project: every plan, record and decision i
 - [Effort spreadsheet](https://docs.google.com/spreadsheets/d/1bkVS8IKEQhBJjI7nlQjtzXkywqMT65zWisyTdbrx0qE/edit): estimate per iteration and per use case
 - Official UML models in PlantUML (D-046): [use cases](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/use-cases), [analysis](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/analysis) and [approved design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/design)
 - [Javadoc](https://igrt08-uclm.github.io/2026-ISO2-3A1.02/) of all the modules, published from `develop` (D-034)
+- [Course guidelines](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/guidelines.md): checklist of what the course lessons ask for
+- [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/322): draft under review in pull request #322; it will be `doc/maintenance-plan.md` once merged
 - [Analysis decisions of Iteration 1](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-IT1-DECISIONS.md)
 - [Issues](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues): one per use case and per task assigned in a meeting
 - [Milestones](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/milestones): one per delivery date, covering one or more iterations (D-020)

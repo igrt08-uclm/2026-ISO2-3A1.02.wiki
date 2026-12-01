@@ -24,3 +24,11 @@ Second theoretical exercise (T2) and second part of the lab project. Each subgro
 - The program is on the `develop` branch of its repository; the tests of Step 3 go on a `hotfix` branch created from `develop`.
 - Coverage of at least 80 % with JaCoCo, including the business logic methods; the Surefire and JaCoCo reports go in the wiki of each repository.
 - The coordinator uploads one ZIP with the three PDFs to the Virtual Campus (#166).
+
+## Maintenance
+
+The second part of the lab project also covers maintenance (#308).
+
+- [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/322): draft under review in pull request #322; it will be `doc/maintenance-plan.md` once merged.
+- Maintenance report with PMD and SpotBugs (#323): `mvn -Pmaintenance clean verify`.
+- Preventive maintenance of duplicated code and SpotBugs findings: [#325](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/325).
