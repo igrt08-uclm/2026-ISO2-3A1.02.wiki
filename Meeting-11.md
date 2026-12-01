@@ -21,7 +21,7 @@
 4. **Maintainability.** Indicators to report.
    - Maven report with PMD and SpotBugs ([#323](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/323), merged): `mvn -Pmaintenance clean verify`.
    - Unused code removed in C5 ([#324](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/324), merged): whether the versions of the changed modules are raised.
-   - SpotBugs findings: 0 left. Duplicated code: 10 of 11 blocks removed ([#327](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/327) to [#330](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/330), merged); the block of C6 is pending after UC03 and UC05, and [#325](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/325) is closed.
+   - SpotBugs findings: 0 left. Duplicated code: 10 of 11 blocks removed ([#327](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/327) to [#330](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/330), merged); the block of C6 is pending after UC03 and UC05, and [#325](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/325) stays open for it.
 5. **Proposed decision D-049, maintenance process:** points 3 and 4.
 6. **Course guidelines document** (`doc/guidelines.md`, [#321](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/321), merged, with rule 24 of `AGENTS.md`, [#331](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/331)): agree to follow it.
 7. **Final delivery (15 December).** Add the testing plan and the maintenance plan to It11 in [[Iterations]] and [[Traceability and releases]]; who writes the user manual.
