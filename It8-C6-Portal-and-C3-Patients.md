@@ -36,7 +36,8 @@ Patches of finished components that these use cases need (D-036):
 | Patch | Needed by | Issue |
 |---|---|---|
 | C2 1.1.4: clinical guidelines of each test type | UC05 | [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300) |
-| C4 1.1.2: cancel the pending scheduling needs of a discharged patient (version to be confirmed) | UC12 | [#301](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/301) |
+| C4 1.1.2: read the follow-ups of a patient | UC05 | [#320](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/320) |
+| C4 1.1.3: cancel the pending scheduling needs of a discharged patient | UC12 | [#301](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/301) |
 | C5 1.2.2: cancel the appointments and waitlist entries of a discharged patient (version to be confirmed) | UC12 | [#302](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/302) |
 
 ## Analysis
@@ -46,11 +47,12 @@ Analysis of UC03 and UC05 was merged in [#315](https://github.com/igrt08-uclm/20
 Design of UC03 and UC05 was merged in [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317) ([design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-design.md), C6 [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-client-design.png) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-server-design.png)) and design of the discharge of UC12 in [#318](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/318) ([design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C3-design.md), C3 [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C3-client-design.png) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C3-server-design.png)), both on 30/11. The contracts that the discharge needs from C4 and C5 are in their diagrams.
 
 Open points:
-- The reads that UC03 and UC05 need from C7 and C4, and the imaging contract of C2, still need their patch issues and the approval of each owner (D-036); see the review of [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317).
-- What happens to a reschedule request whose appointment is cancelled by a discharge is still a question for Requirements (AN-C2-C3 D79). In this design it does not change.
+- The read that UC03 needs from C7 and the imaging contract of C2 still need their patch issues and the approval of each owner (D-036); see the review of [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317). For the imaging contract, a separate C2 1.1.5 patch was proposed in [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300).
+
+Requirements answered on 01/12 that a reschedule request does not change when a discharge cancels its appointment (AN-C2-C3 D79, [#319](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/319)).
 
 ## Implementation
-Pending.
+In progress: the C4 patch [#320](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/320) is on the branch [`feature/C4-patch-1.1.2`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/feature/C4-patch-1.1.2), reviewed on 01/12 and passed to Testing; it has no pull request yet. The rest is pending.
 
 ## Testing
 Pending.
