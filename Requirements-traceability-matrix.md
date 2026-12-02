@@ -29,6 +29,8 @@ The common contracts and data classes of each use case are in the module `common
 
 UC06 and UC07 are included in `v0.4.0`. UC13, UC15 and UC14 are included in `v0.5.0`.
 
+Changes after the release: C4 patches [#332](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/332) (1.1.2, follow-up read for UC05; tests: [PatientFollowUpReadServiceTest](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c4-orders/src/test/java/es/uclm/esi/iso2/server/orders/service/PatientFollowUpReadServiceTest.java), [OpenFollowUpScheduleTest](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/common/src/test/java/es/uclm/esi/iso2/common/orders/domain/OpenFollowUpScheduleTest.java), [test design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C4-patch-1.1.2-test-design.md)) and [#334](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/334) (1.1.3, cancels the pending needs of a discharged patient for UC12; tests in [ClinicalOrderServiceTest](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/server/c4-orders/src/test/java/es/uclm/esi/iso2/server/orders/service/ClinicalOrderServiceTest.java), [test design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C4-patch-1.1.3-test-design.md)).
+
 ## Released use cases (Milestone 4)
 
 | FR | Use case (issue) | Component | Use case diagram | Analysis | Design | Server: sub-issue → PR | Client: sub-issue → PR | Server: control class and tests | Client: screen and tests | Release | |
