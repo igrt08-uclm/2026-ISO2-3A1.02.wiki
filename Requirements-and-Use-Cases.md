@@ -91,11 +91,11 @@ Where each requirement is built. The use case has the number of its requirement.
 | FR10 | UC10 Record procedure execution details and document clinical or operational incidents | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | ✅ |
 | FR03 | UC03 Consult the history of own completed diagnostic procedures | Patient | 3 | It8 | C6 Patient portal | 🔄 |
 | FR05 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations and periodic check-ups | Patient | 3 | It8 | C6 Patient portal | 🔄 |
-| FR02 | UC02 Receive automatic notifications and reminders about appointments | Patient (receives) | 3 | [[It9 C8 Notifications and C4 Orders]] | C8 Notifications | ⏳ |
-| FR08 | UC08 Track the fulfillment status of own orders and consult the available execution schedules | Physician | 3 | [[It9 C8 Notifications and C4 Orders]] | C4 Clinical orders | ⏳ |
-| FR11 | UC11 Consult operational metrics about own orders | Physician | 4 | [[It10 C9 Statistics]] | C9 Statistics | ⏳ |
-| FR16 | UC16 Generate operational reports on schedule occupancy rates | Admissions staff | 4 | [[It10 C9 Statistics]] | C9 Statistics | ⏳ |
-| FR21 | UC21 Generate global statistics and usage reports | System administrator | 4 | [[It10 C9 Statistics]] | C9 Statistics | ⏳ |
+| FR02 | UC02 Receive automatic notifications and reminders about appointments | Patient (receives) | 3 | [[It9 C8 Notifications and C4 Orders]] | C8 Notifications | 🔄 |
+| FR08 | UC08 Track the fulfillment status of own orders and consult the available execution schedules | Physician | 3 | [[It9 C8 Notifications and C4 Orders]] | C4 Clinical orders | 🔄 |
+| FR11 | UC11 Consult operational metrics about own orders | Physician | 4 | [[It10 C9 Statistics]] | C9 Statistics | 🔄 |
+| FR16 | UC16 Generate operational reports on schedule occupancy rates | Admissions staff | 4 | [[It10 C9 Statistics]] | C9 Statistics | 🔄 |
+| FR21 | UC21 Generate global statistics and usage reports | System administrator | 4 | [[It10 C9 Statistics]] | C9 Statistics | 🔄 |
 
 ## Patients
 

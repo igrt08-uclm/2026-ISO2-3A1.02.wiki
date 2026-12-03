@@ -24,9 +24,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
 | **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
 | **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
-| **It8** – C6 (part 2) and C3 discharge |  |  |  |  |  |  |  |
-| **It9** – C8 Notifications and C4 |  |  |  |  |  |  |  |
-| **It10** – C9 Statistics |  |  |  |  |  |  |  |
+| **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm |  |  |  |  |  |
+| **It9** – C8 Notifications and C4 |  | 😌 Calm |  |  |  |  |  |
+| **It10** – C9 Statistics |  | 😌 Calm |  |  |  |  |  |
 | **It11** – Transition: final delivery |  |  |  |  |  |  |  |
 
 ## 2. Comments and final self-appraisal
@@ -54,6 +54,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 29/11/2026 | It2 – It3 | 😌 Calm, 😎 Confident | We started to know how the work is done (issues, branches, pull requests and the wiki), so everything went much faster than at the beginning. |
 | 29/11/2026 | It4 – It5 | 🤔 Unsure, 😰 Anxious | There were new rules and changes, and Milestone 3 went past its due date with C4 and C5 not finished. |
 | 29/11/2026 | It6 – It7 | 🤩 Motivated, 💪 Proud | I moved from requirements to implementing UC10, and seeing it merged made me want to finish the rest, although Milestone 4 is still tight. |
+| 03/12/2026 | It8 – It10 | 😌 Calm | These weeks were quiet for me. I worked on the requirements of the last use cases (UC02, UC08, UC11, UC16 and UC21), the use case diagrams and the wiki, and the team agreed the answers without problems, so I never felt rushed. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
