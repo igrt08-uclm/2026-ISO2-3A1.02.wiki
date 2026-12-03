@@ -80,7 +80,7 @@ The detail is kept in the *Real hours* workbook: one row per task with member, i
 | 9 | C8 + C4 | 23.8 | 4.5 so far (R 2.5, Other 2) | David |
 | 10 | C9 | 36.7 | 4 so far (R 3, Other 1) | David |
 
-The hours of It4 to It7 added on 29/11 were estimated from the merged pull requests and then confirmed by each member. The hours of David for It8 to It10 (3/12) are an estimate to be confirmed.
+The hours of It4 to It7 added on 29/11 were estimated from the merged pull requests and then confirmed by each member. The hours of David for It8 to It10 were added on 03/12 and confirmed by him.
 
 ## Component_1
 | UC (with AI) | R | A | D | I | T | UC (without AI) | R | A | D | I | T |
