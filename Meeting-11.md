@@ -11,10 +11,10 @@
 *Agenda published before the meeting. The minutes will be written on this page after the meeting.*
 
 ## Agenda
-1. **Milestone 5 (It8), due 6 December.** Status of UC03, UC05 and UC12, the patches [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300), [#301](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/301), [#302](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/302) and [#320](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/320), and pull request [#319](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/319) (D79).
+1. **Milestone 5 (It8), due 6 December.** UC12 is merged on `develop` ([#339](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/339) and [#340](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/340), 3 December) and so are the patches [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300) (C2 1.1.4, in [#342](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/342)), [#301](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/301), [#302](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/302) and [#320](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/320), and D79 ([#319](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/319)). Pending: UC03 and UC05 (not started), the patches [#337](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/337) (C7) and [#338](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/338) (C2 1.1.5) for UC03, and the release `v0.8.0`.
 2. **Milestones 6 and 7** (It9 and It10).
 3. **Maintenance plan** ([#308](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/308), Adam):
-   - Review of the draft ([#322](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/322)).
+   - Review of the plan ([#322](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/322), merged: `doc/maintenance-plan.md`).
    - Roles: who requests, accepts or rejects, plans and implements a change.
    - Impact and cost analysis, acceptance tests and documentation of each change.
    - What we record for each change: type, location, size, effort, root cause and lessons.

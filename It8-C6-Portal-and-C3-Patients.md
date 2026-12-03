@@ -7,7 +7,7 @@
 | **Phase** | Construction |
 | **Components** | C6 Patient portal (part 2) · C3 Patients (discharge) |
 | **Use cases** | UC03 Consult the history of own completed diagnostic procedures (FR03) · UC05 Consult clinical guidelines and scheduling information for follow-up examinations (FR05) · UC12 Manage patient demographic data, discharge (FR12) |
-| **Versions** | Planned: C6 1.2.0 (UC03) → 1.3.0 (UC05) · C3 1.1.0 (UC12 discharge) |
+| **Versions** | C3 1.1.0 (UC12 discharge, `1.1.0-SNAPSHOT` on `develop` since 3/12) · planned: C6 1.2.0 (UC03) → 1.3.0 (UC05) |
 | **Dates** | Due 06/12/2026 · Milestone 5 |
 | **Release** | Planned: `v0.8.0` |
 | **Effort** | Estimate with AI 30.3 h ([[Planification]]) |
@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ✅ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | 🔄 | 🔄 |
 
 ## Requirements
 The requirements of the three use cases were agreed on 30/11 by Requirements and the Coordinator; the scenarios are in each issue.
@@ -33,12 +33,14 @@ The use-case diagram of C6 with UC03 and UC05 was updated in [#297](https://gith
 
 Patches of finished components that these use cases need (D-036):
 
-| Patch | Needed by | Issue |
-|---|---|---|
-| C2 1.1.4: clinical guidelines of each test type | UC05 | [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300) |
-| C4 1.1.2: read the follow-ups of a patient | UC05 | [#320](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/320) |
-| C4 1.1.3: cancel the pending scheduling needs of a discharged patient | UC12 | [#301](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/301) |
-| C5 1.2.2: cancel the appointments and waitlist entries of a discharged patient (version to be confirmed) | UC12 | [#302](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/302) |
+| Patch | Needed by | Issue | State |
+|---|---|---|---|
+| C2 1.1.4: clinical guidelines of each test type | UC05 | [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300) | Merged in [#342](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/342) (3/12); the issue is still open |
+| C4 1.1.2: read the follow-ups of a patient | UC05 | [#320](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/320) | Merged in [#332](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/332) (1/12) |
+| C4 1.1.3: cancel the pending scheduling needs of a discharged patient | UC12 | [#301](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/301) | Merged in [#334](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/334) (2/12; version provisional until the Coordinator confirms it) |
+| C5 1.2.2: cancel the appointments and waitlist entries of a discharged patient | UC12 | [#302](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/302) | Merged in [#335](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/335) (2/12; version provisional until the Coordinator confirms it) |
+| C7 1.1.1: patient read service for performed procedures, validated reports and studies | UC03 | [#337](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/337) | Open, pending approval of the owner of C7 |
+| C2 1.1.5: internal imaging reader for validated reports | UC03 | [#338](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/338) | Open, pending approval of the owner of C2 (depends on the merge order with [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300)) |
 
 ## Analysis
 Analysis of UC03 and UC05 was merged in [#315](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/315) and of the discharge of UC12 in [#316](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/316), both on 30/11. See [AN-C6-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C6-DECISIONS.md) (D68–D75) and [AN-C2-C3-DECISIONS.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-C2-C3-DECISIONS.md) (D76–D80), with the sequence diagrams of [UC03](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC03-procedure-history-sequence.puml), [UC05](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC05-follow-up-guidelines-sequence.puml) and [UC12](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC12-manage-patients-sequence.puml). In the same iteration, [#314](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/314) recorded in the analysis of C4 the physician who asks for each order ([#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178), AN-C4 D31).
@@ -47,14 +49,27 @@ Analysis of UC03 and UC05 was merged in [#315](https://github.com/igrt08-uclm/20
 Design of UC03 and UC05 was merged in [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317) ([design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-design.md), C6 [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-client-design.png) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-server-design.png)) and design of the discharge of UC12 in [#318](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/318) ([design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C3-design.md), C3 [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C3-client-design.png) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C3-server-design.png)), both on 30/11. The contracts that the discharge needs from C4 and C5 are in their diagrams.
 
 Open points:
-- The read that UC03 needs from C7 and the imaging contract of C2 still need their patch issues and the approval of each owner (D-036); see the review of [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317). For the imaging contract, a separate C2 1.1.5 patch was proposed in [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300).
+- The read that UC03 needs from C7 and the imaging contract of C2 now have their patch issues ([#337](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/337) and [#338](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/338)) but still need the approval of each owner and the versions confirmed by the Coordinator (D-036); see the review of [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317).
 
 Requirements answered on 01/12 that a reschedule request does not change when a discharge cancels its appointment (AN-C2-C3 D79, [#319](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/319)).
 
 ## Implementation
-In progress: the C4 patch [#320](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/320) is on the branch [`feature/C4-patch-1.1.2`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/feature/C4-patch-1.1.2), reviewed on 01/12 and passed to Testing; it has no pull request yet. The rest is pending.
+**UC12, discharge of a patient (C3 1.1.0): done on `develop` on 3/12.** The server ([#282](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/282), [#339](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/339)) coordinates C5 and C4 to cancel the appointments, the waitlist entries and the pending scheduling needs of the patient, writes the audit log and undoes everything if one step fails. The client ([#281](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/281), [#340](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/340)) adds the *Status* column and the *Discharge* button (`Alt+C`, only for active patients) with a confirmation dialog. `common` is at `1.22.0-SNAPSHOT` on `develop`. The four patches of the table above that are marked merged were done first, because UC05 and UC12 depend on them: [#332](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/332), [#334](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/334), [#335](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/335) and [#342](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/342).
+
+**Pending:** UC03 and UC05 (C6 1.2.0 and 1.3.0; no branch yet), and the two patches [#337](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/337) and [#338](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/338) that UC03 needs. UC05 can only be built when C2 1.1.4 is in `develop`, which is now the case.
 
 ## Testing
-Pending.
+Each merged change has its test design (T.04) and its JUnit tests, and `mvn -B -ntp clean verify` was green in every pull request:
+
+| Change | Test design | Tests |
+|---|---|---|
+| UC12 server | [UC12-discharge-server-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC12-discharge-server-test-design.md) (TC12D-01 to 37) | 37 JUnit tests |
+| UC12 client | [UC12-discharge-client-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC12-discharge-client-test-design.md) (TC12E-01 to 23) | 23 headless Swing tests; `client-c3-patients` has 135 tests, 0 failures; the manual test on a real desktop is in a comment of [#340](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/340) |
+| C4 1.1.2 | [C4-patch-1.1.2-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C4-patch-1.1.2-test-design.md) (TC4P-01 to 21) | `PatientFollowUpReadServiceTest` and others |
+| C4 1.1.3 | [C4-patch-1.1.3-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C4-patch-1.1.3-test-design.md) (TC4Q-01 to 18) | `ClinicalOrderServiceTest` and others |
+| C5 1.2.2 | [C5-patch-1.2.2-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C5-patch-1.2.2-test-design.md) (TC5P-01 to 26) | 26 tests |
+| C2 1.1.4 | [C2-patch-1.1.4-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C2-patch-1.1.4-test-design.md) (TC17S-47 to 75, TC17C-28 to 43) | server and client tests |
+
+The maintenance report (`-Pmaintenance`) gives 0 findings of CPD, PMD and SpotBugs in the modules changed by UC12. The test report of the whole reactor for `v0.8.0` will be added to [[Test Reports]] when the release is made; UC03 and UC05 have no test design yet.
 
 ← [[It7 C7 Execution and reports]] · [[All iterations|Iterations]]

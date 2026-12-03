@@ -78,7 +78,7 @@ Where each requirement is built. The use case has the number of its requirement.
 | FR22 | UC22 Log in to the system through the corporate Single Sign-On | All users | 1 | [[It1 C1 Access and security]] | C1 Access and security | ✅ |
 | FR17 | UC17 Configure system parameters | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
 | FR20 | UC20 Configure and manage integration with other hospital systems | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
-| FR12 | UC12 Manage patient demographic data | Admissions staff | 2 | [[It3 C3 Patients]] (register, modify) · It8 (discharge) | C3 Patients | ✅ |
+| FR12 | UC12 Manage patient demographic data | Admissions staff | 2 | [[It3 C3 Patients]] (register, modify) · [[It8 C6 Portal and C3 Patients]] (discharge, on `develop`, release `v0.8.0` pending) | C3 Patients | ✅ |
 | FR06 | UC06 Order a diagnostic procedure | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | ✅ |
 | FR07 | UC07 Order periodic follow-up procedures with a defined recurrence interval; the system generates the future scheduling needs automatically | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | ✅ |
 | FR13 | UC13 Manage the appointment schedule | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | ✅ |
