@@ -33,7 +33,7 @@ The three use cases only read existing data and share the same definitions (agre
 - **Follow-up adherence** (UC11): share of the scheduling needs of the follow-up orders whose appointment was executed.
 - UC21 shows totals only (patients, orders, appointments by state, executed procedures, validated reports, logins and actions per role), never data of a patient or a user. Nothing is stored and nothing is exported to a file: the figures are shown on the screen.
 
-The use case diagrams are in the pull request [#345](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/345).
+The use case diagram is on `develop`, merged in [#345](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/345): [C9](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C9-use-cases.puml).
 
 Patches of finished components that these use cases need (D-036). They say what must be readable and by whom; Design proposes the contracts:
 

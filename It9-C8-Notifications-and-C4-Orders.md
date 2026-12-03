@@ -29,7 +29,7 @@ The requirements of both use cases were agreed on 03/12 by Requirements and the 
 
 **UC08.** The physician lists their own orders with patient, test type, status and date of the appointment (pending scheduling, booked, executed, report validated or cancelled), and consults the free slots of the test type for the next 30 days. It changes nothing: managing the schedule belongs to the admissions staff (UC13, UC14).
 
-The use case diagrams (C8, and UC08 in C4) are in the pull request [#345](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/345).
+The use case diagrams are on `develop`, merged in [#345](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/345): [C8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C8-use-cases.puml) and [C4, with UC08](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C4-use-cases.puml).
 
 Patches of finished components that these use cases need (D-036). They say what must be readable and by whom; Design proposes the contracts:
 
