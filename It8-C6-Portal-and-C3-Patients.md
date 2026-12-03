@@ -70,6 +70,6 @@ Each merged change has its test design (T.04) and its JUnit tests, and `mvn -B -
 | C5 1.2.2 | [C5-patch-1.2.2-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C5-patch-1.2.2-test-design.md) (TC5P-01 to 26) | 26 tests |
 | C2 1.1.4 | [C2-patch-1.1.4-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C2-patch-1.1.4-test-design.md) (TC17S-47 to 75, TC17C-28 to 43) | server and client tests |
 
-The maintenance report (`-Pmaintenance`) gives 0 findings of CPD, PMD and SpotBugs in the modules changed by UC12. The test report of the whole reactor for `v0.8.0` will be added to [[Test Reports]] when the release is made; UC03 and UC05 have no test design yet.
+The maintenance report (`-Pmaintenance`) gives 0 findings of CPD, PMD and SpotBugs in the modules changed by UC12. The whole reactor on `develop` on 3/12 has 2,185 tests, no failures, 96.2 % of lines and 94.9 % of branches covered ([[Test Reports]]); the report of `v0.8.0` will be added when the release is made. UC03 and UC05 have no test design yet.
 
 ← [[It7 C7 Execution and reports]] · [[All iterations|Iterations]]

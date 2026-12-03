@@ -62,3 +62,26 @@ The sections above are the reports of the lab session. These are the results of 
 | `client/c6-portal` | 62 | 0 | 0 | 0 | 96.1% (345/359) | 75.7% (53/70) |
 | `client/c7-reports` | 88 | 0 | 0 | 0 | 99.6% (563/565) | 95.2% (118/124) |
 | **Total** | **2010** | **0** | **0** | **0** | **96.1% (6457/6716)** | **95.0% (2131/2242)** |
+
+## Development after v0.7.0 (3/12/2026)
+
+Results of `mvn -B -ntp clean verify` on `develop`, commit `1a4efbe` (after the discharge of UC12 and the patches C4 1.1.2 and 1.1.3, C5 1.2.2 and C2 1.1.4, all for Iteration 8): `BUILD SUCCESS`. It is not a release: `v0.8.0` is not tagged yet. There are **2,185 tests** (175 more than in `v0.7.0`), no failures, no errors and none skipped.
+
+| Module | Tests | Failures | Errors | Skipped | Line coverage | Branch coverage |
+|---|---:|---:|---:|---:|---:|---:|
+| `common` | 94 | 0 | 0 | 0 | 95.3% (507/532) | 82.4% (28/34) |
+| `server/c1-access` | 197 | 0 | 0 | 0 | 100.0% (222/222) | 99.0% (97/98) |
+| `server/c2-configuration` | 237 | 0 | 0 | 0 | 100.0% (323/323) | 97.3% (214/220) |
+| `server/c3-patients` | 200 | 0 | 0 | 0 | 97.3% (183/188) | 97.1% (101/104) |
+| `server/c4-orders` | 206 | 0 | 0 | 0 | 98.4% (246/250) | 100.0% (118/118) |
+| `server/c5-appointments` | 254 | 0 | 0 | 0 | 98.8% (586/593) | 99.0% (311/314) |
+| `server/c6-portal` | 91 | 0 | 0 | 0 | 100.0% (237/237) | 100.0% (98/98) |
+| `server/c7-reports` | 138 | 0 | 0 | 0 | 98.6% (291/295) | 98.7% (154/156) |
+| `client/c1-access` | 134 | 0 | 0 | 0 | 80.3% (534/665) | 88.1% (111/126) |
+| `client/c2-configuration` | 140 | 0 | 0 | 0 | 98.6% (945/958) | 94.0% (392/417) |
+| `client/c3-patients` | 135 | 0 | 0 | 0 | 97.4% (334/343) | 93.1% (148/159) |
+| `client/c4-orders` | 115 | 0 | 0 | 0 | 98.4% (506/514) | 99.2% (121/122) |
+| `client/c5-appointments` | 94 | 0 | 0 | 0 | 95.3% (773/811) | 86.0% (148/172) |
+| `client/c6-portal` | 62 | 0 | 0 | 0 | 96.1% (345/359) | 75.7% (53/70) |
+| `client/c7-reports` | 88 | 0 | 0 | 0 | 99.6% (540/542) | 95.2% (120/126) |
+| **Total** | **2185** | **0** | **0** | **0** | **96.2% (6572/6832)** | **94.9% (2214/2334)** |
