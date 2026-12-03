@@ -18,8 +18,8 @@ taken and the meetings held. The versions and tags of every iteration are in [[T
 | ✅ | [[It6 C6 Patient portal]] | C6 Patient portal | UC01, UC04 | Milestone 4 | 29/11/2026 → **30/11/2026** | [v0.6.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.6.0) |
 | ✅ | [[It7 C7 Execution and reports]] | C7 Execution and reports | UC10, UC09 | Milestone 4 | 29/11/2026 → **30/11/2026** | [v0.7.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.7.0) |
 | 🔄 | [[It8 C6 Portal and C3 Patients]] | C6 Patient portal, C3 Patients | UC03, UC05, UC12 (discharge) | Milestone 5 | 06/12/2026 | v0.8.0 |
-| ⏳ | It9 | C8 Notifications, C4 Clinical orders | UC02, UC08 | Milestone 6 | 06/12/2026 | v0.9.0 |
-| ⏳ | It10 | C9 Statistics | UC11, UC16, UC21 | Milestone 7 | 09/12/2026 | v0.10.0 |
+| 🔄 | [[It9 C8 Notifications and C4 Orders]] | C8 Notifications, C4 Clinical orders | UC02, UC08 | Milestone 6 | 06/12/2026 | v0.9.0 |
+| ⏳ | [[It10 C9 Statistics]] | C9 Statistics | UC11, UC16, UC21 | Milestone 7 | 09/12/2026 | v0.10.0 |
 | ⏳ | It11 · Transition | Integration, deployment and user manual | — | — | before 15/12/2026 | **v1.0.0** |
 
 The page of each iteration is written when it starts and completed when it ends.

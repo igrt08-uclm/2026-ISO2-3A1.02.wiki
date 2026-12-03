@@ -1,0 +1,57 @@
+# Iteration 9 · C8 Notifications and C4 Clinical orders (UC08)
+
+← [[It8 C6 Portal and C3 Patients]] · [[It10 C9 Statistics]] · [[All iterations|Iterations]]
+
+| | |
+|---|---|
+| **Phase** | Construction |
+| **Components** | C8 Notifications · C4 Clinical orders (tracking of orders) |
+| **Use cases** | UC02 Receive automatic notifications and reminders about appointments (FR02) · UC08 Track own orders and consult execution schedules (FR08) |
+| **Versions** | Planned: C8 1.0.0 (UC02) · C4 1.2.0 (UC08) |
+| **Dates** | Due 06/12/2026 · Milestone 6 |
+| **Release** | Planned: `v0.9.0` |
+| **Effort** | Estimate with AI 23.8 h ([[Planification]]) |
+| **Component issues** | C8 [#283](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/283) · C4 [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) |
+
+| Requirements | Analysis | Design | Implementation | Testing |
+|:---:|:---:|:---:|:---:|:---:|
+| ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+
+## Requirements
+The requirements of both use cases were agreed on 03/12 by Requirements and the Coordinator, from the drafts and answers in each issue. The agreed scenarios and rules are in the description of each issue.
+
+| Use case | Issue | Client | Server |
+|---|---|---|---|
+| UC02 Notifications and reminders | [#284](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/284) | [#285](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/285) | [#286](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/286) |
+| UC08 Track own orders and execution schedules | [#72](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/72) | [#73](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/73) | [#74](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/74) |
+
+**UC02.** The Timer checks every hour; the patient gets a reminder 24 hours before each appointment, with the preparation instructions of the test type, and a notice when a report is available. The patient reads the notifications in a list in the client. The channel (e-mail or SMS) is simulated (D-016), and the interval and the reminder period are fixed values of C8, not parameters.
+
+**UC08.** The physician lists their own orders with patient, test type, status and date of the appointment (pending scheduling, booked, executed, report validated or cancelled), and consults the free slots of the test type for the next 30 days. It changes nothing: managing the schedule belongs to the admissions staff (UC13, UC14).
+
+The use case diagrams (C8, and UC08 in C4) are in the pull request [#345](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/345).
+
+Patches of finished components that these use cases need (D-036). They say what must be readable and by whom; Design proposes the contracts:
+
+| Patch | Needed by | Issue |
+|---|---|---|
+| C5 1.2.3: appointments in a time window for the Timer; free slots and appointment state for the physician | UC02, UC08 | [#350](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/350) |
+| C7 1.1.2: reports that became validated; execution and report state of each order | UC02, UC08 | [#351](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/351) |
+| C2 1.1.6: preparation instructions of a test type for the Timer | UC02 | [#347](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/347) |
+| C3 1.1.1: contact data and active state of a patient for the Timer | UC02 | [#348](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/348) |
+
+The versions of the patches are proposed and the Coordinator confirms them (D-036).
+
+## Analysis
+Pending.
+
+## Design
+Pending.
+
+## Implementation
+Pending.
+
+## Testing
+Pending.
+
+← [[It8 C6 Portal and C3 Patients]] · [[It10 C9 Statistics]] · [[All iterations|Iterations]]

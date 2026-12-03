@@ -27,8 +27,8 @@
 - ✅ [[It6 · C6 Patient portal|It6 C6 Patient portal]]
 - ✅ [[It7 · C7 Execution and reports|It7 C7 Execution and reports]]
 - 🔄 [[It8 · C6 Portal and C3 Patients|It8 C6 Portal and C3 Patients]]
-- ⏳ [[It9 · C8 Notifications and C4|Iterations]]
-- ⏳ [[It10 · C9 Statistics|Iterations]]
+- 🔄 [[It9 C8 Notifications and C4 Orders]]
+- ⏳ [[It10 C9 Statistics]]
 
 </details>
 
