@@ -38,7 +38,7 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 3.75 billion tokens · ≈ $1,238 if it were the API · 0 € paid
+> ### 🧮 Team counter: ≈ 3.76 billion tokens · ≈ $1,242 if it were the API · 0 € paid
 > About 104 times the 36 M tokens estimated in D-026, now with all seven members counted.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
@@ -74,9 +74,9 @@ Each cost is calculated from the tables below, iteration by iteration, with the 
 | 🥉 | Adam | 713.53 M | ≈ $242 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
 | 4 | Denis | ≈ 213.92 M | ≈ $112 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that the logs stop on 12/11 and the later rows are calculated from the work done. Officially fourth; in reality, nobody knows. Not even Denis. |
 | 5 | Marcos | 153.00 M | ≈ $54 | 🐝 **The Swarm Commander** | Emerged from the shadows with 1,104 calls across Antigravity CLI and multi-agent swarms to tame Visual Paradigm XML, C5 design and C4/C5 PR reviews. Uses Gemini models. |
-| 6 | Rodrigo | 95.83 M | ≈ $42 | 🦥 **Lazy Person / The Energy Saver Mode** | 449 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
+| 6 | Rodrigo | 106.47 M | ≈ $46 | 🦥 **Lazy Person / The Energy Saver Mode** | 528 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| **Σ** | **Team** | **≈ 3,754.31 M** | **≈ $1,238** | 🧮 **The Bill** | Measured or calculated: 3,752.31 M tokens of six members, plus Ignacio's estimate of 2 M (not priced). |
+| **Σ** | **Team** | **≈ 3,764.95 M** | **≈ $1,242** | 🧮 **The Bill** | Measured or calculated: 3,762.95 M tokens of six members, plus Ignacio's estimate of 2 M (not priced). |
 
 ## David
 
@@ -114,7 +114,7 @@ Each cost is calculated from the tables below, iteration by iteration, with the 
 **Note:** the local logs of my laptop were lost when it was formatted during its repair, so the sessions run on it are not counted. During It1 most of the tests of UC22 were written by Javier with his agent (E-16), so those tokens are in his section. The cloud session of Milestone 3 only kept its logs from 23/11 to 25/11 (the container was restarted), so the work of 18–22/11 is not counted. The usage of Codex and Antigravity was counted by each tool from its own records.
 ## Rodrigo
 
-**Tool:** not stated. Table counted by their agent and sent to David on 18/11/2026, the row of It6 + It7 on 23/11/2026 and the row of It8 on 30/11/2026; added by David because Rodrigo could not push to the wiki.
+**Tool:** not stated. Table counted by their agent and sent to David on 18/11/2026, the row of It6 + It7 on 23/11/2026 and the row of It8 on 30/11/2026 and the second row of It8 on 04/12/2026; added by David because Rodrigo could not push to the wiki.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -124,7 +124,8 @@ Each cost is calculated from the tables below, iteration by iteration, with the 
 | It4 + It5 C4, C5 (until 18/11) | Opus 5.5 | 98 | 1.67 M | 39.30 M | 0.10 M |
 | It6 + It7 C6, C7 (until 23/11) | Opus 5.5 | 87 | 0.68 M | 19.68 M | 0.10 M |
 | It8 C3, C6 (30/11) | Opus 5.5 | 142 | 0.28 M | 13.93 M | 0.08 M |
-| **Total** | | **449** | **3.21 M** | **92.23 M** | **0.39 M** |
+| It8 C3, C6 (after 30/11, until 04/12) | Opus 5.5 | 79 | 0.15 M | 10.42 M | 0.06 M |
+| **Total** | | **528** | **3.36 M** | **102.65 M** | **0.45 M** |
 
 ## Javier
 
