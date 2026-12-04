@@ -24,9 +24,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
 | **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
 | **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
-| **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm |  |  |  |  |  |
-| **It9** – C8 Notifications and C4 |  | 😌 Calm |  |  |  |  |  |
-| **It10** – C9 Statistics |  | 😌 Calm |  |  |  |  |  |
+| **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm | 😎 Confident |  |  |  |  |
+| **It9** – C8 Notifications and C4 |  | 😌 Calm | 😰 Anxious |  |  |  |  |
+| **It10** – C9 Statistics |  | 😌 Calm | 😰 Anxious |  |  |  |  |
 | **It11** – Transition: final delivery |  |  |  |  |  |  |  |
 
 ## 2. Comments and final self-appraisal
@@ -70,6 +70,8 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 30/11/2026 | It2 – It3 | 😤 Frustrated | I analysed C2 and C3 in the same iteration, but I lost access to GitHub because of the two-factor verification and could not upload my analysis until the team helped me (#87). |
 | 30/11/2026 | It4 – It5 | 😌 Calm | The analysis was already routine, so C4 and C5 went smoothly (#152, #154), and I proposed recording the physician who asks for a clinical order (AN-C4 D31). |
 | 30/11/2026 | It6 – It7 | 😎 Confident | I finished the analysis of C6 and C7 and fixed message 8 of UC06 (#216–#218), so Analysis is ahead of the other disciplines. I still have to close #178. |
+| 30/11/2026 | It8 | 😎 Confident | I analysed UC03 and UC05 of C6 and the discharge of UC12 in C3 on the same day the requirements were agreed (#315, #316), and #178 was closed, so Analysis did not hold up Design. |
+| 04/12/2026 | It9 – It10 | 😰 Anxious | The requirements of the last five use cases were agreed on 03/12, and I analysed UC08, UC02 and the three use cases of C9 in one day (#355, #356, #357) to finish before the exams. I left the points that the requirements did not fix as proposals for Requirements in the pull requests. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
