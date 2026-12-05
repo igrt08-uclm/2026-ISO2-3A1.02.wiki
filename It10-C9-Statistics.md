@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | ⏳ | ⏳ |
 
 ## Requirements
 The requirements of the three use cases were agreed on 03/12 by Requirements and the Coordinator, from the drafts and answers in each issue. The agreed scenarios and rules are in the description of each issue.
@@ -49,15 +49,19 @@ Patches of finished components that these use cases need (D-036). They say what 
 The versions of the patches are proposed and the Coordinator confirms them (D-036).
 
 ## Analysis
-Pending.
+Merged in `develop` (decisions D83 to D95 and the class diagram of C1 to C9, [#360](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/360)).
 
 ## Design
-Pending.
+Merged in `develop`: C8 ([#367](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/367)), UC08 in C4 ([#362](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/362)) and C9 ([#368](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/368)). The read contracts of the patches are in each design.
 
 ## Implementation
-Pending.
+Status on 5 December 2026. The patches it needs are merged ([#373](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/373), [#372](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/372), [#374](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/374), [#376](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/376), [#377](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/377)).
+
+- **UC11 (C9 1.0.0):** pull request [#381](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/381) open, CI green. New module `c9-statistics` with the own metrics of the physician (orders, waiting time, resource use and follow-up adherence).
+- **UC16 (C9 1.1.0) and UC21 (C9 1.2.0):** written and pushed, stacked on UC11; their pull requests are opened when the previous one is merged.
+- **Client of C9 and wiring:** per the decision of Javier, the services are wired in the client `Main` after #380 and #381 are merged.
 
 ## Testing
-Pending.
+The test tables of UC11, UC16 and UC21 (TC11S/TC11K, TC16S, TC21S) are written by Requirements and wait for the confirmation of Testing. The JUnit tests are written from them before the code (rule 17); the build with the maintenance report has 0 new findings.
 
 ← [[It9 C8 Notifications and C4 Orders]] · [[All iterations|Iterations]]
