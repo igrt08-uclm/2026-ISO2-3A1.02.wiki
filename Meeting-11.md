@@ -1,29 +1,69 @@
-# Meeting 11 – date to be confirmed
+# Meeting 11 – date to be set
 
 | | |
 |---|---|
-| **Date** | To be confirmed (proposed: Sunday, 6 December 2026, 12:00) |
+| **Date** | To be set (Sundays at 12:00, Meeting 9) |
+| **Time** | – |
 | **Place** | Discord, *Meetings* voice channel |
 | **Chair** | Ignacio Romero Torres (coordinator) |
 | **Minutes taken by** | David Calzado Olmo |
-| **Iteration** | It8 and It9 (Milestones 5 and 6) |
+| **Iteration** | End of Milestones 5, 6 and 7 (It8 to It10, release v0.10.0) and start of It11 · pages: [[It8 C6 Patient portal part 2 and C3]], [[It9 C8 Notifications and C4 Orders]], [[It10 C9 Statistics]] |
 
-*Agenda published before the meeting. The minutes will be written on this page after the meeting.*
+*Draft prepared before the meeting. The sections about the discussion, the attendance and the hours are filled in during and after the meeting.*
 
-## Agenda
-1. **Milestone 5 (It8), due 6 December.** UC12 is merged on `develop` ([#339](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/339) and [#340](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/340), 3 December) and so are the patches [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300) (C2 1.1.4, in [#342](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/342)), [#301](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/301), [#302](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/302) and [#320](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/320), and D79 ([#319](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/319)). UC03 and UC05 are merged too (5 December), and the release `v0.10.0` (Iterations 8 to 10) is published.
-2. **Milestones 6 and 7** (It9 and It10). The requirements of UC02, UC08, UC11, UC16 and UC21 are agreed ([#344](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/344)); the use case diagrams are merged ([#345](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/345)). The read patches that they need are [#346](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/346) (C1), [#347](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/347) (C2), [#348](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/348) (C3), [#349](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/349) (C4), [#350](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/350) (C5) and [#351](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/351) (C7): confirm their versions and the order of the analysis, because Milestones 5 and 6 are both due on 6 December.
-3. **Maintenance plan** ([#308](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/308), Adam):
-   - Review of the plan ([#322](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/322), merged: `doc/maintenance-plan.md`).
-   - Roles: who requests, accepts or rejects, plans and implements a change.
-   - Impact and cost analysis, acceptance tests and documentation of each change.
-   - What we record for each change: type, location, size, effort, root cause and lessons.
-4. **Maintainability.** Indicators to report.
-   - Maven report with PMD and SpotBugs ([#323](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/323), merged): `mvn -Pmaintenance clean verify`.
-   - Unused code removed in C5 ([#324](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/324), merged): whether the versions of the changed modules are raised.
-   - SpotBugs findings: 0 left. Duplicated code: 10 of 11 blocks removed ([#327](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/327) to [#330](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/330), merged); the block of C6 is pending after UC03 and UC05, and [#325](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/325) stays open for it.
-5. **Proposed decision D-049, maintenance process:** points 3 and 4.
-6. **Course guidelines document** (`doc/guidelines.md`, [#321](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/321), merged, with rule 24 of `AGENTS.md`, [#331](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/331)): agree to follow it.
-7. **Final delivery (15 December).** Add the testing plan and the maintenance plan to It11 in [[Iterations]] and [[Traceability and releases]]; who writes the user manual.
-8. **T2, testing part:** status of the pending steps and the ZIP ([#166](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/166), 13 December).
-9. Any other business and next meeting.
+## 1. Attendance and conduct
+To be filled in at the meeting.
+
+## 2. Agenda
+1. Release v0.10.0 and state of the project
+2. Maintenance: results and the proposed changes of the maintenance plan
+3. Iteration 11: integration, packaging and manual check
+4. Real hours, tokens and self-assessments
+5. T2, testing part
+6. Any other business and next meeting
+
+## 3. Review of previous action items (from [[Meeting 10]])
+*Status taken from GitHub.*
+
+| Action item | Who | Status |
+|---|---|---|
+| GitHub Releases of v0.4.0 and v0.5.0 | Ignacio | ✔ Done ([#261](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/261)) |
+| AN-C4 D31 and analysis diagram of C4 | Rodrigo | ✔ Done ([#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178)) |
+| Test reports and wiki page | Adam | ✔ Done ([#258](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/258)) |
+| Manual test of the UC10 client | Adam | ✔ Done ([#256](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/256)) |
+| Merge `develop` into the UC01 branches | Javier | ✔ Done ([#188](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/188), [#189](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/189)) |
+| Alternative paths in the sequence diagrams | Marcos | ✔ Done ([#259](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/259)) |
+| T2 – P2, Step 3: JUnit tests | Ignacio, Marcos | ✔ Done ([#161](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/161)) |
+| Upload the ZIP with the three PDFs | Ignacio | ⏳ Open ([#166](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/166)), 13 December |
+| Self-assessment, tokens and hours | Members with missing records | ⏳ In progress, see 4.4 |
+
+## 4. Points to discuss
+
+### 4.1 Release v0.10.0 and state of the project
+- Iterations 8, 9 and 10 are released in a single release, **v0.10.0** (tag on `main`, [release](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0), pull requests [#402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402) and [#403](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/403)). The planned v0.8.0 and v0.9.0 are included in it.
+- All the use cases UC01 to UC22 are implemented; 22 modules, 2,743 automated tests, 0 failures.
+- Manual verification (E-27) of every new screen done by Testing; the three minor defects were fixed.
+
+### 4.2 Maintenance
+- `-Pmaintenance` (PMD, CPD, SpotBugs and JaCoCo) reports 0 findings in the 22 modules.
+- To decide: the points marked *Proposed* in the maintenance plan, and the small debt that remains ([#364](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/364)).
+
+### 4.3 Iteration 11 (10–15 December)
+- Integration, packaging and manual check of the user manual with the application running: Javier.
+- Final release v1.0.0 and the delivery of 15 December. To decide who does what and when.
+
+### 4.4 Hours, tokens and self-assessments
+- Hours of It8 to It10 are estimated from the pull requests of each member and must be confirmed by each one (see [[Planification]]).
+- Missing: token tables of It8 onwards (Rodrigo, Marcos, Denis, Adam), the self-assessments and the final self-appraisals (everyone), the hours of Ignacio.
+
+### 4.5 T2, testing part
+- Pending: the part of Testing ([#155](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/155)) and the ZIP ([#166](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/166)), deadline 15 December.
+
+## 5. Action items
+To be filled in at the meeting.
+
+## 6. Hours
+To be filled in after the meeting.
+
+## 7. Errors detected
+To be filled in after the meeting.
