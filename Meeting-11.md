@@ -7,7 +7,7 @@
 | **Place** | Discord, *Meetings* voice channel |
 | **Chair** | Ignacio Romero Torres (coordinator) |
 | **Minutes taken by** | David Calzado Olmo |
-| **Iteration** | End of Milestones 5, 6 and 7 (It8 to It10, release v0.10.0) and start of It11 · pages: [[It8 C6 Patient portal part 2 and C3]], [[It9 C8 Notifications and C4 Orders]], [[It10 C9 Statistics]] |
+| **Iteration** | End of Milestones 5, 6 and 7 (It8 to It10, release v0.10.0) and start of It11 · pages: [[It8 C6 Portal and C3 Patients]], [[It9 C8 Notifications and C4 Orders]], [[It10 C9 Statistics]] |
 
 *Draft prepared before the meeting. The sections about the discussion, the attendance and the hours are filled in during and after the meeting.*
 
