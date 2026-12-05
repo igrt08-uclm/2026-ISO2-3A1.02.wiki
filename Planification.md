@@ -76,11 +76,11 @@ The detail is kept in the *Real hours* workbook: one row per task with member, i
 | 5 | C5 | 32.6 | 24 so far (R 1.5, A 3, D 3, I 6, T 2.5, Other 8) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
 | 6 | C6 | 23.0 | 18.2 so far (R 3, A 1.7, D 2, I 3.5, T 2, Other 6) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
 | 7 | C7 | 22.1 | 18.3 so far (R 3, A 1.3, D 2, I 3, T 2.5, Other 6.5) | Ignacio, David, Rodrigo, Marcos, Denis, Adam |
-| 8 | C6 + C3 | 30.3 | 28.5 (R 1, A 1.5, D 3, I 14.5, T 1.5, Other 7) | Rodrigo, Marcos, Denis, Adam, Javier, David |
-| 9 | C8 + C4 | 23.8 | 27.5 (R 2.5, A 2, D 3.5, I 11.5, T 3, Other 5) | Rodrigo, Marcos, Denis, Adam, Javier, David |
-| 10 | C9 | 36.7 | 34 (R 3, A 3, D 3, I 10.5, T 3.5, Other 11) | Rodrigo, Marcos, Denis, Adam, Javier, David |
+| 8 | C6 + C3 | 30.3 | 31.5 (R 1, A 1.5, D 3, I 14.5, T 1.5, Other 10) | All seven members |
+| 9 | C8 + C4 | 23.8 | 30.5 (R 2.5, A 2, D 3.5, I 11.5, T 3, Other 8) | All seven members |
+| 10 | C9 | 36.7 | 37 (R 3, A 3, D 3, I 10.5, T 3.5, Other 14) | All seven members |
 
-The hours of It4 to It7 added on 29/11 were estimated from the merged pull requests and then confirmed by each member. The hours of It8 to It10 were added on 05/12 from the merged pull requests. David's are confirmed; the rest are estimated from each member's pull requests and still have to be confirmed by each member.
+The hours of It4 to It7 added on 29/11 were estimated from the merged pull requests and then confirmed by each member. The hours of It8 to It10 were added on 05/12 from the merged pull requests. They were estimated from the pull requests of each member (the coordination of Ignacio from his reviews and merges) and confirmed by each member on 05/12.
 
 ## Component_1
 | UC (with AI) | R | A | D | I | T | UC (without AI) | R | A | D | I | T |
