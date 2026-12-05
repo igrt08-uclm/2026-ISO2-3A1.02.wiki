@@ -42,6 +42,8 @@ This wiki is the reading guide of the project: every plan, record and decision i
 - [Javadoc](https://igrt08-uclm.github.io/2026-ISO2-3A1.02/) of all the modules, published from `develop` (D-034)
 - [Course guidelines](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/guidelines.md): checklist of what the course lessons ask for
 - [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/maintenance-plan.md): types of changes, process, regression and automatic report (#308)
+- [[Quality and maintenance]]: quality checks and maintenance results
+- [[Software configuration management]]: branches, versions, CI and approvals
 - [User manual](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/user-manual.md): how to use the system, by role (#308)
 - [Testing plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/testing-plan.md): strategy, levels, criteria, schedule, risks and status of the tests (IEEE 829 / 29119-3, #308)
 - [Analysis decisions of Iteration 1](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/AN-IT1-DECISIONS.md)

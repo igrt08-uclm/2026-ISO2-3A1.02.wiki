@@ -7,6 +7,8 @@
 - [[Traceability and releases]]
   - [[Requirements traceability matrix]]
 - [[Decisions]]
+- [[Quality and maintenance]]
+- [[Software configuration management]]
 - [[Working with AI]]
   - [[Token usage]]
 - [[Errors and lessons learned]]

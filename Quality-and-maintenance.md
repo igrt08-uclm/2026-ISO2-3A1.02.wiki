@@ -1,0 +1,44 @@
+# Quality and maintenance
+
+## What we measure
+
+| Check | What it measures | Report |
+|---|---|---|
+| PMD | Rule violations in the source code | `target/pmd.xml` |
+| CPD | Duplicated blocks of code | `target/cpd.xml` |
+| SpotBugs | Possible bugs in compiled code | `target/spotbugsXml.xml` |
+| JaCoCo | Test coverage. Each module needs 80 % of lines and 70 % of branches (D-033) | Maven build |
+| Cyclomatic complexity | Decision points in each method | Approximate text script |
+| Method size | Lines in each method | Approximate text script |
+
+## Run the checks
+
+```bash
+mvn -B -Pmaintenance clean verify
+```
+
+The workflow `.github/workflows/maintenance.yml` runs the maintenance report on every pull request. It lists the findings in the run summary and uploads the reports as an artifact. PMD, CPD and SpotBugs findings are advisory. JaCoCo fails the build if coverage falls below the minimum.
+
+Rule 24 of `AGENTS.md` requires reading `doc/guidelines.md` before writing code and running the maintenance command before opening a pull request with code. Keep changed modules free of new PMD, CPD and SpotBugs findings. Explain any exception in the pull request. A new entry in `spotbugs-exclude.xml` needs the member's approval.
+
+## Results on 5 December 2026
+
+The full build of `develop` passed and met the coverage minimum. The last column shows the results after the three maintenance pull requests, which are now merged. [#394](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/394), [#395](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/395), [#396](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/396)
+
+| Module | Check | Before | After |
+|---|---|---|---|
+| C9 client | CPD | 2 duplicated blocks | 0 |
+| `common` | SpotBugs | 3 false positives (`EI_EXPOSE_REP` in `GlobalStatisticsReport`) | 0 |
+| C6 server | PMD | 2 empty `catch` blocks | 0 |
+| C6 client | CPD | 1 duplicated block of 54 lines | 1 duplicated block of 48 lines |
+| C6 client | SpotBugs | 2 findings in the Swing getters of `IU_PatientFollowUps` | 0 |
+
+The approximate script counted 1,128 methods. Eight had a complexity over 10, including two over 15. The highest was 18 in `IU_ManagePatients.isDirty`. Eight methods exceeded 50 lines. [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/maintenance-plan.md)
+
+## Course criteria
+
+- **DRY** keeps repeated logic in one place.
+- **KISS** keeps code and methods simple.
+- **YAGNI** limits changes to what is needed now.
+- **Single responsibility** gives each class or method one clear purpose.
+- **Boy scout rule** calls for small cleanups in the code being changed.
