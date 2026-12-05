@@ -100,7 +100,7 @@ Counted on 05/12/2026 from the local logs of Claude Code (subagents and the sess
 
 ## Adam
 
-**Tool:** Claude Code (personal licence, 0 € for the project, assumption A3) for test designs, reviews and prompts; Codex (ChatGPT) from 24/11 and Antigravity (Gemini Pro licence) from 29/11 for test designs, JUnit tests, merges and wiki pages. Counted on 29/11/2026.
+**Tool:** Claude Code (personal licence, 0 € for the project, assumption A3) for test designs, reviews and prompts; Codex (ChatGPT) from 24/11 and Antigravity (Gemini Pro licence) from 29/11 for test designs, JUnit tests, merges, visual E-27 checks and wiki pages. Updated on 05/12/2026.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -113,7 +113,10 @@ Counted on 05/12/2026 from the local logs of Claude Code (subagents and the sess
 | It6 + It7 C6, C7 (cloud, 26–29/11) | Opus 5.5 99.5 %, Haiku 5.5 0.5 % | 451 | 1.84 M | 166.73 M | 0.24 M |
 | It6 + It7 C6, C7 (Codex, 26–29/11) | GPT-6.2 Sol 67.8 %, GPT-6 Luna 18.6 %, GPT-6.2 Astra 13.6 % | 816 | 1.94 M | 66.52 M | 0.25 M |
 | It6 + It7 C6, C7 (Antigravity, 29/11) | Gemini 4 Neon 54 %, Gemini 4 Hydrogen 39 %, Claude Sonnet 4.6 7 % | 222 | 1.16 M | 16.77 M | 0.16 M |
-| **Total** | | **2,828** | **16.37 M** | **695.47 M** | **1.69 M** |
+| It8 – It10 (Claude Code, 30/11 – 05/12, exact) | Opus 5.5 100 % | 166 | 0.71 M | 20.22 M | 0.13 M |
+| It8 – It10 (Codex, 30/11 – 05/12, exact) | GPT-6.2 Sol 76.7 %, GPT-6.2 Astra 16.5 %, GPT-6 Luna 6.8 % | 1,314 | 3.54 M | 167.24 M | 0.36 M |
+| It8 – It10 (Antigravity, 30/11 – 05/12, estimated chars/4) | Gemini 4 Neon 100 % | 831 | 0.72 M | 41.39 M | 0.37 M |
+| **Total** | | **5,139** | **21.34 M** | **924.32 M** | **2.55 M** |
 
 **Note:** the local logs of my laptop were lost when it was formatted during its repair, so the sessions run on it are not counted. During It1 most of the tests of UC22 were written by Javier with his agent (E-16), so those tokens are in his section. The cloud session of Milestone 3 only kept its logs from 23/11 to 25/11 (the container was restarted), so the work of 18–22/11 is not counted. The usage of Codex and Antigravity was counted by each tool from its own records.
 ## Rodrigo
