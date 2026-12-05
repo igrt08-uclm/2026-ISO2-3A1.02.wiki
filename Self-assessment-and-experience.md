@@ -39,6 +39,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 16/11/2026 | It2 – It3 |  😎 Confident | Work has been smoother and less challenging. |
 | 25/11/2026 | It4 – It5 |  😰 Anxious | Milestone 3 is still not finished. |
 | 29/11/2026 | It6 – It7 |  💪 Proud | Milestone 4 is nearly finished, so everything goes well. |
+| 05/12/2026 | It8 - It10 | 😎 Confident | I feel good. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
