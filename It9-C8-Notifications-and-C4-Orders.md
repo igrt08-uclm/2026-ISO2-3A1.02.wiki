@@ -52,8 +52,10 @@ Merged in `develop`: C8 ([#367](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/
 Status on 5 December 2026. The six patches it needs are merged ([#372](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/372) to [#377](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/377)).
 
 - **UC02 server (C8 1.0.0):** pull request [#382](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/382) open, CI green. New module `c8-notifications` with the hourly timer, the reminders 24 hours before each appointment, the report notices and the list of notifications of the patient. It is wired in the client `Main` (decision of Javier).
-- **UC02 client:** `IU_Notifications` and the button *My notifications* are written on top of #382; the pull request is opened when #382 is merged.
+- **UC02 client (C8 1.0.0):** `IU_Notifications` and the button *My notifications*: pull request [#387](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/387), stacked on #382 (the diff shows only the client).
 - **UC08 (C4 1.2.0):** pull request [#380](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/380) open, CI green: own orders and execution schedules, with the button *My Orders & Schedules* and the wiring in `Main`.
+
+Javier requested changes on #380 and #382; the fixes are pushed and the re-review is requested.
 
 ## Testing
 The test tables are written by Requirements and wait for the confirmation of Testing: [UC02 server](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC02-server-test-design.md) (60 cases, TC02S), the UC02 client table (16 cases, TC02C) and the UC08 table. The JUnit tests are written from the tables before the code (rule 17) and the build with the maintenance report has 0 new findings.
