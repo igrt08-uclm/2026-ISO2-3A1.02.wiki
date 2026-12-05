@@ -24,9 +24,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
 | **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
 | **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
-| **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm | 😎 Confident |  |  | 😩 Tired |  |
-| **It9** – C8 Notifications and C4 |  | 😌 Calm | 😰 Anxious |  |  | 😩 Tired |  |
-| **It10** – C9 Statistics |  | 😌 Calm | 😰 Anxious |  |  | 😩 Tired |  |
+| **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm | 😎 Confident |  |  | 😩 Tired | 😌 Calm, 💪 Proud |
+| **It9** – C8 Notifications and C4 |  | 😌 Calm | 😰 Anxious |  |  | 😩 Tired | 😌 Calm |
+| **It10** – C9 Statistics |  | 😌 Calm | 😰 Anxious |  |  | 😩 Tired | 💪 Proud |
 | **It11** – Transition: final delivery |  |  |  |  |  |  |  |
 
 ## 2. Comments and final self-appraisal
@@ -136,9 +136,10 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 16/11/2026 | It2 – It3 | 😫 Overwhelmed | My laptop came back and I designed the tests of C2 and C3 myself, but almost all the work came in the same week, together with the exams of other subjects. |
 | 25/11/2026 | It4 – It5 | 😫 Overwhelmed | The pull requests of C4 and C5 were stacked and Implementation and Testing changed the same files (E-25), so I spent many hours on merges and on tests that had to be redone. |
 | 29/11/2026 | It6 – It7 | 😫 Overwhelmed | In one weekend I tested the five patches, UC10, UC01 and the server of UC09, set up the test reports and did the manual test of UC10, with the milestone already late (E-28). |
+| 05/12/2026 | It8 – It10 | 😌 Calm, 💪 Proud | Drafting the T.04 test designs ahead of the code and collecting Design's answers early made the patches (C4 1.1.2/1.1.3, C5 1.2.2, C2 1.1.4/1.1.5), UC12 discharge and UC05 much smoother, with green maintenance checks and desktop visual verifications (E-27). In the final stretch I reviewed the read-patch test designs and JUnit tests, ran the visual checks for UC05, UC03, UC08, UC02 and C9, and closed Problem 2 of the T2 testing part. |
 
 **Final self-appraisal** *(at the end of the project)*
-- **My contribution:** 
-- **What I did well:** 
-- **What I would improve:** 
-- **How I used the AI agent:**
+- **My contribution:** Testing lead across the project: configured JaCoCo coverage thresholds and Surefire/JaCoCo test reports, designed T.04 test tables and wrote JUnit 6 unit, integration and headless Swing tests across C1–C7, ran manual desktop verifications with screenshots (E-27), maintained the requirements traceability matrix, and completed Problem 2 (Step 1 and final closure) and Problem 3 (Step 3, 200 JUnit tests) in T2.
+- **What I did well:** Writing T.04 test designs from the approved Design documents before code existed, collecting Design clarifications instead of inventing expected results, catching real UI and contract discrepancies without editing production code (rule 17), and verifying full builds and maintenance checks before pushing.
+- **What I would improve:** Getting set up earlier in Iteration 1 (delayed by my laptop repair), starting with stricter one-task-per-session discipline to spend fewer cached tokens, and coordinating merges earlier during Milestone 3 to avoid colliding on the same files (E-25).
+- **How I used the AI agent:** Used Claude Code, Codex and Antigravity under `AGENTS.md` (Spec-Driven cycle, separate worktrees per branch, and a structured handoff) to generate JUnit 6 tests from T.04 tables, run filtered Maven/maintenance checks, execute visual desktop checks (E-27), and verify Git/GitHub state before commits and pull requests, keeping every expected outcome grounded in the approved Design and issues.
