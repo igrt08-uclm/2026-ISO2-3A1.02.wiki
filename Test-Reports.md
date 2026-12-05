@@ -85,3 +85,38 @@ Results of `mvn -B -ntp clean verify` on `develop`, commit `1a4efbe` (after the 
 | `client/c6-portal` | 62 | 0 | 0 | 0 | 96.1% (345/359) | 75.7% (53/70) |
 | `client/c7-reports` | 88 | 0 | 0 | 0 | 99.6% (540/542) | 95.2% (120/126) |
 | **Total** | **2185** | **0** | **0** | **0** | **96.2% (6572/6832)** | **94.9% (2214/2334)** |
+
+## Development for v0.10.0 (5/12/2026)
+
+Results of `mvn -B -ntp -Pmaintenance clean verify` on `develop`, commit `e99c2e8` (UC02, UC03, UC08 and C9 merged): `BUILD SUCCESS`, with PMD, CPD and SpotBugs reports. It is not a release yet: `v0.10.0` is not tagged. There are **2,742 tests** in 22 modules (19 components plus the parent and the aggregators), no failures, no errors and none skipped. Testing (Adam) confirmed the same numbers with `mvn clean verify`.
+
+| Module | Tests | Failures | Errors | Skipped | Line coverage | Branch coverage |
+|---|---:|---:|---:|---:|---:|---:|
+| `common` | 114 | 0 | 0 | 0 | 82.9% (672/811) | 83.3% (35/42) |
+| `server/c1-access` | 220 | 0 | 0 | 0 | 100.0% (246/246) | 99.1% (115/116) |
+| `server/c2-configuration` | 264 | 0 | 0 | 0 | 100.0% (342/342) | 97.6% (240/246) |
+| `server/c3-patients` | 216 | 0 | 0 | 0 | 97.5% (195/200) | 97.3% (109/112) |
+| `server/c4-orders` | 253 | 0 | 0 | 0 | 97.5% (356/365) | 98.3% (175/178) |
+| `server/c5-appointments` | 300 | 0 | 0 | 0 | 98.9% (650/657) | 98.7% (369/374) |
+| `server/c6-portal` | 137 | 0 | 0 | 0 | 99.4% (309/311) | 98.4% (124/126) |
+| `server/c7-reports` | 175 | 0 | 0 | 0 | 98.9% (367/371) | 98.6% (205/208) |
+| `server/c8-notifications` | 59 | 0 | 0 | 0 | 97.0% (131/135) | 100.0% (62/62) |
+| `server/c9-statistics` | 84 | 0 | 0 | 0 | 99.1% (221/223) | 96.4% (81/84) |
+| `client/c1-access` | 164 | 0 | 0 | 0 | 76.1% (584/767) | 92.5% (135/146) |
+| `client/c2-configuration` | 140 | 0 | 0 | 0 | 98.7% (952/965) | 94.0% (392/417) |
+| `client/c3-patients` | 135 | 0 | 0 | 0 | 97.4% (335/344) | 93.1% (148/159) |
+| `client/c4-orders` | 130 | 0 | 0 | 0 | 98.0% (599/611) | 98.6% (139/141) |
+| `client/c5-appointments` | 94 | 0 | 0 | 0 | 95.3% (773/811) | 86.0% (148/172) |
+| `client/c6-portal` | 109 | 0 | 0 | 0 | 97.5% (589/604) | 80.7% (92/114) |
+| `client/c7-reports` | 88 | 0 | 0 | 0 | 99.6% (541/543) | 95.2% (120/126) |
+| `client/c8-notifications` | 12 | 0 | 0 | 0 | 100.0% (66/66) | 90.9% (10/11) |
+| `client/c9-statistics` | 48 | 0 | 0 | 0 | 98.3% (341/347) | 93.3% (56/60) |
+| **Total** | **2742** | **0** | **0** | **0** | **94.8% (8269/8719)** | **95.2% (2755/2894)** |
+
+`client/c1-access` shows 76.1 % of lines here because `Main` is part of the report; the JaCoCo check of the module leaves `Main` out and passes.
+
+### Test tables and manual GUI verification (E-27)
+
+- The 12 tables of cases of Iterations 8 to 10 (UC03 three, UC08 one, UC02 two and C9 six) are confirmed by Testing.
+- The manual GUI verification (E-27) is done with screenshots in the pull requests #380 (UC08), #386 (UC03), #387 (UC02), #388 (UC11), #389 (UC16) and #390 (UC21): shortcuts, roles, empty states, date validation and `Back` work.
+- Three minor defects were found: (a) UC03: the welcome button and the window title said *Procedure history* instead of *My Procedure History* (fixed in [#399](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/399)); (b) UC08: some columns of the table cut names, states or dates; (c) UC21: the button says *Global statistics* and the screen *Global Statistics*. (b) and (c) are not fixed yet.
