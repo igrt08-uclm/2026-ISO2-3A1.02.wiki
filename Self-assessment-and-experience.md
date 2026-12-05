@@ -24,9 +24,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It5** – C5 Appointment planning | 😰 Anxious | Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
 | **It6** – C6 Patient portal (part 1) | 💪 Proud | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
 | **It7** – C7 Execution and reports | 💪 Proud | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
-| **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident |  |  | 😩 Tired | 😌 Calm, 💪 Proud |
-| **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious |  |  | 😩 Tired | 😌 Calm |
-| **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious |  |  | 😩 Tired | 💪 Proud |
+| **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident | 😌 Calm |  | 😩 Tired | 😌 Calm, 💪 Proud |
+| **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious | 😎 Confident |  | 😩 Tired | 😌 Calm |
+| **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious | 💪 Proud |  | 😩 Tired | 💪 Proud |
 | **It11** – Transition: final delivery |  |  |  |  |  |  |  |
 
 ## 2. Comments and final self-appraisal
@@ -93,12 +93,15 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 26/11/2026 | It5 – C5 Appointment planning | 💪 Proud | I designed the whole C5 component (3 use cases) and we got Milestone 3 released with v0.5.0. We picked up the pace, worked together to clean up the backlog we had piled up (15 open PRs), and took back control of the project. |
 | 29/11/2026 | It6 – C6 Patient portal (part 1) | 🤔 Unsure | I feel like there have been too many patches and retroactive modifications, and I am unsure whether that is because of mistakes we made earlier or if the working methodology is supposed to be like that. |
 | 29/11/2026 | It7 – C7 Execution and reports | 🤔 Unsure | I am unsure whether we are going to finish the project smoothly or fall into the patches spiral again. |
+| 05/12/2026 | It8 – C6 (part 2) and C3 discharge | 😌 Calm | Designing UC03 and UC05 (#317) in PlantUML went smoothly, and by this point the project was clearly shaping up much better and looking on track to pass cleanly. |
+| 05/12/2026 | It9 – C8 Notifications and C4 | 😎 Confident | Designing UC08 for C4 (#362) was straightforward and merged quickly; with the workflow settled, I felt confident that we would finish the remaining iterations without trouble. |
+| 05/12/2026 | It10 – C9 Statistics | 💪 Proud | I designed UC11 and UC16 for C9 (#361) and closed the remaining Requirements confirmations (D97–D99, D102). Seeing v0.10.0 released with 2,743 tests and 0 findings makes me confident we are in a great position for the final delivery. |
 
 **Final self-appraisal** *(at the end of the project)*
-- **My contribution:** 
-- **What I did well:** 
-- **What I would improve:** 
-- **How I used the AI agent:** 
+- **My contribution:** Design discipline (with Denis): I delivered the design work requested across the iterations—C1 (#48, #77, #98, #200), C2 (#102, #127), Visual Paradigm model cleanup (#145), full C5 design (#169), C4 alignment (#201), C6 across Iterations 6 and 8 (#224, #317), UC08 in C4 (#362), and UC11 and UC16 in C9 (#361)—as well as migrating the UML models from Visual Paradigm to modular PlantUML (D-046, #181) and adding alternative flows to the C1–C5 analysis sequence diagrams (#259, #263). The first weeks took me longer because Visual Paradigm made the work cumbersome, but later on I worked much more comfortably and kept up well.
+- **What I did well:** Beyond delivering my design tasks, I contributed workflow ideas that helped the whole team: proposing to centralise the agent rules in a shared `AGENTS.md` at the root of the repository instead of each member keeping their own rules ([[Meeting 5]]), proposing the move away from Visual Paradigm to PlantUML (D-046), and adding the decision ownership matrix and micro-decision threshold to `AGENTS.md` (#219).
+- **What I would improve:** Speaking up to drop Visual Paradigm earlier instead of spending weeks fighting against it before proposing the switch to PlantUML.
+- **How I used the AI agent:** I used Antigravity CLI, Codex, and T3 Code—learning to use an agentic development environment (ADE) to manage threads, worktrees, and delegated subagents—following `AGENTS.md` for planning, PlantUML diagrams, PR reviews, and issue tracking while keeping design decisions under my own review.
 
 ### Denis-Alexandru Ionescu Telibasa (Design)
 | Date | Stage | Feeling | Comment |
