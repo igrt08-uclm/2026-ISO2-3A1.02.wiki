@@ -7,9 +7,9 @@
 | **Phase** | Construction |
 | **Components** | C8 Notifications · C4 Clinical orders (tracking of orders) |
 | **Use cases** | ✅ UC02 Receive automatic notifications and reminders about appointments (FR02) · ✅ UC08 Track own orders and consult execution schedules (FR08) |
-| **Versions on `develop`** | C8 server `1.0.0-SNAPSHOT`, C8 client `1.0.0` and C4 `1.2.0-SNAPSHOT` (server and client). |
+| **Versions in `v0.10.0`** | C8 `1.0.0` (server and client) and C4 `1.2.0` (server and client). |
 | **Dates** | Due 06/12/2026 · Milestone 6 |
-| **Release** | Included in the single `v0.10.0` release, which is not yet published. |
+| **Release** | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0), published on 05/12/2026 ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)). |
 | **Effort** | Estimate 23.8 h ([[Planification]]) |
 | **Component issues** | C8 [#283](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/283) · C4 [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) |
 
@@ -58,6 +58,6 @@ The six patches this iteration needs are merged ([#372](https://github.com/igrt0
 Javier's requested changes on #380 and #382 were fixed and approved. The Alt+K mnemonic fix also merged on 5 December 2026 ([#393](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/393)).
 
 ## Testing
-The test tables are written by Requirements and are waiting for Adam's confirmation: [UC02 server](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC02-server-test-design.md) (60 cases, TC02S), the UC02 client table (16 cases, TC02C) and the UC08 table. The JUnit tests are written from the tables before the code (rule 17) and the build with the maintenance report has 0 new findings.
+The test tables were written by Requirements and confirmed by Testing: [UC02 server](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC02-server-test-design.md) (60 cases, TC02S), the UC02 client table (16 cases, TC02C) and the UC08 table. The JUnit tests are written from the tables before the code (rule 17) and the build with the maintenance report has 0 new findings.
 
 ← [[It8 C6 Portal and C3 Patients]] · [[It10 C9 Statistics]] · [[All iterations|Iterations]]

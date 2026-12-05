@@ -7,9 +7,9 @@
 | **Phase** | Construction |
 | **Components** | C6 Patient portal (part 2) · C3 Patients (discharge) |
 | **Use cases** | ✅ UC03 Consult the history of own completed diagnostic procedures (FR03) · ✅ UC05 Consult clinical guidelines and scheduling information for follow-up examinations (FR05) · ✅ UC12 Manage patient demographic data, discharge (FR12) |
-| **Versions on `develop`** | C6 `1.4.0-SNAPSHOT` (server and client). C3 `1.1.0-SNAPSHOT` at the UC12 discharge merge. |
+| **Versions in `v0.10.0`** | C6 `1.4.0` (server and client). C3 `1.1.1` (server) and `1.1.0` (client). |
 | **Dates** | Due 06/12/2026 · Milestone 5 |
-| **Release** | Included in the single `v0.10.0` release, which is not yet published. |
+| **Release** | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0), published on 05/12/2026 ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)). |
 | **Effort** | Estimate 30.3 h ([[Planification]]) |
 | **Component issues** | C6 [#186](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/186) · C3 [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) |
 
@@ -57,7 +57,7 @@ Requirements answered on 01/12 that a reschedule request does not change when a 
 
 **UC05 (C6 1.3.0): done on `develop`**, server [#353](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/353) and client [#378](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/378).
 
-**UC03 (C6 1.4.0): merged into `develop` on 5 December 2026.** The server is in [#379](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/379) and the client screen, `IU_PatientProcedureHistory`, is in [#386](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/386). The C6 duplicates were fixed in [#396](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/396), also merged that day. `common` is at `1.39.0-SNAPSHOT` on `develop`.
+**UC03 (C6 1.4.0): merged into `develop` on 5 December 2026.** The server is in [#379](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/379) and the client screen, `IU_PatientProcedureHistory`, is in [#386](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/386). The C6 duplicates were fixed in [#396](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/396), also merged that day. `common` is `1.39.0` in `v0.10.0`.
 
 ## Testing
 Each merged change has its test design (T.04) and its JUnit tests, and `mvn -B -ntp clean verify` was green in every pull request:
@@ -71,6 +71,6 @@ Each merged change has its test design (T.04) and its JUnit tests, and `mvn -B -
 | C5 1.2.2 | [C5-patch-1.2.2-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C5-patch-1.2.2-test-design.md) (TC5P-01 to 26) | 26 tests |
 | C2 1.1.4 | [C2-patch-1.1.4-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C2-patch-1.1.4-test-design.md) (TC17S-47 to 75, TC17C-28 to 43) | server and client tests |
 
-The maintenance report (`-Pmaintenance`) gives 0 findings of CPD, PMD and SpotBugs in the modules changed by UC12. The whole reactor on `develop` on 3/12 has 2,185 tests, no failures, 96.2 % of lines and 94.9 % of branches covered ([[Test Reports]]); the report for `v0.10.0` will be added when the release is made. The UC03 test tables are waiting for Adam's confirmation.
+The maintenance report (`-Pmaintenance`) gives 0 findings of CPD, PMD and SpotBugs in the modules changed by UC12. The whole reactor on `develop` on 3/12 has 2,185 tests, no failures, 96.2 % of lines and 94.9 % of branches covered ([[Test Reports]]); the UC03 test tables are confirmed by Testing.
 
 ← [[It7 C7 Execution and reports]] · [[All iterations|Iterations]]

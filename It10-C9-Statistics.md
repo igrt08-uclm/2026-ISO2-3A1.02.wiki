@@ -7,9 +7,9 @@
 | **Phase** | Construction |
 | **Components** | C9 Statistics |
 | **Use cases** | ✅ UC11 Consult operational metrics about own orders (FR11) · ✅ UC16 Generate operational reports on schedule occupancy rates (FR16) · ✅ UC21 Generate global statistics and usage reports (FR21) |
-| **Versions on `develop`** | C9 `1.2.0-SNAPSHOT` (server and client). |
+| **Versions in `v0.10.0`** | C9 `1.2.0` (server and client). |
 | **Dates** | Due 09/12/2026 · Milestone 7 |
-| **Release** | Included in the single `v0.10.0` release, which is not yet published. |
+| **Release** | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0), published on 05/12/2026 ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)). |
 | **Effort** | Estimate 36.7 h ([[Planification]]) |
 | **Component issue** | C9 [#287](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/287) |
 
@@ -71,9 +71,9 @@ The patches this iteration needs are merged ([#373](https://github.com/igrt08-uc
 - **UC11 server (C9 1.0.0):** pull request [#381](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/381) merged into `develop`. The new `c9-statistics` module shows physicians their own metrics (orders, waiting time, resource use and follow-up adherence).
 - **UC16 and UC21 servers (C9 1.1.0 and 1.2.0):** pull requests [#384](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/384) and [#385](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/385) merged into `develop`.
 - **Client:** All three screens merged into `develop` on 5 December 2026. The `client/c9-statistics` module provides `IU_OwnMetrics` ([#388](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/388)), `IU_OperationalReports` ([#389](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/389)) and `IU_GlobalStatistics` ([#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390)). [#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390) also adds the three welcome buttons (*My Order Metrics*, *Operational Reports*, *Global Statistics*, each with its permission) and the wiring of the three services in the client `Main`, per the decision of Javier.
-- The SpotBugs rule for `GlobalStatisticsReport` and the shared C9 screen parts were fixed in [#394](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/394) and [#395](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/395), both merged on 5 December 2026. `Main` is excluded from the JaCoCo check of `client-c1-access` because it builds the window and wires the services ([#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390)). The C1 client is at `1.2.23-SNAPSHOT` on `develop`.
+- The SpotBugs rule for `GlobalStatisticsReport` and the shared C9 screen parts were fixed in [#394](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/394) and [#395](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/395), both merged on 5 December 2026. `Main` is excluded from the JaCoCo check of `client-c1-access` because it builds the window and wires the services ([#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390)). The C1 client is `1.2.25` in `v0.10.0`.
 
 ## Testing
-The test tables of UC11, UC16 and UC21 (server: TC11S/TC11K, TC16S, TC21S; client: TC11C, TC16C, TC21C; welcome buttons: TC11W, TC16W, TC21W) are written by Requirements and are waiting for Adam's confirmation. The JUnit tests are written from them before the code (rule 17): 15 for `IU_OwnMetrics`, 18 for `IU_OperationalReports`, 15 for `IU_GlobalStatistics` and 12 for the welcome buttons, all green.
+The test tables of UC11, UC16 and UC21 (server: TC11S/TC11K, TC16S, TC21S; client: TC11C, TC16C, TC21C; welcome buttons: TC11W, TC16W, TC21W) were written by Requirements and confirmed by Testing. The JUnit tests are written from them before the code (rule 17): 15 for `IU_OwnMetrics`, 18 for `IU_OperationalReports`, 15 for `IU_GlobalStatistics` and 12 for the welcome buttons, all green.
 
 ← [[It9 C8 Notifications and C4 Orders]] · [[All iterations|Iterations]]
