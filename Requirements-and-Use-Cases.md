@@ -79,7 +79,7 @@ Where each requirement is built. The use case has the number of its requirement.
 | FR22 | UC22 Log in to the system through the corporate Single Sign-On | All users | 1 | [[It1 C1 Access and security]] | C1 Access and security | ✅ |
 | FR17 | UC17 Configure system parameters | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
 | FR20 | UC20 Configure and manage integration with other hospital systems | System administrator | 1 | [[It2 C2 Configuration and integrations]] | C2 Configuration and integrations | ✅ |
-| FR12 | UC12 Manage patient demographic data | Admissions staff | 2 | [[It3 C3 Patients]] (register, modify) · [[It8 C6 Portal and C3 Patients]] (discharge, on `develop`, release `v0.8.0` pending) | C3 Patients | ✅ |
+| FR12 | UC12 Manage patient demographic data | Admissions staff | 2 | [[It3 C3 Patients]] (register, modify) · [[It8 C6 Portal and C3 Patients]] (discharge, released in `v0.10.0`) | C3 Patients | ✅ |
 | FR06 | UC06 Order a diagnostic procedure | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | ✅ |
 | FR07 | UC07 Order periodic follow-up procedures with a defined recurrence interval; the system generates the future scheduling needs automatically | Physician | 2 | [[It4 C4 Clinical orders]] | C4 Clinical orders | ✅ |
 | FR13 | UC13 Manage the appointment schedule | Admissions staff | 2 | [[It5 C5 Appointment planning]] | C5 Appointment planning | ✅ |
@@ -89,8 +89,8 @@ Where each requirement is built. The use case has the number of its requirement.
 | FR04 | UC04 Submit incident reports and satisfaction surveys | Patient | 2 | [[It6 C6 Patient portal]] | C6 Patient portal | ✅ |
 | FR09 | UC09 Write, edit and review diagnostic reports, together with the associated medical images, for assigned patients | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | ✅ |
 | FR10 | UC10 Record procedure execution details and document clinical or operational incidents | Physician | 3 | [[It7 C7 Execution and reports]] | C7 Execution and reports | ✅ |
-| FR03 | UC03 Consult the history of own completed diagnostic procedures | Patient | 3 | It8 | C6 Patient portal | ✅ |
-| FR05 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations and periodic check-ups | Patient | 3 | It8 | C6 Patient portal | ✅ |
+| FR03 | UC03 Consult the history of own completed diagnostic procedures | Patient | 3 | [[It8 C6 Portal and C3 Patients]] | C6 Patient portal | ✅ |
+| FR05 | UC05 Consult clinical guidelines and scheduling information for follow-up examinations and periodic check-ups | Patient | 3 | [[It8 C6 Portal and C3 Patients]] | C6 Patient portal | ✅ |
 | FR02 | UC02 Receive automatic notifications and reminders about appointments | Patient (receives) | 3 | [[It9 C8 Notifications and C4 Orders]] | C8 Notifications | ✅ |
 | FR08 | UC08 Track the fulfillment status of own orders and consult the available execution schedules | Physician | 3 | [[It9 C8 Notifications and C4 Orders]] | C4 Clinical orders | ✅ |
 | FR11 | UC11 Consult operational metrics about own orders | Physician | 4 | [[It10 C9 Statistics]] | C9 Statistics | ✅ |

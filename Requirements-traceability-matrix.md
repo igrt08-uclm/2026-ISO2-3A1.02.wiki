@@ -42,7 +42,7 @@ Changes after the release: C4 patches [#332](https://github.com/igrt08-uclm/2026
 
 UC01, UC04, UC10 and the server of UC09 are included in `v0.6.0`. The client of UC09 and the C7 client patch 1.1.1 are included in `v0.7.0`.
 
-## Merged on `develop` (Milestone 5)
+## Released in `v0.10.0` (Milestone 5)
 
 | FR | Use case (issue) | Component | Use case diagram | Analysis | Design | Server: sub-issue → PR | Client: sub-issue → PR | Server: control class and tests | Client: screen and tests | Release | |
 |---|---|---|---|---|---|---|---|---|---|---|:---:|
@@ -51,9 +51,9 @@ UC01, UC04, UC10 and the server of UC09 are included in `v0.6.0`. The client of 
 
 UC12 is merged on `develop` (server [#339](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/339), client [#340](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/340)) and so is UC05 (server [#353](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/353), client [#378](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/378)). Both are included in `v0.10.0`. Patches that UC05 and UC12 need: C4 1.1.2 ([#332](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/332)), C4 1.1.3 ([#334](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/334)), C5 1.2.2 ([#335](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/335)) and C2 1.1.4 ([#342](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/342), [test design](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C2-patch-1.1.4-test-design.md)). UC03 ([#274](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/274)) merged into `develop` on 5 December 2026. The server ([#276](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/276)) merged in [#379](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/379) and the client ([#275](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/275)) in [#386](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/386). The C7 patch [#337](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/337) is merged in [#375](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/375).
 
-## Merged on `develop` (Milestones 6 and 7)
+## Released in `v0.10.0` (Milestones 6 and 7)
 
-UC08 ([#380](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/380)) and UC02 (server [#382](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/382), client [#387](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/387)) merged into `develop` on 5 December 2026. The C9 servers are merged (UC11 [#381](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/381), UC16 [#384](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/384), UC21 [#385](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/385)). The C9 clients merged on 5 December 2026 (UC11 [#388](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/388), UC16 [#389](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/389), UC21 [#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390)). The required patches are merged (see the issues below).
+UC08 ([#380](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/380)) and UC02 (server [#382](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/382), client [#387](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/387)) merged into `develop` on 5 December 2026. The C9 servers are merged (UC11 [#381](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/381), UC16 [#384](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/384), UC21 [#385](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/385)). The C9 clients merged on 5 December 2026 (UC11 [#388](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/388), UC16 [#389](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/389), UC21 [#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390)). The required patches are merged (see the issues below). All of them are in `v0.10.0`.
 
 | FR | Use case (issue) | Component | Analysis | Design | Patches that it needs |
 |---|---|---|---|---|---|
