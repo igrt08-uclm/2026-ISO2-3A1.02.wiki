@@ -125,10 +125,10 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 05/12/2026 | It8 – It10 | 😩 Tired | The project is starting to feel heavy and endless, with pull requests and reviews piling up in these last iterations. Luckily there is not much left, and I really want to finish it. |
 
 **Final self-appraisal** *(at the end of the project)*
-- **My contribution:** 
-- **What I did well:** 
-- **What I would improve:** 
-- **How I used the AI agent:** 
+- **My contribution:** I was in charge of Implementation: use cases and patches of the components (server and client), plans, issues, wiki pages and reviews of pull requests.
+- **What I did well:** I kept working to close my components even when the deadlines were tight, and I reviewed the pull requests of the last iterations.
+- **What I would improve:** Starting earlier and sharing the work better, so that pull requests and reviews do not pile up at the end.
+- **How I used the AI agent:** Claude Code, following our Spec-Driven Development: questions and a plan first, then implementation step by step; also to review pull requests and update the wiki, always deciding myself before anything was published.
 
 ### Adam Gouram (Testing)
 | Date | Stage | Feeling | Comment |
