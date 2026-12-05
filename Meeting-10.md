@@ -117,4 +117,4 @@
 - Implementation and testing wait for each other, which delays the use cases (0:09:50).
 - The pull request of the UC10 client was merged with its manual test pending.
 
-**Next meeting:** not discussed; meetings are on Sundays at 12:00 (Meeting 9).
+**Next meeting:** no further meeting was held; the pending work of Iteration 11 was coordinated by chat and in GitHub (see issue #405).
