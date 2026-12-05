@@ -20,13 +20,13 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It1** – C1 Access and security | 😰 Anxious | 😫 Overwhelmed | 💪 Proud | 🤒 Sick | 😌 Calm | 😫 Overwhelmed | 😓 Frustrated  |
 | **It2** – C2 Configuration and integrations | 😎 Confident | 😌 Calm | 😤 Frustrated | 😤 Frustrated | 😤 Frustrated | 😌 Calm | 😫 Overwhelmed |
 | **It3** – C3 Patients | 😎 Confident | 😎 Confident | 😤 Frustrated | 😐 Indifferent | 💪 Proud | 😌 Calm | 😫 Overwhelmed |
-| **It4** – C4 Clinical orders | 😎 Confident | 🤔 Unsure | 😌 Calm | 😌 Calm | 😕 Confused | 😫 Overwhelmed | 😫 Overwhelmed |
-| **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
-| **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
-| **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
-| **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm | 😎 Confident |  |  | 😩 Tired | 😌 Calm, 💪 Proud |
-| **It9** – C8 Notifications and C4 |  | 💪 Proud | 😰 Anxious |  |  | 😩 Tired | 😌 Calm |
-| **It10** – C9 Statistics |  | 💪 Proud, 😫 Overwhelmed | 😰 Anxious |  |  | 😩 Tired | 💪 Proud |
+| **It4** – C4 Clinical orders | 😰 Anxious | 🤔 Unsure | 😌 Calm | 😌 Calm | 😕 Confused | 😫 Overwhelmed | 😫 Overwhelmed |
+| **It5** – C5 Appointment planning | 😰 Anxious | Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
+| **It6** – C6 Patient portal (part 1) | 💪 Proud | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
+| **It7** – C7 Execution and reports | 💪 Proud | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
+| **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident |  |  | 😩 Tired | 😌 Calm, 💪 Proud |
+| **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious |  |  | 😩 Tired | 😌 Calm |
+| **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious |  |  | 😩 Tired | 💪 Proud |
 | **It11** – Transition: final delivery |  |  |  |  |  |  |  |
 
 ## 2. Comments and final self-appraisal
