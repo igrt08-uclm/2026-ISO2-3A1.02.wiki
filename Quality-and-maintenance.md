@@ -23,7 +23,7 @@ Rule 24 of `AGENTS.md` requires reading `doc/guidelines.md` before writing code 
 
 ## Results on 5 December 2026
 
-The full build of `develop` passed and met the coverage minimum. The last column shows the results after the maintenance pull requests (all merged) [#394](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/394), [#395](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/395), [#396](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/396)
+The full build of `develop` passed and met the coverage minimum. The last column shows the results after the maintenance pull requests (all merged) [#394](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/394), [#395](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/395), [#396](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/396), [#398](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/398), [#399](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/399), [#400](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/400) and [#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401)
 
 | Module | Check | Before | After |
 |---|---|---|---|
@@ -38,7 +38,7 @@ The full build of `develop` passed and met the coverage minimum. The last column
 
 [#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) is merged, so PMD, CPD and SpotBugs report 0 findings in the 22 modules.
 
-The approximate script counted 1,128 methods. Eight had a complexity over 10, including two over 15. The highest was 18 in `IU_ManagePatients.isDirty`. Eight methods exceeded 50 lines. [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/maintenance-plan.md)
+The approximate script counted 1,128 methods. Eight had a complexity over 10, including two over 15. The highest was 18 in `IU_ManagePatients.isDirty`; [#404](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/404) simplifies it, together with the other long methods of C2, C5 and C4. Eight methods exceeded 50 lines. [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/maintenance-plan.md)
 
 ## Course criteria
 
