@@ -32,4 +32,4 @@ The second part of the lab project also covers maintenance (#308).
 - [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/maintenance-plan.md) (merged in [#322](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/322) on 1 December).
 - [Testing plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/testing-plan.md) (merged in [#333](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/333) on 1 December).
 - Maintenance report with PMD and SpotBugs (#323): `mvn -Pmaintenance clean verify`.
-- Preventive maintenance ([#325](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/325), 1 December 2026): SpotBugs findings from 50 to 0, PMD from 4 to 2 and duplicated blocks from 11 to 1 (the one of C6 is pending).
+- Preventive maintenance ([#325](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/325), 1 December 2026): SpotBugs findings from 50 to 0, PMD from 4 to 2 and duplicated blocks from 11 to 1 (the one of C6 was removed on 5 December, see [[Quality and maintenance]]).

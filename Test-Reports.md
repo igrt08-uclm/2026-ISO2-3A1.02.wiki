@@ -65,7 +65,7 @@ The sections above are the reports of the lab session. These are the results of 
 
 ## Development after v0.7.0 (3/12/2026)
 
-Results of `mvn -B -ntp clean verify` on `develop`, commit `1a4efbe` (after the discharge of UC12 and the patches C4 1.1.2 and 1.1.3, C5 1.2.2 and C2 1.1.4, all for Iteration 8): `BUILD SUCCESS`. It is not a release: `v0.8.0` is not tagged yet. There are **2,185 tests** (175 more than in `v0.7.0`), no failures, no errors and none skipped.
+Results of `mvn -B -ntp clean verify` on `develop`, commit `1a4efbe` (after the discharge of UC12 and the patches C4 1.1.2 and 1.1.3, C5 1.2.2 and C2 1.1.4, all for Iteration 8): `BUILD SUCCESS`. It was not a release: the content went into `v0.10.0`. There are **2,185 tests** (175 more than in `v0.7.0`), no failures, no errors and none skipped.
 
 | Module | Tests | Failures | Errors | Skipped | Line coverage | Branch coverage |
 |---|---:|---:|---:|---:|---:|---:|
@@ -86,9 +86,9 @@ Results of `mvn -B -ntp clean verify` on `develop`, commit `1a4efbe` (after the 
 | `client/c7-reports` | 88 | 0 | 0 | 0 | 99.6% (540/542) | 95.2% (120/126) |
 | **Total** | **2185** | **0** | **0** | **0** | **96.2% (6572/6832)** | **94.9% (2214/2334)** |
 
-## Development for v0.10.0 (5/12/2026)
+## Development before the release v0.10.0 (5/12/2026)
 
-Results of `mvn -B -ntp -Pmaintenance clean verify` on `develop`, commit `e99c2e8` (UC02, UC03, UC08 and C9 merged): `BUILD SUCCESS`, with PMD, CPD and SpotBugs reports. It is not a release yet: `v0.10.0` is not tagged. There are **2,742 tests** in 22 modules (19 components plus the parent and the aggregators), no failures, no errors and none skipped. Testing (Adam) confirmed the same numbers with `mvn clean verify`.
+Results of `mvn -B -ntp -Pmaintenance clean verify` on `develop`, commit `e99c2e8` (UC02, UC03, UC08 and C9 merged): `BUILD SUCCESS`, with PMD, CPD and SpotBugs reports. The release `v0.10.0` was made from it ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)), see the last section. There are **2,742 tests** in 22 modules (19 components plus the parent and the aggregators), no failures, no errors and none skipped. Testing (Adam) confirmed the same numbers with `mvn clean verify`.
 
 | Module | Tests | Failures | Errors | Skipped | Line coverage | Branch coverage |
 |---|---:|---:|---:|---:|---:|---:|
@@ -120,3 +120,7 @@ Results of `mvn -B -ntp -Pmaintenance clean verify` on `develop`, commit `e99c2e
 - The 12 tables of cases of Iterations 8 to 10 (UC03 three, UC08 one, UC02 two and C9 six) are confirmed by Testing.
 - The manual GUI verification (E-27) is done with screenshots in the pull requests #380 (UC08), #386 (UC03), #387 (UC02), #388 (UC11), #389 (UC16) and #390 (UC21): shortcuts, roles, empty states, date validation and `Back` work.
 - Three minor defects were found: (a) UC03: the welcome button and the window title said *Procedure history* instead of *My Procedure History* (fixed in [#399](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/399)); (b) UC08: some columns of the table cut names, states or dates; (c) UC21: the button says *Global statistics* and the screen *Global Statistics*. (b) and (c) are fixed in [#400](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/400).
+
+## Release v0.10.0 (5/12/2026)
+
+Build of `release/0.10.0` at commit `c56ceb2` (release versions without `-SNAPSHOT`). The tag `v0.10.0` points to the same tree as its merge `ec42bd4`. Result: `BUILD SUCCESS` with the maintenance profile (`-Pmaintenance`), with no PMD, CPD or SpotBugs findings in the log. There are **2,743 tests** in 22 modules, with no failures, no errors and none skipped. The only difference with the 2,742 of `develop` above is one more test in `client/c4-orders` (131 instead of 130).
