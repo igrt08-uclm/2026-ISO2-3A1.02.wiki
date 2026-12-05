@@ -17,10 +17,12 @@ taken and the meetings held. The versions and tags of every iteration are in [[T
 | ✅ | [[It5 C5 Appointment planning]] | C5 Appointment planning | UC13, UC15, UC14 | Milestone 3 | 22/11/2026 → **26/11/2026** | [v0.5.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.5.0) |
 | ✅ | [[It6 C6 Patient portal]] | C6 Patient portal | UC01, UC04 | Milestone 4 | 29/11/2026 → **30/11/2026** | [v0.6.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.6.0) |
 | ✅ | [[It7 C7 Execution and reports]] | C7 Execution and reports | UC10, UC09 | Milestone 4 | 29/11/2026 → **30/11/2026** | [v0.7.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.7.0) |
-| ✅ | [[It8 C6 Portal and C3 Patients]] | C6 Patient portal, C3 Patients | UC03, UC05, UC12 (discharge) | Milestone 5 | 06/12/2026 | v0.8.0 |
-| ✅ | [[It9 C8 Notifications and C4 Orders]] | C8 Notifications, C4 Clinical orders | UC02, UC08 | Milestone 6 | 06/12/2026 | v0.9.0 |
-| ✅ | [[It10 C9 Statistics]] | C9 Statistics | UC11, UC16, UC21 | Milestone 7 | 09/12/2026 | v0.10.0 |
-| ⏳ | It11 · Transition | Integration, deployment and user manual | — | — | before 15/12/2026 | **v1.0.0** |
+| ✅ | [[It8 C6 Portal and C3 Patients]] | C6 Patient portal, C3 Patients | UC03, UC05, UC12 (discharge) | Milestone 5 | 06/12/2026 | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0) ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)) |
+| ✅ | [[It9 C8 Notifications and C4 Orders]] | C8 Notifications, C4 Clinical orders | UC02, UC08 | Milestone 6 | 06/12/2026 | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0) ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)) |
+| ✅ | [[It10 C9 Statistics]] | C9 Statistics | UC11, UC16, UC21 | Milestone 7 | 09/12/2026 | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0) ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)) |
+| ⏳ | It11 · Transition | Integration, deployment and user manual | — | — | 10/12/2026 → 15/12/2026 (Javier: integration and packaging) | **v1.0.0** (final) |
+
+`v0.8.0` and `v0.9.0` were not tagged on their own: Iterations 8 and 9 went out in `v0.10.0`, together with Iteration 10.
 
 The page of each iteration is written when it starts and completed when it ends.
 
@@ -45,10 +47,10 @@ gantt
     It6 C6 Patient portal                :done,          it6, 2026-11-23, 2026-11-30
     It7 C7 Execution and reports         :done,          it7, 2026-11-23, 2026-11-30
     section Milestones 5 and 6
-    It8 C6 and C3                        :active, it8, 2026-11-30, 2026-12-06
-    It9 C8 and C4                        :        it9, 2026-11-30, 2026-12-06
+    It8 C6 and C3                        :done,   it8, 2026-11-30, 2026-12-06
+    It9 C8 and C4                        :done,   it9, 2026-11-30, 2026-12-06
     section Milestone 7
-    It10 C9 Statistics                   :        it10, 2026-12-07, 2026-12-09
+    It10 C9 Statistics                   :done,   it10, 2026-12-07, 2026-12-09
     section Transition
     It11 Integration and delivery        :        it11, 2026-12-10, 2026-12-15
 ```
