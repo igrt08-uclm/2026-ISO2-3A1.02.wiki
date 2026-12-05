@@ -25,8 +25,8 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
 | **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
 | **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm | 😎 Confident |  |  | 😩 Tired | 😌 Calm, 💪 Proud |
-| **It9** – C8 Notifications and C4 |  | 😌 Calm | 😰 Anxious |  |  | 😩 Tired | 😌 Calm |
-| **It10** – C9 Statistics |  | 😌 Calm | 😰 Anxious |  |  | 😩 Tired | 💪 Proud |
+| **It9** – C8 Notifications and C4 |  | 💪 Proud | 😰 Anxious |  |  | 😩 Tired | 😌 Calm |
+| **It10** – C9 Statistics |  | 💪 Proud, 😫 Overwhelmed | 😰 Anxious |  |  | 😩 Tired | 💪 Proud |
 | **It11** – Transition: final delivery |  |  |  |  |  |  |  |
 
 ## 2. Comments and final self-appraisal
@@ -54,13 +54,15 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 29/11/2026 | It2 – It3 | 😌 Calm, 😎 Confident | We started to know how the work is done (issues, branches, pull requests and the wiki), so everything went much faster than at the beginning. |
 | 29/11/2026 | It4 – It5 | 🤔 Unsure, 😰 Anxious | There were new rules and changes, and Milestone 3 went past its due date with C4 and C5 not finished. |
 | 29/11/2026 | It6 – It7 | 🤩 Motivated, 💪 Proud | I moved from requirements to implementing UC10, and seeing it merged made me want to finish the rest, although Milestone 4 is still tight. |
-| 03/12/2026 | It8 – It10 | 😌 Calm | These weeks were quiet for me. I worked on the requirements of the last use cases (UC02, UC08, UC11, UC16 and UC21), the use case diagrams and the wiki, and the team agreed the answers without problems, so I never felt rushed. |
+| 05/12/2026 | It8 | 😌 Calm | After the requirements of the last use cases were agreed, I implemented UC03 (server and client) and started the maintenance work: the maintenance profile with PMD, CPD, SpotBugs and JaCoCo in the CI report (#321–#331). Reviewing the patches of Adam and the UC05 client of Javier went smoothly. |
+| 05/12/2026 | It9 | 💪 Proud | I implemented UC08, UC02 (the new component C8) and the read patches of C1 to C7 that C8 and C9 needed, all with the test tables written first. Seeing the whole chain merged, with Adam's manual checks, made me feel the project was close to done. |
+| 05/12/2026 | It10 | 💪 Proud, 😫 Overwhelmed | I implemented UC11, UC16 and UC21 (C9), removed the duplicated code that CPD found, fixed the defects of the manual verification and prepared the release v0.10.0 (#402, #403). It was a lot of pull requests in a few days and I had to be careful not to break the 80 % coverage rule, but the final build has 2,743 tests and 0 findings. |
 
-**Final self-appraisal** *(at the end of the project)*
-- **My contribution:** 
-- **What I did well:** 
-- **What I would improve:** 
-- **How I used the AI agent:** 
+**Final self-appraisal** *(at the end of the project; Iteration 11 will be added after the final delivery)*
+- **My contribution:** Requirements and Minutes: the requirements and use case diagrams of all the iterations and the minutes of the meetings. From Iteration 7 on I also implemented: UC10 and the client of UC09 (C7), UC03 (C6), UC08 (C4), UC02 (the new C8) and UC11, UC16 and UC21 (C9), with the read patches of C1, C2, C3, C4, C5 and C7 that they needed. I set up the maintenance profile (PMD, CPD, SpotBugs, JaCoCo) and its CI report, removed the duplicated code, wrote the maintenance plan and the user manual, kept `DECISIONS.md` and the wiki up to date, and prepared and published the release v0.10.0 (#402, #403). About 52 hours in Iterations 8 to 10 according to the *Real hours* workbook.
+- **What I did well:** I kept the work in small pull requests with the test tables first (rule 17), checked the numbers (tests, coverage, findings) before each merge, and kept the wiki, the issues and the real hours in step with the code. I also helped the team to merge on time by reviewing and by answering Design and Analysis questions early.
+- **What I would improve:** Starting the maintenance checks in Iteration 1 instead of in Iteration 8, because the duplicated code and the SpotBugs findings piled up and cost a whole week to clean. Asking for reviews earlier so that the pull requests do not wait for the last days, and counting my hours every week instead of at the end.
+- **How I used the AI agent:** The agents worked under `AGENTS.md` (Spec-Driven cycle): I wrote or checked the specification and the test tables, the agent wrote the code and the first draft of the documents, and I reviewed every diff and ran the full build myself before merging. I used one conversation per task and a second agent for mechanical or writing tasks to save tokens (see [[Token usage]]). The mistakes I had to correct were mostly wrong numbers and instructions that the agent applied too widely, so I always checked the result against the code.
 
 ### Rodrigo Muñoz Martín (Analysis)
 | Date | Stage | Feeling | Comment |
