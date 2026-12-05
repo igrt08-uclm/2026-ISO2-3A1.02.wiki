@@ -15,7 +15,7 @@
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ⏳ | ⏳ | ⏳ | ⏳ |
+| ✅ | ✅ | ✅ | ⏳ | ⏳ |
 
 ## Requirements
 The requirements of the three use cases were agreed on 03/12 by Requirements and the Coordinator, from the drafts and answers in each issue. The agreed scenarios and rules are in the description of each issue.
@@ -49,15 +49,21 @@ Patches of finished components that these use cases need (D-036). They say what 
 The versions of the patches are proposed and the Coordinator confirms them (D-036).
 
 ## Analysis
-Pending.
+Merged in `develop` (decisions D83 to D95 and the class diagram of C1 to C9, [#360](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/360)).
 
 ## Design
-Pending.
+Merged in `develop`: C8 ([#367](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/367)), UC08 in C4 ([#362](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/362)) and C9 ([#368](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/368)). The read contracts of the patches are in each design.
 
 ## Implementation
-Pending.
+Status on 5 December 2026. The patches it needs are merged ([#373](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/373), [#372](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/372), [#374](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/374), [#376](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/376), [#377](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/377)).
+
+- **UC11 server (C9 1.0.0):** pull request [#381](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/381) open, CI green. New module `c9-statistics` with the own metrics of the physician (orders, waiting time, resource use and follow-up adherence).
+- **UC16 and UC21 servers (C9 1.1.0 and 1.2.0):** pull requests [#384](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/384) and [#385](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/385), stacked (UC16 on #381, UC21 on #384).
+- **Client (C9 1.0.0 to 1.2.0):** module `client/c9-statistics` with the screens `IU_OwnMetrics` ([#388](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/388)), `IU_OperationalReports` ([#389](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/389)) and `IU_GlobalStatistics` ([#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390)). [#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390) also adds the three welcome buttons (*My Order Metrics*, *Operational Reports*, *Global statistics*, each with its permission) and the wiring of the three services in the client `Main`, per the decision of Javier.
+- **Stack and merge order:** each pull request has the branch below as its base, so its diff shows only its own change, and GitHub moves it to `develop` when the one below is merged. Order: #381, #384, #385, #388, #389, #390. The CI of the stacked ones runs after that move.
+- **Maintenance report** of the last branch (`mvn -B -Pmaintenance clean verify`): PMD 0, SpotBugs 0 (the getters of the Swing components are accepted in `spotbugs-exclude.xml`, as in the other screens) and 2 duplicated blocks of CPD between `IU_OwnMetrics` and `IU_OperationalReports`, explained in [#389](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/389). `Main` is excluded from the JaCoCo check of `client-c1-access` because it only builds the window and wires the services (explained in [#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390), to agree with Ignacio).
 
 ## Testing
-Pending.
+The test tables of UC11, UC16 and UC21 (server: TC11S/TC11K, TC16S, TC21S; client: TC11C, TC16C, TC21C; welcome buttons: TC11W, TC16W, TC21W) are written by Requirements and wait for the confirmation of Testing. The JUnit tests are written from them before the code (rule 17): 15 for `IU_OwnMetrics`, 18 for `IU_OperationalReports`, 15 for `IU_GlobalStatistics` and 12 for the welcome buttons, all green.
 
 ← [[It9 C8 Notifications and C4 Orders]] · [[All iterations|Iterations]]

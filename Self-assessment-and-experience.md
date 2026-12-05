@@ -24,9 +24,9 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It5** – C5 Appointment planning | 😎 Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
 | **It6** – C6 Patient portal (part 1) | 😎 Confident | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
 | **It7** – C7 Execution and reports | 😎 Confident | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
-| **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm | 😎 Confident |  |  |  |  |
-| **It9** – C8 Notifications and C4 |  | 😌 Calm | 😰 Anxious |  |  |  |  |
-| **It10** – C9 Statistics |  | 😌 Calm | 😰 Anxious |  |  |  |  |
+| **It8** – C6 (part 2) and C3 discharge |  | 😌 Calm | 😎 Confident |  |  | 😩 Tired |  |
+| **It9** – C8 Notifications and C4 |  | 😌 Calm | 😰 Anxious |  |  | 😩 Tired |  |
+| **It10** – C9 Statistics |  | 😌 Calm | 😰 Anxious |  |  | 😩 Tired |  |
 | **It11** – Transition: final delivery |  |  |  |  |  |  |  |
 
 ## 2. Comments and final self-appraisal
@@ -120,6 +120,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 29/11/2026 | It2 – It3 | 😌 Calm, 💪 Proud | I knew the workflow better than at the start and the work with the AI agent and the Git rules became routine, so C2 and C3 went much faster than C1. |
 | 29/11/2026 | It4 – It5 | 😫 Overwhelmed, 💪 Proud | C4 and C5 were a lot of work, with many pull requests to fix and review at the same time, and Milestone 3 went past its due date. Even so, I closed both components with all their pull requests merged. |
 | 29/11/2026 | It6 – It7 | 😰 Anxious, 😎 Confident | The patches for C6 and C7 and the UC01 pull requests piled up and the time was tight. Once the five patches were merged and UC01 was implemented with Design's answers, I felt much more in control. |
+| 05/12/2026 | It8 – It10 | 😩 Tired | The project is starting to feel heavy and endless, with pull requests and reviews piling up in these last iterations. Luckily there is not much left, and I really want to finish it. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 

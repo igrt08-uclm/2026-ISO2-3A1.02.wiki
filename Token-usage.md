@@ -138,7 +138,10 @@ Each cost is calculated from the tables below, iteration by iteration, with the 
 | It2 + It3 C2, C3 | Sonnet 5.5 (90 %), Opus 5.5 (10 %) | 924 | 6.74 M | 327.92 M | 1.03 M |
 | It4 + It5 C4, C5 | Sonnet 5.5 (61 %), Opus 5.5 (26 %), Haiku 5.5 (12 %) | 829 | 5.14 M | 196.31 M | 0.79 M |
 | It6 + It7 C6, C7 | Sonnet 5.5 (63 %), Haiku 5.5 (35 %), Opus 5.5 (2 %) | 1,547 | 11.31 M | 303.03 M | 1.58 M |
-| **Total** | | **4,118** | **26.28 M** | **1,091.24 M** | **4.22 M** |
+| It8 C3, C6 | Sonnet 5.5 (61 %), Opus 5.5 (27 %), Haiku 5.5 (12 %) | 852 | 7.45 M | 203.66 M | 0.65 M |
+| **Total** | | **4,970** | **33.73 M** | **1,294.90 M** | **4.87 M** |
+
+It8 counted on 05/12/2026 (Claude Code 2.1.330); it includes the reviews of the It9 and It10 pull requests.
 
 ## Denis
 
