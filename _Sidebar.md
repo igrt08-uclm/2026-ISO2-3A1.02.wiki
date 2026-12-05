@@ -20,7 +20,7 @@
 <details open>
 <summary><b>📁 Iterations</b></summary>
 
-- [[Index|Iterations]]
+- [[Iterations]]
 - ✅ [[It1 · C1 Access|It1 C1 Access and security]]
 - ✅ [[It2 · C2 Configuration|It2 C2 Configuration and integrations]]
 - ✅ [[It3 · C3 Patients|It3 C3 Patients]]
@@ -37,7 +37,7 @@
 <details>
 <summary><b>📁 Minutes of meetings</b></summary>
 
-- [[Index|Minutes of meetings]]
+- [[Minutes of meetings]]
 - [[Meeting 1]] · 11 Oct
 - [[Meeting 2]] · 13 Oct
 - [[Meeting 3]] · 21 Oct
