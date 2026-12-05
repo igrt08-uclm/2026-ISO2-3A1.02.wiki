@@ -30,8 +30,13 @@ The full build of `develop` passed and met the coverage minimum. The last column
 | C9 client | CPD | 2 duplicated blocks | 0 |
 | `common` | SpotBugs | 3 false positives (`EI_EXPOSE_REP` in `GlobalStatisticsReport`) | 0 |
 | C6 server | PMD | 2 empty `catch` blocks | 0 |
-| C6 client | CPD | 1 duplicated block of 54 lines | 1 duplicated block of 48 lines |
-| C6 client | SpotBugs | 2 findings in the Swing getters of `IU_PatientFollowUps` | 0 |
+| C6 client | CPD | 1 duplicated block of 54 lines | 0 (shared `AppointmentListScreen`, [#398](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/398)) |
+| C6 client | SpotBugs | 2 findings in the Swing getters of `IU_PatientFollowUps`, 1 in `IU_PatientProcedureHistory` | 0 ([#396](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/396), [#399](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/399)) |
+| C6 server | CPD | 1 duplicated block of 36 lines (UC03) | 0 after [#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) |
+| C8 server | PMD | 1 useless `return` in `NotificationTimer` | 0 after [#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) |
+| C8 client | SpotBugs | 1 finding in `IU_Notifications.getNotificationsTable()` | 0 after [#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) |
+
+[#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) is open and waiting for review. With it merged, PMD, CPD and SpotBugs report 0 findings in the 22 modules.
 
 The approximate script counted 1,128 methods. Eight had a complexity over 10, including two over 15. The highest was 18 in `IU_ManagePatients.isDirty`. Eight methods exceeded 50 lines. [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/maintenance-plan.md)
 
