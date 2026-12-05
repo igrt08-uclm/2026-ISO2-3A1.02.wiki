@@ -51,8 +51,19 @@ The versions of the patches are proposed and the Coordinator confirms them (D-03
 ## Analysis
 Merged in `develop` (decisions D83 to D95 and the class diagram of C1 to C9, [#360](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/360)).
 
+Diagrams and decisions:
+- [Analysis class diagram of C1 to C9](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/analysis-class-diagram.puml)
+- Sequence diagrams: [UC11](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC11-own-metrics-sequence.puml), [UC16](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC16-operational-reports-sequence.puml) and [UC21](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC21-global-statistics-sequence.puml)
+- [Decisions of the analysis of C9](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C9-DECISIONS.md)
+
 ## Design
 Merged in `develop`: C8 ([#367](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/367)), UC08 in C4 ([#362](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/362)) and C9 ([#368](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/368)). The read contracts of the patches are in each design.
+
+Diagrams of C9:
+- Client: [diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C9-client-design.png) ([PlantUML source](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C9-client-design.puml))
+- Server: [diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C9-server-design.png) ([PlantUML source](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C9-server-design.puml))
+- Shared contracts and domain in `common`: [C9-common.puml](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/common/C9-common.puml)
+- C8, for the notifications: [client](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C8-client-design.png), [server](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C8-server-design.png) and [common](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/common/C8-common.puml)
 
 ## Implementation
 Status on 5 December 2026. The patches it needs are merged ([#373](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/373), [#372](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/372), [#374](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/374), [#376](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/376), [#377](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/377)).
