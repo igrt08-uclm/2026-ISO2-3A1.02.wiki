@@ -38,8 +38,8 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 4.36 billion tokens · ≈ $1,384 if it were the API · 0 € paid
-> About 121 times the 36 M tokens estimated in D-026, now with all seven members counted.
+> ### 🧮 Team counter: ≈ 4.53 billion tokens · ≈ $1,472 if it were the API · 0 € paid
+> About 126 times the 36 M tokens estimated in D-026, now with all seven members counted.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
@@ -72,11 +72,11 @@ Each cost is calculated from the tables below, iteration by iteration, with the 
 | 🥇 | David | 1,699.77 M | ≈ $570 | 🔥 **The Token Furnace** | One conversation for more than a month, and then many more. The model re-reads about 300,000 tokens at a time, more than 4,600 times. The cached input alone is 15 times everything Rodrigo used. The planet thanks you. |
 | 🥈 | Javier | 1,121.74 M | ≈ $248 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
 | 🥉 | Adam | 948.21 M | ≈ $308 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
-| 4 | Marcos | 271.40 M | ≈ $99 | 🐝 **The Swarm Commander** | Emerged from the shadows with 2,113 calls across Antigravity, Codex and T3 Code swarms to tame Visual Paradigm XML, migrate to PlantUML, design C5/C6/C4/C9 and review PRs. |
-| 5 | Denis | ≈ 213.92 M | ≈ $112 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that the logs stop on 12/11 and the later rows are calculated from the work done. Officially fifth; in reality, nobody knows. Not even Denis. |
+| 4 | Denis | ≈ 377.38 M | ≈ $200 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that the logs stop on 12/11 and the later rows are calculated from the work done. Officially fourth; in reality, nobody knows. Not even Denis. |
+| 5 | Marcos | 271.40 M | ≈ $99 | 🐝 **The Swarm Commander** | Emerged from the shadows with 2,113 calls across Antigravity, Codex and T3 Code swarms to tame Visual Paradigm XML, migrate to PlantUML, design C5/C6/C4/C9 and review PRs. |
 | 6 | Rodrigo | 106.47 M | ≈ $46 | 🦥 **Lazy Person / The Energy Saver Mode** | 528 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| **Σ** | **Team** | **≈ 4,363.51 M** | **≈ $1,384** | 🧮 **The Bill** | Measured or calculated: 4,361.51 M tokens of six members, plus Ignacio's estimate of 2 M (not priced). |
+| **Σ** | **Team** | **≈ 4,526.97 M** | **≈ $1,472** | 🧮 **The Bill** | Measured or calculated: 4,524.97 M tokens of six members, plus Ignacio's estimate of 2 M (not priced). |
 
 ## David
 
@@ -152,7 +152,7 @@ It8 counted on 05/12/2026 (Claude Code 2.1.330); it includes the reviews of the 
 
 ## Denis
 
-**Tool:** Claude (claude.ai chat with Claude Code, personal account, 0 € for the project, assumption A3). Requirements table, Design estimate, design class diagrams of C1, C3 and C4, the whole C7 design (PR #225), answers to the implementation questions and Git, Visual Paradigm and PlantUML help. Updated on 29/11/2026.
+**Tool:** Claude (claude.ai chat with Claude Code, personal account, 0 € for the project, assumption A3). Requirements table, Design estimate, design class diagrams of C1, C3 and C4, the whole C7 design (PR #225), the C3 discharge (PR #318), the whole C8 design (PR #367) and UC21 of C9 (PR #368), reviews, answers to the implementation questions and Git, Visual Paradigm and PlantUML help. Updated on 06/12/2026.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
@@ -162,9 +162,10 @@ It8 counted on 05/12/2026 (Claude Code 2.1.330); it includes the reviews of the 
 | It2 + It3 C2, C3 | Opus 5.5 | 40 | 1.88 M | 15.81 M | 0.04 M |
 | It4 + It5 C4, C5 | Opus 5.5 | ≈ 130 | ≈ 2.60 M | ≈ 46.00 M | ≈ 0.15 M |
 | It6 + It7 C6, C7 | Opus 5.5 | ≈ 260 | ≈ 5.20 M | ≈ 91.00 M | ≈ 0.40 M |
-| **Total** | | **≈ 585** | **≈ 11.45 M** | **≈ 201.76 M** | **≈ 0.71 M** |
+| It8 – It11 C3, C8, C9 (30/11 – 06/12) | Opus 5.5 | ≈ 440 | ≈ 8.80 M | ≈ 154.00 M | ≈ 0.66 M |
+| **Total** | | **≈ 1,025** | **≈ 20.25 M** | **≈ 355.76 M** | **≈ 1.37 M** |
 
-**Note:** the cloud workspace of the chat was reset several times and its log stops on 12/11; the rows from 13/11 are calculated from the work done (C4 and C7 designs, PR #225) with my averages per call.
+**Note:** the cloud workspace of the chat was reset several times and its log stops on 12/11; the rows from 13/11 are calculated from the work done (C4, C7, C3 discharge, C8 and UC21 designs, PRs #225, #318, #336, #367 and #368) with my averages per call.
 
 ## Ignacio
 
