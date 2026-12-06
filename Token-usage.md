@@ -38,7 +38,7 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 4.53 billion tokens · ≈ $1,472 if it were the API · 0 € paid
+> ### 🧮 Team counter: ≈ 4.54 billion tokens · ≈ $1,476 if it were the API · 0 € paid
 > About 126 times the 36 M tokens estimated in D-026, now with all seven members counted.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
@@ -73,10 +73,10 @@ Each cost is calculated from the tables below, iteration by iteration, with the 
 | 🥈 | Javier | 1,121.74 M | ≈ $248 | 🛒 **The Sonnet Discount Shopper** | Wrote most of the code of C1, C2 and C3 with 1,749 calls, then saw the bill coming and switched 90 % to Sonnet to save a few coins. 7 calls in It4: already on holiday mode. |
 | 🥉 | Adam | 948.21 M | ≈ $308 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
 | 4 | Denis | ≈ 377.38 M | ≈ $200 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that the logs stop on 12/11 and the later rows are calculated from the work done. Officially fourth; in reality, nobody knows. Not even Denis. |
-| 5 | Marcos | 271.40 M | ≈ $99 | 🐝 **The Swarm Commander** | Emerged from the shadows with 2,113 calls across Antigravity, Codex and T3 Code swarms to tame Visual Paradigm XML, migrate to PlantUML, design C5/C6/C4/C9 and review PRs. |
+| 5 | Marcos | 279.68 M | ≈ $103 | 🐝 **The Swarm Commander** | Emerged from the shadows with 2,204 calls across Antigravity, Codex and T3 Code swarms to tame Visual Paradigm XML, migrate to PlantUML, design C5/C6/C4/C9 and review PRs. |
 | 6 | Rodrigo | 106.47 M | ≈ $46 | 🦥 **Lazy Person / The Energy Saver Mode** | 528 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| **Σ** | **Team** | **≈ 4,526.97 M** | **≈ $1,472** | 🧮 **The Bill** | Measured or calculated: 4,524.97 M tokens of six members, plus Ignacio's estimate of 2 M (not priced). |
+| **Σ** | **Team** | **≈ 4,535.25 M** | **≈ $1,476** | 🧮 **The Bill** | Measured or calculated: 4,533.25 M tokens of six members, plus Ignacio's estimate of 2 M (not priced). |
 
 ## David
 
@@ -175,16 +175,15 @@ These tools keep no logs that can be counted, so there is no table per iteration
 
 ## Marcos
 
-**Tool:** Antigravity CLI / Antigravity and Codex via T3 Code (personal licences, 0 € for the project, assumption A3). Exact counts from local session logs (Linux and Windows). Task planning, issue checks, Visual Paradigm model cleanup, PlantUML migration, C5/C6/C4/C9 design class diagrams, PR reviews/merges and coordination. Updated on 05/12/2026.
+**Tool:** Antigravity and Codex (personal licences, 0 € for the project, assumption A3). Exact counts from local session logs. Task planning, Visual Paradigm cleanup, PlantUML migration, design class diagrams (C2, C4, C5, C6, C9), PR reviews and coordination. Updated on 06/12/2026.
 
 | Iteration | Models (% of output) | Calls | New input | Cached input | Output |
 |---|---|---:|---:|---:|---:|
 | It0 Plan | – | 0 | 0.00 M | 0.00 M | 0.00 M |
 | It1 C1 | – | 0 | 0.00 M | 0.00 M | 0.00 M |
-| It2 + It3 C2, C3 | unknown (not logged) (51 %), Gemini 4 Hydrogen (XHigh) (49 %) | 341 | 2.38 M | 38.47 M | 0.40 M |
-| It4 + It5 C4, C5 (until 20/11) | Gemini 4 Neon (XHigh) (54 %), Gemini 4 Hydrogen (XHigh) (41 %), Gemini 3.8 Flash (3 %), Gemini 4 Neon (Medium) (1 %), unknown (not logged) (1 %) | 421 | 7.03 M | 65.43 M | 0.74 M |
-| It6 + It7 C6, C7 (Antigravity, 23/11 – 29/11, Windows + Linux, exact) | Gemini 4 Neon (High) (51 %), Gemini 4 Neon (Medium) (23 %), Gemini 4 Hydrogen (High) (17 %), Gemini 4 Carbon (Medium) (6 %), Gemini 3.5 Flash Lite (2 %), Gemini 4 Hydrogen (Medium) (1 %) | 820 | 7.04 M | 86.58 M | 0.84 M |
-| It6 + It7 C6, C7 (Codex, 29/11, Testing-P3, exact) | GPT-6.2 Sol (100 %) | 58 | 0.14 M | 3.68 M | 0.02 M |
-| It8 – It10 (Antigravity, 30/11 – 05/12, Windows + Linux, exact) | Gemini 4 Neon (High) (100 %) | 277 | 2.05 M | 40.60 M | 0.27 M |
-| It8 – It10 (Codex, 30/11 – 05/12, Windows + Linux, exact) | GPT-6.2 Sol (95 %), GPT-6.2 Astra (5 %) | 196 | 0.53 M | 15.15 M | 0.05 M |
-| **Total** | | **2,113** | **19.17 M** | **249.91 M** | **2.32 M** |
+| It2 + It3 C2, C3 | unknown (51 %), Gemini 4 Hydrogen (49 %) | 341 | 2.38 M | 38.47 M | 0.40 M |
+| It4 + It5 C4, C5 | Gemini 4 Neon (55 %), Gemini 4 Hydrogen (41 %), Gemini 3.8 Flash (3 %), unknown (1 %) | 421 | 7.03 M | 65.43 M | 0.74 M |
+| It6 + It7 C6, C7 | Gemini 4 Neon (72 %), Gemini 4 Hydrogen (18 %), Gemini 4 Carbon (6 %), GPT-6.2 Sol (2 %), Gemini 3.5 Flash-Lite (2 %) | 878 | 7.18 M | 90.26 M | 0.86 M |
+| It8 – It10 C3, C4, C6, C8, C9 | Gemini 4 Neon (84 %), GPT-6.2 Sol (15 %), GPT-6.2 Astra (1 %) | 473 | 2.58 M | 55.75 M | 0.32 M |
+| It11 Transition | Gemini 4 Neon (77 %), Gemini 4 Hydrogen (17 %), GPT-6.2 Astra (6 %) | 91 | 0.49 M | 7.74 M | 0.05 M |
+| **Total** | | **2,204** | **19.66 M** | **257.65 M** | **2.37 M** |
