@@ -20,7 +20,7 @@ taken and the meetings held. The versions and tags of every iteration are in [[T
 | ✅ | [[It8 C6 Portal and C3 Patients]] | C6 Patient portal, C3 Patients | UC03, UC05, UC12 (discharge) | Milestone 5 | 06/12/2026 | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0) ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)) |
 | ✅ | [[It9 C8 Notifications and C4 Orders]] | C8 Notifications, C4 Clinical orders | UC02, UC08 | Milestone 6 | 06/12/2026 | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0) ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)) |
 | ✅ | [[It10 C9 Statistics]] | C9 Statistics | UC11, UC16, UC21 | Milestone 7 | 09/12/2026 | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0) ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)) |
-| ⏳ | It11 · Transition | Integration, deployment and user manual | — | — | 10/12/2026 → 15/12/2026 (Javier: integration and packaging) | **v1.0.0** (final) |
+| ✅ | It11 · Transition | Integration, deployment and user manual | — | Milestone 7 | 06/12/2026 (delivery 15/12/2026) | [v1.0.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v1.0.0) ([PR #411](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/411)) |
 
 `v0.8.0` and `v0.9.0` were not tagged on their own: Iterations 8 and 9 went out in `v0.10.0`, together with Iteration 10.
 

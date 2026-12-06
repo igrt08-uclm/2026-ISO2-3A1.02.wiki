@@ -124,3 +124,7 @@ Results of `mvn -B -ntp -Pmaintenance clean verify` on `develop`, commit `e99c2e
 ## Release v0.10.0 (5/12/2026)
 
 Build of `release/0.10.0` at commit `c56ceb2` (release versions without `-SNAPSHOT`). The tag `v0.10.0` points to the same tree as its merge `ec42bd4`. Result: `BUILD SUCCESS` with the maintenance profile (`-Pmaintenance`), with no PMD, CPD or SpotBugs findings in the log. There are **2,743 tests** in 22 modules, with no failures, no errors and none skipped. The only difference with the 2,742 of `develop` above is one more test in `client/c4-orders` (131 instead of 130).
+
+## Release v1.0.0 (6/12/2026)
+
+Build of `release/1.0.0` at commit `d73b5f4` (release versions without `-SNAPSHOT`), merged into `main` as `ed55382`, where the tag `v1.0.0` points ([PR #411](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/411)). The build of `main` after the merge reports **2,743 tests, 0 failures, 0 errors and 0 skipped**, the same count as in v0.10.0 (the fix of C5 [#408](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/408) changes the expected status of one seed appointment and adds no test). The maintenance report of the pull request (PMD, CPD and SpotBugs) passed. The manual check of the JAR by Testing is not recorded on this page yet.
