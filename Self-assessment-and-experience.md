@@ -24,10 +24,10 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It5** – C5 Appointment planning | 😰 Anxious | Confident | 😰 Anxious | 😌 Calm | 💪 Proud | 😌 Calm | 😫 Overwhelmed | 😫 Overwhelmed |
 | **It6** – C6 Patient portal (part 1) | 💪 Proud | 🤩 Motivated | 😎 Confident | 🤔 Unsure | 🤔 Unsure | 😰 Anxious | 😫 Overwhelmed |
 | **It7** – C7 Execution and reports | 💪 Proud | 💪 Proud | 😎 Confident | 🤔 Unsure | 💪 Proud | 😰 Anxious | 😫 Overwhelmed |
-| **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident | 😌 Calm |  | 😩 Tired | 😌 Calm, 💪 Proud |
-| **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious | 😎 Confident |  | 😩 Tired | 😌 Calm |
-| **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious | 💪 Proud |  | 😩 Tired | 💪 Proud |
-| **It11** – Transition: final delivery |  |  |  |  |  |  |  |
+| **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident | 😌 Calm | 💪 Proud | 😩 Tired | 😌 Calm, 💪 Proud |
+| **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious | 😎 Confident | 😎 Confident | 😩 Tired | 😌 Calm |
+| **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious | 💪 Proud | 😩 Tired, 💪 Proud | 😩 Tired | 💪 Proud |
+| **It11** – Transition: final delivery |  |  |  |  | 😌 Calm |  |  |
 
 ## 2. Comments and final self-appraisal
 
@@ -112,12 +112,16 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 15/11/2026 | It2 – It3 | 😤 Frustrated, 💪 Proud | Visual Paradigm fought us (binary file, two copies of the project, exports), but I led the C3 design and it was merged. |
 | 25/11/2026 | It4 – It5 | 😕 Confused, 😌 Calm | The C4 design needed a second pull request because of the .vpp location; after that, reviewing Marcos's C5 design and answering the implementation questions went smoothly. |
 | 29/11/2026 | It6 – It7 | 🤔 Unsure, 💪 Proud | Moving to PlantUML changed the workflow, but I designed the whole C7 (UC10 and UC09), fixed the review in one round, and UC10 was implemented and merged on top of my design. |
+| 06/12/2026 | It8 – C6 (part 2) and C3 discharge | 💪 Proud | I designed UC12, the discharge of a patient in C3, with its patches to C4 and C5 (#318), fixed the missing arrow of the C5 diagram (#336) and reviewed #317 and #330. |
+| 06/12/2026 | It9 – C8 Notifications and C4 | 😎 Confident | I designed the whole C8 (UC02, reminders and report notices) in PlantUML (#367). After C7 and the C3 discharge I knew the workflow, so the plan, the diagrams and the patches came out in one go. |
+| 06/12/2026 | It10 – C9 Statistics | 😩 Tired, 💪 Proud | UC21, the global statistics (#368), touched almost every component (C1, C3, C4, C5 and C7) and had to be lined up with other open pull requests, but it was merged; I also confirmed the C1 contract in #346 and sent David the list of reads. |
+| 06/12/2026 | It11 – Transition: final delivery | 😌 Calm | All my designs are merged. I confirmed the C3 refactor of #404 as its owner and closed my self-assessment and token tables. |
 
 **Final self-appraisal** *(at the end of the project)*
-- **My contribution:** 
-- **What I did well:** 
-- **What I would improve:** 
-- **How I used the AI agent:** 
+- **My contribution:** Design discipline (with Marcos). In It0 I helped with the requirements table and the Design estimate; then I made the design class diagrams of C1, C3 (which I led) and C4 in Visual Paradigm, the whole C7 design (UC10 and UC09, #225), UC12 patient discharge in C3 with the patches to C4 and C5 (#318) and the fix of the C5 diagram (#336), the whole C8 design (UC02, #367) and UC21 global statistics in C9 (#368). I also reviewed my teammates' pull requests, answered the implementation questions and I am the owner of C3 for the maintenance patches (D-036).
+- **What I did well:** I delivered every design I was given and fixed the reviews quickly, usually in one round. From C7 on I kept all my design plans in the same structure (questions and answers, patches table, target specification, diagrams, steps and verification), so the implementers knew where to find everything, and I agreed the contracts with the owners of the other components (#346) before writing the patches.
+- **What I would improve:** At the start I was slow with Git and Visual Paradigm and needed help with them; I would learn the tools before the first iteration and ask in the issues earlier instead of waiting. I would also keep my own token logs, so that my numbers are measured and not calculated.
+- **How I used the AI agent:** I used Claude (claude.ai chat with Claude Code, Opus 5.5) to read the repository and the issues, draft the design plans and the PlantUML diagrams, render the PNGs, check merge conflicts, write pull request texts and reviews, and give me the Git commands step by step. I checked every design decision myself and made the commits and pushes myself.
 
 ### Javier Villanueva Crespo (Implementation)
 | Date | Stage | Feeling | Comment |
