@@ -10,7 +10,7 @@
 | **Versions** | C7 1.1.0 (server) / 1.1.1 (client), from 1.0.0 (UC10), 1.1.0 (UC09) and the #265 client patch |
 | **Dates** | Due 29/11/2026 · Milestone 4 |
 | **Release** | [v0.7.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.7.0) (30/11/2026); issue [#193](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/193) closed |
-| **Effort** | Estimate with AI 22.1 h · real 18.3 h so far ([[Planification]]) |
+| **Effort** | Estimate with AI 22.1 h · real 16.3 h ([[Planification]]) |
 | **Component issue** | [#193](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/193) |
 
 | Requirements | Analysis | Design | Implementation | Testing |

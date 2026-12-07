@@ -64,7 +64,7 @@ Without AI: 160.03 hours for the server and 159.27 for the client (319.3 in tota
 
 Each member sends the hours worked until each milestone (E-03), and they are written here to compare them with the estimate. The estimate is not overwritten.
 
-The detail is kept in the *Real hours* workbook: one row per task with member, iteration, component, RADIT discipline, side (server, client or both, D-035) and hours, and a summary by iteration, discipline and member. *Other* covers work outside RADIT, such as planning or preparing the AI agents. Meetings are not counted there, because their hours are in each minutes page. Figures given as a range are counted at the midpoint.
+The detail is kept in the [Real hours workbook](https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/Real_hours.xlsx): one row per task with member, iteration, component, RADIT discipline, side (server, client or both, D-035) and hours, and a summary by iteration, discipline and member. *Other* covers work outside RADIT, such as planning or preparing the AI agents. Meetings are not counted there, because their hours are in each minutes page. Figures given as a range are counted at the midpoint.
 
 | It | Component | Estimate with AI | Real hours | Reported by |
 |---|---|---|---|---|
@@ -75,8 +75,8 @@ The detail is kept in the *Real hours* workbook: one row per task with member, i
 | 4 | C4 | 20.2 | 22.08 so far (R 0.5, A 0.5, D 3, I 7.08, T 3.5, Other 7.5) | All seven members |
 | 5 | C5 | 32.6 | 24 so far (R 1.5, A 3, D 3, I 6, T 2.5, Other 8) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
 | 6 | C6 | 23.0 | 18.2 so far (R 3, A 1.7, D 2, I 3.5, T 2, Other 6) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
-| 7 | C7 | 22.1 | 18.3 so far (R 3, A 1.3, D 2, I 3, T 2.5, Other 6.5) | Ignacio, David, Rodrigo, Marcos, Denis, Adam |
-| 8 | C6 + C3 | 30.3 | 31.5 (R 1, A 1.5, D 3, I 14.5, T 1.5, Other 10) | All seven members |
+| 7 | C7 | 22.1 | 16.3 (R 3, A 1.3, D 2, I 3, T 2.5, Other 4.5) | Ignacio, David, Rodrigo, Denis, Adam |
+| 8 | C6 + C3 | 30.3 | 31 (R 1, A 1.5, D 3, I 14.5, T 1.5, Other 9.5) | All seven members |
 | 9 | C8 + C4 | 23.8 | 30.5 (R 2.5, A 2, D 3.5, I 11.5, T 3, Other 8) | All seven members |
 | 10 | C9 | 36.7 | 37 (R 3, A 3, D 3, I 10.5, T 3.5, Other 14) | All seven members |
 | 11 | Transition | Fixed cost | 13 estimated (D 1.25, I 2, T 3.5, Other 6.25) | Estimated from recorded work; confirmed by all seven members on 07/12 |
