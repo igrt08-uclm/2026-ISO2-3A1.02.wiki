@@ -27,7 +27,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident | 😌 Calm | 💪 Proud | 😩 Tired | 😌 Calm, 💪 Proud |
 | **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious | 😎 Confident | 😎 Confident | 😩 Tired | 😌 Calm |
 | **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious | 💪 Proud | 😩 Tired, 💪 Proud | 😩 Tired | 💪 Proud |
-| **It11** – Transition: final delivery |  | 💪 Proud, 😌 Calm |  | 😎 Confident | 😌 Calm | 💪 Proud, 😌 Calm |  |
+| **It11** – Transition: final delivery | 😌 Calm | 💪 Proud, 😌 Calm |  | 😎 Confident | 😌 Calm | 💪 Proud, 😌 Calm |  |
 
 ## 2. Comments and final self-appraisal
 
@@ -40,6 +40,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 25/11/2026 | It4 – It5 |  😰 Anxious | Milestone 3 is still not finished. |
 | 29/11/2026 | It6 – It7 |  💪 Proud | Milestone 4 is nearly finished, so everything goes well. |
 | 05/12/2026 | It8 - It10 | 😎 Confident | I feel good. |
+| 07/12/2026 | It11 | 😌 Calm | Happy & proud. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** 
