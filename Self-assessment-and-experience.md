@@ -27,7 +27,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident | 😌 Calm | 💪 Proud | 😩 Tired | 😌 Calm, 💪 Proud |
 | **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious | 😎 Confident | 😎 Confident | 😩 Tired | 😌 Calm |
 | **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious | 💪 Proud | 😩 Tired, 💪 Proud | 😩 Tired | 💪 Proud |
-| **It11** – Transition: final delivery |  | 💪 Proud, 😌 Calm |  | 😎 Confident | 😌 Calm |  |  |
+| **It11** – Transition: final delivery |  | 💪 Proud, 😌 Calm |  | 😎 Confident | 😌 Calm | 💪 Proud, 😌 Calm |  |
 
 ## 2. Comments and final self-appraisal
 
@@ -133,12 +133,13 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 29/11/2026 | It4 – It5 | 😫 Overwhelmed, 💪 Proud | C4 and C5 were a lot of work, with many pull requests to fix and review at the same time, and Milestone 3 went past its due date. Even so, I closed both components with all their pull requests merged. |
 | 29/11/2026 | It6 – It7 | 😰 Anxious, 😎 Confident | The patches for C6 and C7 and the UC01 pull requests piled up and the time was tight. Once the five patches were merged and UC01 was implemented with Design's answers, I felt much more in control. |
 | 05/12/2026 | It8 – It10 | 😩 Tired | The project is starting to feel heavy and endless, with pull requests and reviews piling up in these last iterations. Luckily there is not much left, and I really want to finish it. |
+| 07/12/2026 | It11 – Transition: final delivery | 💪 Proud, 😌 Calm | I packaged the full application into a single runnable JAR (`#405`, `#406`), verified the built JAR against `doc/user-manual.md`, fixed the `APT-0004` seed defect that blocked discharging `P-0001` (`#407`, `#408`), finalized the user manual and `agents/` docs (`#409`), and published release `v1.0.0` (`#411`, annotated tag `v1.0.0`, GitHub Release with `radiodiagnostics-1.0.0.jar`, and back-merge `#412`). After weeks of heavy workload, seeing the complete system built, tested and released feels like a huge relief. |
 
 **Final self-appraisal** *(at the end of the project)*
-- **My contribution:** I was in charge of Implementation: use cases and patches of the components (server and client), plans, issues, wiki pages and reviews of pull requests.
-- **What I did well:** I kept working to close my components even when the deadlines were tight, and I reviewed the pull requests of the last iterations.
-- **What I would improve:** Starting earlier and sharing the work better, so that pull requests and reviews do not pile up at the end.
-- **How I used the AI agent:** Claude Code, following our Spec-Driven Development: questions and a plan first, then implementation step by step; also to review pull requests and update the wiki, always deciding myself before anything was published.
+- **My contribution:** Implementation lead across the project: I implemented the server and client code (and their plans and patches) for C1 (UC22, UC19, UC18, plus part of the It1 tests when Adam had no laptop), C2 (UC17, UC20), C3 (UC12), C4 (UC06, UC07; owner of C4 under D-036), C5 (UC13, UC15, UC14), C6 (UC01, UC04, UC05 client), and C7 (UC09 server). In Iteration 11 I delivered the single runnable JAR packaging (`#405`, `#406`), fixed the `APT-0004` seed bug (`#407`, `#408`), finalized `doc/user-manual.md` and `agents/` (`#409`), and published the final release `v1.0.0` (`#411`, `#412`). I also reviewed pull requests across the later iterations, kept my wiki sections updated, and coordinated the Problem 2 repository of the T2 testing part.
+- **What I did well:** Going from being new to GitHub and Maven in Iteration 0 to managing a 22-module Maven repository with strict branch, review, and maintenance rules. I kept pushing to close components and unblock dependencies even during exam weeks and tight milestones, reviewed teammates' pull requests carefully, and ran full `-Pmaintenance verify` builds before publishing changes.
+- **What I would improve:** Starting earlier in the middle milestones (especially C4–C5) and splitting large use cases into smaller, earlier pull requests so reviews and merges do not pile up at the end of an iteration, as well as setting stricter token and session limits from the beginning instead of only after seeing the first token count.
+- **How I used the AI agent:** Mainly Claude Code (Opus, Sonnet, and Haiku) and Antigravity in the final stretch, following `AGENTS.md` and our Spec-Driven Development cycle: questions and implementation plan first, step-by-step code and test execution, code review, and full Maven verification. I used the agents to draft code, diagnose build or maintenance findings, check pull requests, and prepare wiki updates, always reviewing the diffs and deciding explicitly before anything was committed, pushed, or published on GitHub.
 
 ### Adam Gouram (Testing)
 | Date | Stage | Feeling | Comment |
