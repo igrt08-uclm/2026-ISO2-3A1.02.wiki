@@ -27,7 +27,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident | 😌 Calm | 💪 Proud | 😩 Tired | 😌 Calm, 💪 Proud |
 | **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious | 😎 Confident | 😎 Confident | 😩 Tired | 😌 Calm |
 | **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious | 💪 Proud | 😩 Tired, 💪 Proud | 😩 Tired | 💪 Proud |
-| **It11** – Transition: final delivery | 😌 Calm | 💪 Proud, 😌 Calm |  | 😎 Confident | 😌 Calm | 💪 Proud, 😌 Calm |  |
+| **It11** – Transition: final delivery | 😌 Calm | 💪 Proud, 😌 Calm |  | 😎 Confident | 😌 Calm | 💪 Proud, 😌 Calm | 💪 Proud, 😌 Calm |
 
 ## 2. Comments and final self-appraisal
 
@@ -152,7 +152,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 25/11/2026 | It4 – It5 | 😫 Overwhelmed | The pull requests of C4 and C5 were stacked and Implementation and Testing changed the same files (E-25), so I spent many hours on merges and on tests that had to be redone. |
 | 29/11/2026 | It6 – It7 | 😫 Overwhelmed | In one weekend I tested the five patches, UC10, UC01 and the server of UC09, set up the test reports and did the manual test of UC10, with the milestone already late (E-28). |
 | 05/12/2026 | It8 – It10 | 😌 Calm, 💪 Proud | Drafting the T.04 test designs ahead of the code and collecting Design's answers early made the patches (C4 1.1.2/1.1.3, C5 1.2.2, C2 1.1.4/1.1.5), UC12 discharge and UC05 much smoother, with green maintenance checks and desktop visual verifications (E-27). In the final stretch I reviewed the read-patch test designs and JUnit tests, ran the visual checks for UC05, UC03, UC08, UC02 and C9, and closed Problem 2 of the T2 testing part. |
-| 05/12/2026 | It11 – Transition (work recorded) |  | Shared the T2 ZIP with the three PDFs for the coordinator to submit ([#155](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/155#issuecomment-7443396509)). |
+| 07/12/2026 | It11 – Transition: final delivery | 💪 Proud, 😌 Calm | Shared the T2 ZIP with the three PDFs for the coordinator to submit ([#155](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/155#issuecomment-7443396509)) and completed the final manual verification of `radiodiagnostics-1.0.0.jar` from release `v1.0.0` across all seed roles (UC02–UC06, UC09, UC11–UC13, UC16–UC18, UC21–UC22) with 0 defects and no console exceptions. After a tough start and heavy weeks in the middle milestones, seeing the complete system packaged, verified and delivered feels great. |
 
 **Final self-appraisal** *(at the end of the project)*
 - **My contribution:** Testing lead across the project: configured JaCoCo coverage thresholds and Surefire/JaCoCo test reports, designed T.04 test tables and wrote JUnit 6 unit, integration and headless Swing tests across C1–C7, ran manual desktop verifications with screenshots (E-27), maintained the requirements traceability matrix, and completed Problem 2 (Step 1 and final closure) and Problem 3 (Step 3, 200 JUnit tests) in T2.
