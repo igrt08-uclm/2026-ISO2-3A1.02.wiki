@@ -15,7 +15,7 @@ One page per meeting. Meetings are held on Discord and recorded with the Craig b
 | 9 | Sun 22 Nov 2026 | 12:16 – 12:42 (26 min) | 6/7 (Rodrigo absent, Denis joined late) | 2.6 | Milestone 3 past its due date, permissions for C4 and C5, T2 testing part, PlantUML | Physician of a clinical order (AN-C4 D31), patches of C2 and C3, migration to PlantUML approved | [[Meeting 9]] |
 | 10 | Sun 29 Nov 2026 | 19:28 – 19:48 (20 min) | 5/7 (Denis and Rodrigo absent) | 1.7 | Agents and issue assignment, Milestones 3 and 4, analysis of C6 and C7, PlantUML, T2 testing part | Agent assigns its issue, requirements questions of UC04 and UC09 confirmed, alternative paths in the sequence diagrams, versions of UC10 and UC01 | [[Meeting 10]] |
 
-**Total time in meetings:** 55.8 person-hours (meetings 1–10).
+**Total time in meetings:** 55.8 person-hours (meetings 1–10). The team agreed the Iteration 11 decisions in the group chat, recorded in [#405](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/405#issuecomment-7443792089).
 
 ## Structure of every meeting's minutes
 1. **Header:** date, start and end time, place, chair, who takes the minutes, iteration.

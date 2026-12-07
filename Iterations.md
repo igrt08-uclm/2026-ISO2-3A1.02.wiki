@@ -52,7 +52,7 @@ gantt
     section Milestone 7
     It10 C9 Statistics                   :done,   it10, 2026-12-07, 2026-12-09
     section Transition
-    It11 Integration and delivery        :        it11, 2026-12-10, 2026-12-15
+    It11 Integration and delivery        :done,   it11, 2026-12-10, 2026-12-15
 ```
 
 Each window goes from the end of the previous milestone to its own date. It1 was planned to end on 28/10 and ended on 07/11 (E-10); the dates after it are the ones of [[Meeting 6]] (D-028).
@@ -62,14 +62,13 @@ Each window goes from the end of the previous milestone to its own date. It1 was
 ```mermaid
 xychart-beta
     title "Hours per iteration"
-    x-axis ["It1 C1", "It2 C2", "It3 C3", "It4 C4", "It5 C5", "It6 C6", "It7 C7"]
+    x-axis ["It1 C1", "It2 C2", "It3 C3", "It4 C4", "It5 C5", "It6 C6", "It7 C7", "It8 C6/C3", "It9 C8/C4", "It10 C9"]
     y-axis "Hours" 0 --> 60
-    bar [54.5, 24.41, 15.5, 22.08, 24, 18.2, 18.3]
-    line [22, 20.5, 12, 20.2, 32.6, 23.0, 22.1]
+    bar [54.5, 24.41, 15.5, 22.08, 24, 18.2, 18.3, 31.5, 30.5, 37]
+    line [22, 20.5, 12, 20.2, 32.6, 23.0, 22.1, 30.3, 23.8, 36.7]
 ```
 
-Bars: real hours · line: estimate with AI. The real hours of It4 to It7 are the ones reported so far. The detail is in [[Planification]]; It1 includes the setup of the project
-(31 of its 54.5 hours are outside RADIT).
+Bars show real hours and the line shows the estimate with AI. It1 includes 31 hours of project setup outside RADIT. The team estimated 13 hours for It11, which had a fixed planned cost. See [[Planification]] for the split and how the estimate was made.
 
 ## The whole system
 

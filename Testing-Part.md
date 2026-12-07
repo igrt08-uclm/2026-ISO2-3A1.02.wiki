@@ -23,7 +23,7 @@ Second theoretical exercise (T2) and second part of the lab project. Each subgro
 - For each problem: program (Step 1) → test design (Step 2) → JUnit tests (Step 3). Each step starts when the previous one is finished.
 - The program is on the `develop` branch of its repository; the tests of Step 3 go on a `hotfix` branch created from `develop`.
 - Coverage of at least 80 % with JaCoCo, including the business logic methods; the Surefire and JaCoCo reports go in the wiki of each repository.
-- The coordinator uploads one ZIP with the three PDFs to the Virtual Campus (#166).
+- The coordinator submitted one ZIP with the three regenerated PDFs to the Virtual Campus ([#166](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/166#issuecomment-7463605914)). Repository copies are updated through their own pull requests, including [P1 #20](https://github.com/MarcosLorCar/ISO2-2026-Grupo3A102-Testing-P1/pull/20) and [P3 #34](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/34).
 
 ## Maintenance
 
