@@ -27,7 +27,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | **It8** – C6 (part 2) and C3 discharge | 😎 Confident | 😌 Calm | 😎 Confident | 😌 Calm | 💪 Proud | 😩 Tired | 😌 Calm, 💪 Proud |
 | **It9** – C8 Notifications and C4 | 😎 Confident | 💪 Proud | 😰 Anxious | 😎 Confident | 😎 Confident | 😩 Tired | 😌 Calm |
 | **It10** – C9 Statistics | 😎 Confident | 💪 Proud, 😫 Overwhelmed | 😰 Anxious | 💪 Proud | 😩 Tired, 💪 Proud | 😩 Tired | 💪 Proud |
-| **It11** – Transition: final delivery | 😌 Calm | 💪 Proud, 😌 Calm |  | 😎 Confident | 😌 Calm | 💪 Proud, 😌 Calm | 💪 Proud, 😌 Calm |
+| **It11** – Transition: final delivery | 😌 Calm | 💪 Proud, 😌 Calm | 😌 Calm, 💪 Proud | 😎 Confident | 😌 Calm | 💪 Proud, 😌 Calm | 💪 Proud, 😌 Calm |
 
 ## 2. Comments and final self-appraisal
 
@@ -77,13 +77,13 @@ Compulsory according to the project wording (page 7): every member writes an ind
 | 30/11/2026 | It6 – It7 | 😎 Confident | I finished the analysis of C6 and C7 and fixed message 8 of UC06 (#216–#218), so Analysis is ahead of the other disciplines. I still have to close #178. |
 | 30/11/2026 | It8 | 😎 Confident | I analysed UC03 and UC05 of C6 and the discharge of UC12 in C3 on the same day the requirements were agreed (#315, #316), and #178 was closed, so Analysis did not hold up Design. |
 | 04/12/2026 | It9 – It10 | 😰 Anxious | The requirements of the last five use cases were agreed on 03/12, and I analysed UC08, UC02 and the three use cases of C9 in one day (#355, #356, #357) to finish before the exams. I left the points that the requirements did not fix as proposals for Requirements in the pull requests. |
-| 07/12/2026 | It11 – Transition (work recorded) |  | Reviewed and approved the regenerated P3 test design PDF ([P3 #33](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/33)). |
+| 07/12/2026 | It11 – Transition | 😌 Calm, 💪 Proud | All the analysis was merged before the final delivery, so in this stage I only reviewed and approved the regenerated P3 test design PDF ([P3 #33](https://github.com/DavidCOAlmagro/ISO2-2026-Grupo3A102-Testing-P3/pull/33)). I am calm because Analysis did not leave anything open, and proud of how the team finished. |
 
 **Final self-appraisal** *(at the end of the project)*
-- **My contribution (draft for Rodrigo):** Analysis for C6 follow-ups and C3 discharge ([#315](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/315), [#316](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/316)), C4 UC08, C8 and C9 ([#355](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/355)–[#357](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/357)), and the review of the P3 PDF.
-- **What I did well:** 
-- **What I would improve:** 
-- **How I used the AI agent:** 
+- **My contribution:** Analysis of the whole project: the sequence diagrams (PlantUML, `doc/analysis/`), the analysis class diagram and the analysis decisions (`AN-Cx-DECISIONS.md`) of the 22 use cases of the nine components, from C1 in Iteration 1 to C9 in Iteration 10. Some examples: C2 and C3 after recovering access to GitHub (#87), C4 and C5 (#152, #154), with the proposal of recording the physician who asks for a clinical order (D31), C6 and C7 with the fix of message 8 of UC06 (#216–#218), UC03, UC05 and the discharge of UC12 (#315, #316, D68–D80), and UC08, UC02 (the new C8) and UC11, UC16 and UC21 of C9 (#355, #356, #357, D81–D104), with the decisions agreed with Requirements in #360. In the Transition I reviewed the regenerated P3 test design PDF (P3 #33). About 29 hours according to the *Real hours* workbook.
+- **What I did well:** Keeping Analysis ahead of Design. From Iteration 4 on I analysed each use case on the same day, or the day after, the requirements were agreed, so Design never had to wait for me. When the requirements did not fix a point, I did not decide it alone: I wrote it as a numbered decision with "To confirm" and asked Requirements in the pull request, and every proposal of the last iterations was accepted. I also kept the decisions numbered without gaps across the components, so the other roles could cite them.
+- **What I would improve:** At the beginning I made mistakes with the way of working: a branch with the default name of GitHub and without an issue (E-08), and losing access to GitHub because of the two-factor verification, which stopped my work in Iteration 2 until the team helped me. I would learn the rules of `AGENTS.md` and set up my account properly before the first iteration. I would also report my hours and tokens every week instead of sending them late, and in the last iterations I would ask for the open requirements earlier, because analysing five use cases in one day (03/12–04/12) left little time for a calm review.
+- **How I used the AI agent:** Claude Code with Opus 5.5 (528 calls, see [[Token usage]]), following `AGENTS.md` and the Spec-Driven cycle. The agent read the issues, the requirements and the existing diagrams, and wrote the first draft of the sequence diagrams and the decisions; I checked every message and every decision against the requirements and the code before opening the pull request, and I made the commits and pushes myself. I kept one conversation per iteration to save tokens. The mistakes I corrected were mostly the agent deciding things the requirements did not say, so I turned those into proposals for Requirements instead of accepting them.
 
 ### Marcos Loro Carrasco (Design)
 | Date | Stage | Feeling | Comment |
