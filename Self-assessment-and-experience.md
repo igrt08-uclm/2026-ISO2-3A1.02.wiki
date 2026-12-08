@@ -166,6 +166,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **What I did well:** Writing T.04 test designs from the approved Design documents before code existed, collecting Design clarifications instead of inventing expected results, catching real UI and contract discrepancies without editing production code (rule 17), and verifying full builds and maintenance checks before pushing.
 - **What I would improve:** Getting set up earlier in Iteration 1 (delayed by my laptop repair), starting with stricter one-task-per-session discipline to spend fewer cached tokens, and coordinating merges earlier during Milestone 3 to avoid colliding on the same files (E-25).
 - **How I used the AI agent:** Used Claude Code, Codex and Antigravity under `AGENTS.md` (Spec-Driven cycle, separate worktrees per branch, and a structured handoff) to generate JUnit 6 tests from T.04 tables, run filtered Maven/maintenance checks, execute visual desktop checks (E-27), and verify Git/GitHub state before commits and pull requests, keeping every expected outcome grounded in the approved Design and issues.
+- **Proposed individual grade:** 9/10 — I tested all the cases across the project and I believe nothing slipped through, though nobody is perfect, so I consider 9/10 fair.
 
 
 ## 3. Project diary (key events, plan changes, and GitHub/Maven issues)
