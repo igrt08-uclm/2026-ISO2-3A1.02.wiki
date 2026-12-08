@@ -38,7 +38,7 @@ All AI tools used in the testing repositories are cloud-hosted services, so thei
 | Javier Villanueva Crespo (`JavierVilla5`) | Claude Code | Cloud Claude models (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | P2 (Step 1), P1 (Step 2), P3 (Step 3) | Implementing P2 Scholarships, designing P1 test cases, and writing JUnit tests for P3 |
 | Denis-Alexandru Ionescu Telibasa (`DenisIonescu`) | Claude Code | Cloud Claude models (Opus 5.5) | Not disclosed | P3 (Step 1), P2 (Step 2), P1 (Step 3) | Implementing P3 Irrigation, designing P2 test cases, and writing JUnit tests for P1 |
 | Rodrigo Muñoz Martín (`RodrigoMunozMartin`) | Claude Code | Cloud Claude models (Opus 5.5) | Not disclosed | P3 (Step 1), P2 (Step 2), P1 (Step 3) | Assisting in P3 Irrigation, reviewing P2 test design, and writing/verifying JUnit tests for P1 |
-| David Calzado Olmo (`DavidCOAlmagro`) | Claude Code | Cloud Claude models (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | P3 (Step 1), P2 (Step 2), P1 (Step 3) | Implementing P3 Irrigation, designing P2 test tables and PDF, writing P1 JUnit tests, and building the T2 PDFs |
+| David Calzado Olmo (`DavidCOAlmagro`) | Claude Code, Codex | Cloud Claude models (Opus 5.5 / Sonnet 5.5 / Haiku 5.5); GPT-6.2-sol (Codex) | Not disclosed | P3 (Step 1), P2 (Step 2), P1 (Step 3) | Implementing P3 Irrigation, designing P2 test tables and PDF, writing P1 JUnit tests, and building the T2 PDFs; Codex for supporting tasks and review of the T2 documents |
 
 ## How we work
 
