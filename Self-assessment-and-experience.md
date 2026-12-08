@@ -183,7 +183,7 @@ For the full iteration-by-iteration log see [[Iterations]], and for the complete
 
 ## 4. Group self-assessment
 
-- **Proposed group grade:** `[TODO: X / 10 — confirm with team]`
+- **Proposed group grade:** **9.5/10** (team consensus: Javier 9, Adam 9.5, Ignacio 10, Denis 10). We delivered all 22 use cases across 9 components with analysis, design, and tests, released `v1.0.0` as a runnable JAR (`radiodiagnostics-1.0.0.jar`) with 2,743 passing tests and 0 SpotBugs findings, kept the traceability chain intact, and completed the T2 testing repositories (P1, P2, and P3) with JaCoCo coverage above 80%.
 - **Justification (traceability example — FR22 / UC22 Log in, C1 Access and security):**
   1. **Requirement:** `FR22` (User login / simulated SSO) defined in [[Requirements and Use Cases]] and [[Requirements traceability matrix]].
   2. **Tracking & Use Case:** Component issue [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) and use-case diagram [`doc/use-cases/C1-use-cases.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C1-use-cases.puml).
@@ -193,9 +193,9 @@ For the full iteration-by-iteration log see [[Iterations]], and for the complete
 
 ## 5. Course evaluation
 
-- **What we liked:** `[TODO: e.g., working with a real multi-module Maven + Git Flow workflow and being allowed to use AI agents under Spec-Driven Development.]`
-- **What we did not like:** `[TODO: confirm with team]`
-- **What we would change:** `[TODO: confirm with team]`
+- **What we liked:** Working on a realistic system rather than a small toy exercise. Following a structured methodology with clear roles, a 22-module Maven project, Git Flow, protected branches, weekly milestones, and a maintenance profile forced us to plan and coordinate like a real team. Being allowed to use AI agents under Spec-Driven Development was also a clear plus: the agent proposes, the team decides and checks every diff, and that matches how software is built in practice.
+- **What we did not like:** Visual Paradigm caused repeated problems (binary merge conflicts, duplicated project files, and idle time waiting for one person to finish before another could edit the model) until we switched to PlantUML in Iteration 4. We also found that the workload piled up heavily in the middle and final weeks alongside exams, especially when five use cases were specified on 3 December and analysis, design, and implementation had to stack on top of each other. Iteration 0 also had a lot of process overhead before any code existed.
+- **What we would change:** Use PlantUML from Iteration 0 instead of Visual Paradigm so diagrams can be reviewed and merged in parallel. We would also close each use case specification before opening its sub-issues, add a small buffer to milestone dates, spread the workload more evenly across the term, and agree on a token and one-task-per-session budget from the first day.
 
 ## 6. Tips for next year's students
 
