@@ -67,6 +67,8 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **What I would improve:** Starting the maintenance checks in Iteration 1 instead of in Iteration 8, because the duplicated code and the SpotBugs findings piled up and cost a whole week to clean. Asking for reviews earlier so that the pull requests do not wait for the last days, and counting my hours every week instead of at the end.
 - **How I used the AI agent:** The agents worked under `AGENTS.md` (Spec-Driven cycle): I wrote or checked the specification and the test tables, the agent wrote the code and the first draft of the documents, and I reviewed every diff and ran the full build myself before merging. I used one conversation per task and a second agent for mechanical or writing tasks to save tokens (see [[Token usage]]). The mistakes I had to correct were mostly wrong numbers and instructions that the agent applied too widely, so I always checked the result against the code.
 
+**Proposed individual grade:** 9/10
+
 ### Rodrigo Muñoz Martín (Analysis)
 | Date | Stage | Feeling | Comment |
 |---|---|---|---|
