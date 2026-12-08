@@ -131,6 +131,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **What I did well:** I delivered every design I was given and fixed the reviews quickly, usually in one round. From C7 on I kept all my design plans in the same structure (questions and answers, patches table, target specification, diagrams, steps and verification), so the implementers knew where to find everything, and I agreed the contracts with the owners of the other components (#346) before writing the patches.
 - **What I would improve:** At the start I was slow with Git and Visual Paradigm and needed help with them; I would learn the tools before the first iteration and ask in the issues earlier instead of waiting. I would also keep my own token logs, so that my numbers are measured and not calculated.
 - **How I used the AI agent:** I used Claude (claude.ai chat with Claude Code, Opus 5.5) to read the repository and the issues, draft the design plans and the PlantUML diagram, check merge conflicts and write pull request texts and reviews. I checked every design decision myself and made the commits and pushes myself.
+- **Proposed individual grade:** 8.5/10
 
 ### Javier Villanueva Crespo (Implementation)
 | Date | Stage | Feeling | Comment |
