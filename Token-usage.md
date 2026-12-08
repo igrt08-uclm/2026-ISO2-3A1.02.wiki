@@ -38,8 +38,8 @@ Each member adds their own section below, with the table made by their agent fro
 
 ## 🏆 Hall of shame
 
-> ### 🧮 Team counter: ≈ 4.75 billion tokens · ≈ $1,525 if it were the API · 0 € paid
-> About 132 times the 36 M tokens estimated in D-026, using reported usage as of 8 December.
+> ### 🧮 Team counter: ≈ 4.95 billion tokens · ≈ $1,525 if it were the API · 0 € paid
+> About 138 times the 36 M tokens estimated in D-026, using reported usage as of 8 December.
 
 Ranked by total tokens (new input + cached input + output). Updated when someone joins the party.
 
@@ -75,8 +75,8 @@ Each cost is calculated from the tables below, iteration by iteration, with the 
 | 4 | Denis | ≈ 377.38 M | ≈ $200 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that the logs stop on 12/11 and the later rows are calculated from the work done. Officially fourth; in reality, nobody knows. Not even Denis. |
 | 5 | Marcos | 285.41 M | ≈ $105 | 🐝 **The Swarm Commander** | Emerged from the shadows with 2,259 calls across Antigravity, Codex and T3 Code swarms to tame Visual Paradigm XML, migrate to PlantUML, design C5/C6/C4/C9 and review PRs. |
 | 6 | Rodrigo | 106.46 M | ≈ $46 | 🦥 **Lazy Person / The Energy Saver Mode** | 528 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
-| 7 | Ignacio | ≈ 2 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. No logs, no proof, just "put 2 M, for example". Trust me bro. |
-| **Σ** | **Team** | **≈ 4,752.73 M** | **≈ $1,525** | 🧮 **The Bill** | 4,750.73 M from the six usage tables, plus Ignacio's estimate of 2 M. |
+| 7 | Ignacio | ≈ 200 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. |
+| **Σ** | **Team** | **≈ 4,950.73 M** | **≈ $1,525** | 🧮 **The Bill** | 4,750.73 M from the six usage tables, plus Ignacio's estimate of 200 M (not priced). |
 
 ## David
 
@@ -173,7 +173,7 @@ It8 counted on 05/12/2026 (Claude Code 2.1.330); it includes the reviews of the 
 
 **Tool:** DeepSeek (free API via `freellmapi`), 0 € for the project. Help with the theory assignment and some pull requests. Added by David on 17/11/2026.
 
-These tools keep no logs that can be counted, so there is no table per iteration. Ignacio's own rough estimate is **about 2 M tokens** in total; it is not measured.
+These tools keep no logs that can be counted, so there is no table per iteration. His estimate is **about 200 M tokens** in total, not measured: about 1,270 calls — the 22 use case specifications and the requirements of each milestone, the 144 pull requests he reviewed or merged, the seven releases with their back-merges, `DECISIONS.md`, the board and the wiki, the Theory Assignment 1 and the T2 steps — at about 160,000 tokens per call, between the 126,000 of Marcos and the 185,000 of Adam. It is not priced because DeepSeek through `freellmapi` costs 0 €.
 
 ## Marcos
 
