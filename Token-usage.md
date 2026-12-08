@@ -171,7 +171,7 @@ It8 counted on 05/12/2026 (Claude Code 2.1.330); it includes the reviews of the 
 
 ## Ignacio
 
-**Tool:** free AI models (for example DeepSeek), 0 € for the project. Help with the theory assignment and some pull requests. Added by David on 17/11/2026.
+**Tool:** DeepSeek (free API via `freellmapi`), 0 € for the project. Help with the theory assignment and some pull requests. Added by David on 17/11/2026.
 
 These tools keep no logs that can be counted, so there is no table per iteration. Ignacio's own rough estimate is **about 2 M tokens** in total; it is not measured.
 
