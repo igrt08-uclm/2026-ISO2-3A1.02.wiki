@@ -12,11 +12,33 @@ Second theoretical exercise (T2) and second part of the lab project. Each subgro
 
 ## Subgroups
 
-| Subgroup | Members |
+| Subgroup | Members (GitHub username) |
 |---|---|
-| Pair 1 | Marcos Loro Carrasco, Ignacio Romero Torres |
-| Pair 2 | Adam Gouram El Bouhali, Javier Villanueva Crespo |
-| Pair 3 | Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo |
+| Pair 1 | Marcos Loro Carrasco (`MarcosLorCar`), Ignacio Romero Torres (`igrt08-uclm`) |
+| Pair 2 | Adam Gouram El Bouhali (`AdamGouram`), Javier Villanueva Crespo (`JavierVilla5`) |
+| Pair 3 | Denis-Alexandru Ionescu Telibasa (`DenisIonescu`), Rodrigo Muñoz Martín (`RodrigoMunozMartin`), David Calzado Olmo (`DavidCOAlmagro`) |
+
+## Task division by problem
+
+| Problem | Step 1 – Program | Step 2 – Test design | Step 3 – JUnit tests |
+|---|---|---|---|
+| P1 · Parking | **Pair 1:** Marcos Loro Carrasco (`MarcosLorCar`), Ignacio Romero Torres (`igrt08-uclm`) | **Pair 2:** Adam Gouram El Bouhali (`AdamGouram`), Javier Villanueva Crespo (`JavierVilla5`) | **Pair 3:** Denis-Alexandru Ionescu Telibasa (`DenisIonescu`), Rodrigo Muñoz Martín (`RodrigoMunozMartin`), David Calzado Olmo (`DavidCOAlmagro`) |
+| P2 · Scholarships | **Pair 2:** Adam Gouram El Bouhali (`AdamGouram`), Javier Villanueva Crespo (`JavierVilla5`) | **Pair 3:** Denis-Alexandru Ionescu Telibasa (`DenisIonescu`), Rodrigo Muñoz Martín (`RodrigoMunozMartin`), David Calzado Olmo (`DavidCOAlmagro`) | **Pair 1:** Marcos Loro Carrasco (`MarcosLorCar`), Ignacio Romero Torres (`igrt08-uclm`) |
+| P3 · Irrigation | **Pair 3:** Denis-Alexandru Ionescu Telibasa (`DenisIonescu`), Rodrigo Muñoz Martín (`RodrigoMunozMartin`), David Calzado Olmo (`DavidCOAlmagro`) | **Pair 1:** Marcos Loro Carrasco (`MarcosLorCar`), Ignacio Romero Torres (`igrt08-uclm`) | **Pair 2:** Adam Gouram El Bouhali (`AdamGouram`), Javier Villanueva Crespo (`JavierVilla5`) |
+
+## AI usage in the Testing Part
+
+All AI tools used in the testing repositories are cloud-hosted services, so their quantization is **not disclosed** by the providers. Every generated artifact (code, test tables, and JUnit tests) was reviewed and verified manually with Maven, Surefire, and JaCoCo before merging.
+
+| Member | Tool | Model(s) | Quantization | Where used | Purpose |
+|---|---|---|---|---|---|
+| Marcos Loro Carrasco (`MarcosLorCar`) | Antigravity | Cloud Gemini models (Gemini 4 Neon / Hydrogen) | Not disclosed | P1 (Step 1), P2 (Step 3) | Drafting the P1 Parking program structure and CLI, and generating JUnit tests for P2 from the test design |
+| Ignacio Romero Torres (`igrt08-uclm`) | Mainly manual; `freellmapi` when assisted | Free cloud models (e.g. DeepSeek) | Not disclosed | P1 (Step 1), P3 (Step 2), P2 (Step 3) | Manual implementation and test design, using `freellmapi` occasionally to draft and check test cases and PRs |
+| Adam Gouram El Bouhali (`AdamGouram`) | Claude Code | Cloud Claude models (Opus 5.5 / Sonnet 5.5) | Not disclosed | P2 (Step 1), P1 (Step 2), P3 (Step 3) | Implementing P2 Scholarships, designing P1 test tables and PDF, and writing JUnit tests for P3 |
+| Javier Villanueva Crespo (`JavierVilla5`) | Claude Code | Cloud Claude models (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | P2 (Step 1), P1 (Step 2), P3 (Step 3) | Implementing P2 Scholarships, designing P1 test cases, and writing JUnit tests for P3 |
+| Denis-Alexandru Ionescu Telibasa (`DenisIonescu`) | Claude Code | Cloud Claude models (Opus 5.5) | Not disclosed | P3 (Step 1), P2 (Step 2), P1 (Step 3) | Implementing P3 Irrigation, designing P2 test cases, and writing JUnit tests for P1 |
+| Rodrigo Muñoz Martín (`RodrigoMunozMartin`) | Claude Code | Cloud Claude models (Opus 5.5) | Not disclosed | P3 (Step 1), P2 (Step 2), P1 (Step 3) | Assisting in P3 Irrigation, reviewing P2 test design, and writing/verifying JUnit tests for P1 |
+| David Calzado Olmo (`DavidCOAlmagro`) | Claude Code | Cloud Claude models (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | P3 (Step 1), P2 (Step 2), P1 (Step 3) | Implementing P3 Irrigation, designing P2 test tables and PDF, writing P1 JUnit tests, and building the T2 PDFs |
 
 ## How we work
 

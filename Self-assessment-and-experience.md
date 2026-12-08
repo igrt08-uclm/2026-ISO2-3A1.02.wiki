@@ -159,3 +159,38 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **What I did well:** Writing T.04 test designs from the approved Design documents before code existed, collecting Design clarifications instead of inventing expected results, catching real UI and contract discrepancies without editing production code (rule 17), and verifying full builds and maintenance checks before pushing.
 - **What I would improve:** Getting set up earlier in Iteration 1 (delayed by my laptop repair), starting with stricter one-task-per-session discipline to spend fewer cached tokens, and coordinating merges earlier during Milestone 3 to avoid colliding on the same files (E-25).
 - **How I used the AI agent:** Used Claude Code, Codex and Antigravity under `AGENTS.md` (Spec-Driven cycle, separate worktrees per branch, and a structured handoff) to generate JUnit 6 tests from T.04 tables, run filtered Maven/maintenance checks, execute visual desktop checks (E-27), and verify Git/GitHub state before commits and pull requests, keeping every expected outcome grounded in the approved Design and issues.
+
+
+## 3. Project diary (key events, plan changes, and GitHub/Maven issues)
+
+For the full iteration-by-iteration log see [[Iterations]], and for the complete error register see [[Errors and lessons learned]].
+
+- **It0–It1 (Planning & C1, 11/10–07/11):** Started Iteration 1 before approving the plan (E-04), so work was paused until [[Meeting 4]] approved the plan (25/10). Milestone 1 slipped from 28/10 to 07/11 (E-10), and [[Meeting 6]] adjusted the remaining milestone dates while keeping the 09/12 end date.
+- **GitHub & Git Flow issues:** Branches named `release` and `hotfix` blocked Git Flow `release/x.y.z` and `hotfix/x.y.z` branches until removed (E-11, #53). Other early issues included committing to `main` (E-07), a branch without an issue (E-08), Rodrigo's 2FA lockout (#87), and stacked PR conflicts between Implementation and Testing agents on C4–C5 (E-25), resolved by agreeing on single-handoff `docs/` updates (D-048).
+- **Maven & build issues:** C1 was initially built as packages instead of per-component Maven submodules, requiring a refactor into `server/c1-access` and `client/c1-access` (#93, #100, #101, E-18). Tests placed in a duplicated path (`src/test/src/test/java`) were silently ignored by Maven (E-14), and switching branches without `clean` ran stale compiled tests from `target/test-classes` (E-24, solved by always running `mvn -B -ntp clean verify`).
+- **Tooling & methodology change (D-046):** Visual Paradigm caused binary merge conflicts, version mismatches (E-09), and model duplication; in Iteration 4 ([[Meeting 8]] / D-046) the team migrated all UML models to modular PlantUML (`.puml` + `.png` exported with `-DPLANTUML_LIMIT_SIZE=16384`, E-20).
+- **Maintenance & final release (It8–It11):** Added the Maven `-Pmaintenance` profile (PMD, CPD, SpotBugs, JaCoCo), bringing SpotBugs findings from 50 to 0, PMD from 4 to 2, and duplicated blocks from 11 to 0, and packaged the runnable JAR (`radiodiagnostics-1.0.0.jar`, #406) in `v1.0.0` (#411) with 2,743 passing tests.
+
+## 4. Group self-assessment
+
+- **Proposed group grade:** `[TODO: X / 10 — confirm with team]`
+- **Justification (traceability example — FR22 / UC22 Log in, C1 Access and security):**
+  1. **Requirement:** `FR22` (User login / simulated SSO) defined in [[Requirements and Use Cases]] and [[Requirements traceability matrix]].
+  2. **Tracking & Use Case:** Component issue [#8](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/8) and use-case diagram [`doc/use-cases/C1-use-cases.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/use-cases/C1-use-cases.puml).
+  3. **Analysis & Design:** Sequence diagrams and contracts in `doc/analysis/` and `doc/design/` (migrated to modular PlantUML under D-046).
+  4. **Implementation & Testing:** Implemented in `server/c1-access`, `client/c1-access`, and `common` (modularized in #100–#101) with JUnit 6 unit/integration tests and JaCoCo coverage above 80% (D-033).
+  5. **Releases:** First released in [`v0.1.0`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.1.0) ([PR #86](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/86)), maintained through C1 1.2.6 (server) / 1.2.26 (client), and delivered in the final runnable JAR release [`v1.0.0`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v1.0.0) ([PR #411](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/411)) after manual verification (#406).
+
+## 5. Course evaluation
+
+- **What we liked:** `[TODO: e.g., working with a real multi-module Maven + Git Flow workflow and being allowed to use AI agents under Spec-Driven Development.]`
+- **What we did not like:** `[TODO: confirm with team]`
+- **What we would change:** `[TODO: confirm with team]`
+
+## 6. Tips for next year's students
+
+- **Agree on Git Flow, Maven submodules, and `AGENTS.md` in Iteration 0** before writing any code or diagrams, so you do not have to refactor modules later (E-18).
+- **Use PlantUML instead of Visual Paradigm** for UML diagrams so models can be diffed, reviewed in PRs, and merged without binary conflicts (D-046).
+- **Always run `mvn clean verify` when switching branches** so stale classes in `target/` do not cause false positives or negatives (E-24).
+- **Track real hours and AI token usage weekly** and keep one task per AI session (D-045) to avoid burning cached context tokens.
+- **Avoid working simultaneously on the same files with different agents**; finish a step, hand it over in writing, and review diffs manually before merging (E-25, D-048).
