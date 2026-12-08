@@ -32,7 +32,7 @@ All AI tools used in the testing repositories are cloud-hosted services, so thei
 
 | Member | Tool | Model(s) | Quantization | Where used | Purpose |
 |---|---|---|---|---|---|
-| Marcos Loro Carrasco (`MarcosLorCar`) | Antigravity | Cloud Gemini models (Gemini 4 Neon / Hydrogen) | Not disclosed | P1 (Step 1), P2 (Step 3) | Drafting the P1 Parking program structure and CLI, and generating JUnit tests for P2 from the test design |
+| Marcos Loro Carrasco (`MarcosLorCar`) | Antigravity, Codex | Cloud Gemini models (Gemini 4 Neon / Hydrogen); GPT-6.2 Astra (Codex) | Not disclosed | P1 (Step 1), P3 (Step 2), P2 (Step 3) | Drafting the P1 Parking program structure, CLI, and release reviews; completing the P3 test design (TW.02.01); reviewing Step 3 JUnit test pull requests (`#30`, `#31`) for P2 |
 | Ignacio Romero Torres (`igrt08-uclm`) | Mainly manual; DeepSeek via `freellmapi` when assisted | DeepSeek (free API via `freellmapi`) | Not disclosed | P1 (Step 1), P3 (Step 2), P2 (Step 3) | Manual implementation and test design, using `freellmapi` occasionally to draft and check test cases and PRs |
 | Adam Gouram El Bouhali (`AdamGouram`) | Claude Code, Codex, Antigravity | Cloud Claude models (Opus 5.5 / Sonnet 5.5); GPT-6.2-sol (Codex); Gemini 4 Neon (Antigravity) | Not disclosed | P2 (Step 1), P1 (Step 2), P3 (Step 3) | Implementing P2 Scholarships, designing P1 test tables and PDF, and writing JUnit tests for P3 |
 | Javier Villanueva Crespo (`JavierVilla5`) | Claude Code | Cloud Claude models (Opus 5.5 / Sonnet 5.5 / Haiku 5.5) | Not disclosed | P2 (Step 1), P1 (Step 2), P3 (Step 3) | Implementing P2 Scholarships, designing P1 test cases, and writing JUnit tests for P3 |

@@ -112,6 +112,7 @@ Compulsory according to the project wording (page 7): every member writes an ind
 - **What I did well:** Beyond delivering my design tasks, I contributed workflow ideas that helped the whole team: proposing to centralise the agent rules in a shared `AGENTS.md` at the root of the repository instead of each member keeping their own rules ([[Meeting 5]]), proposing the move away from Visual Paradigm to PlantUML (D-046), and adding the decision ownership matrix and micro-decision threshold to `AGENTS.md` (#219).
 - **What I would improve:** Speaking up to drop Visual Paradigm earlier instead of spending weeks fighting against it before proposing the switch to PlantUML.
 - **How I used the AI agent:** I used Antigravity CLI, Codex, and T3 Code—learning to use an agentic development environment (ADE) to manage threads, worktrees, and delegated subagents—following `AGENTS.md` for planning, PlantUML diagrams, PR reviews, and issue tracking while keeping design decisions under my own review.
+- **Proposed individual grade:** 9/10
 
 ### Denis-Alexandru Ionescu Telibasa (Design)
 | Date | Stage | Feeling | Comment |
