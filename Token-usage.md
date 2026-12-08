@@ -74,8 +74,8 @@ Each cost is calculated from the tables below, iteration by iteration, with the 
 | 🥉 | Adam | 948.21 M | ≈ $308 | 🍿 **The Week Binger** | Quiet for a month, then 591 calls in the week of C2 and C3 (81 % of all the calls). Treats the AI like a Netflix series: all episodes in one go. |
 | 4 | Denis | ≈ 377.38 M | ≈ $200 | 🧠 **The Amnesiac** | The cloud reset the chat so many times that the logs stop on 12/11 and the later rows are calculated from the work done. Officially fourth; in reality, nobody knows. Not even Denis. |
 | 5 | Marcos | 285.41 M | ≈ $105 | 🐝 **The Swarm Commander** | Emerged from the shadows with 2,259 calls across Antigravity, Codex and T3 Code swarms to tame Visual Paradigm XML, migrate to PlantUML, design C5/C6/C4/C9 and review PRs. |
-| 6 | Rodrigo | 106.46 M | ≈ $46 | 🦥 **Lazy Person / The Energy Saver Mode** | 528 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
-| 7 | Ignacio | ≈ 200 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. |
+| 6 | Ignacio | ≈ 200 M (estimated) | $0 | 🆓 **The Freeloader** | The coordinator runs the project on free models and pays nothing. |
+| 7 | Rodrigo | 106.46 M | ≈ $46 | 🦥 **Lazy Person / The Energy Saver Mode** | 528 calls in seven weeks. Either the code is written by hand like it is 1999, or someone is just asleep. Copilot has filed a missing person report. |
 | **Σ** | **Team** | **≈ 4,950.73 M** | **≈ $1,525** | 🧮 **The Bill** | 4,750.73 M from the six usage tables, plus Ignacio's estimate of 200 M (not priced). |
 
 ## David
