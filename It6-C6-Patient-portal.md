@@ -10,7 +10,7 @@
 | **Versions** | C6 1.0.0 (UC01) → 1.1.0 (UC04) |
 | **Dates** | Due 29/11/2026 · Milestone 4 |
 | **Release** | [v0.6.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.6.0) (30/11/2026); issue [#186](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/186) closed |
-| **Effort** | Estimate with AI 23.0 h · real 18.2 h so far ([[Planification]]) |
+| **Effort** | Estimate with AI 23.0 h · real 18.2 h ([[Planification]]) |
 | **Component issue** | [#186](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/186) |
 
 | Requirements | Analysis | Design | Implementation | Testing |

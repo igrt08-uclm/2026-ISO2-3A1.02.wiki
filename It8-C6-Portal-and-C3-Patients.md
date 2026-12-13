@@ -1,6 +1,6 @@
 # Iteration 8 · C6 Patient portal and C3 Patients
 
-← [[It7 C7 Execution and reports]] · [[All iterations|Iterations]]
+← [[It7 C7 Execution and reports]] · [[All iterations|Iterations]] · [[It9 C8 Notifications and C4 Orders]] →
 
 | | |
 |---|---|
@@ -10,12 +10,12 @@
 | **Versions in `v0.10.0`** | C6 `1.4.0` (server and client). C3 `1.1.1` (server) and `1.1.0` (client). |
 | **Dates** | Due 06/12/2026 · Milestone 5 |
 | **Release** | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0), published on 05/12/2026 ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)). |
-| **Effort** | Estimate 30.3 h ([[Planification]]) |
+| **Effort** | Estimate with AI 30.3 h · confirmed 31 h ([[Planification]]) |
 | **Component issues** | C6 [#186](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/186) · C3 [#47](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/47) |
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ✅ | ✅ | 🔄 |
+| ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Requirements
 The requirements of the three use cases were agreed on 30/11 by Requirements and the Coordinator; the scenarios are in each issue.
@@ -48,7 +48,7 @@ Analysis of UC03 and UC05 was merged in [#315](https://github.com/igrt08-uclm/20
 ## Design
 Design of UC03 and UC05 was merged in [#317](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317) ([design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C6-design.md), C6 [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-client-design.png) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C6-server-design.png)) and design of the discharge of UC12 in [#318](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/318) ([design plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/plans/C3-design.md), C3 [client diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C3-client-design.png) and [server diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C3-server-design.png)), both on 30/11. The contracts that the discharge needs from C4 and C5 are in their diagrams.
 
-The C7 reader and the C2 imaging contract needed by UC03 are merged. See the [design review](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317) and the related C2 patch [#300](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/300).
+The C7 reader and the C2 imaging contract needed by UC03 are merged. See the [design review](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/317) and the related C2 imaging patch [#338](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/338).
 
 Requirements answered on 01/12 that a reschedule request does not change when a discharge cancels its appointment (AN-C2-C3 D79, [#319](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/319)).
 
@@ -60,10 +60,15 @@ Requirements answered on 01/12 that a reschedule request does not change when a 
 **UC03 (C6 1.4.0): merged into `develop` on 5 December 2026.** The server is in [#379](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/379) and the client screen, `IU_PatientProcedureHistory`, is in [#386](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/386). The C6 duplicates were fixed in [#396](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/396), also merged that day. `common` is `1.39.0` in `v0.10.0`.
 
 ## Testing
+
+The team released these changes in [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0). The final regression run passed all 2,743 tests across the project. [[Test Reports]] gives the results by module. The [[Requirements traceability matrix]] links the tests for each use case.
+
 Each merged change has its test design (T.04) and its JUnit tests, and `mvn -B -ntp clean verify` was green in every pull request:
 
 | Change | Test design | Tests |
 |---|---|---|
+| UC03 | [server](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC03-server-test-design.md), [client](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC03-client-test-design.md), [common-views](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC03-common-views-test-design.md) | History and shared views. The team corrected the title and welcome button in [#399](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/399). |
+| UC05 | [server](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC05-server-test-design.md), [client](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC05-client-test-design.md) | Follow-up plans and scheduling needs ([#353](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/353), [#378](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/378)) |
 | UC12 server | [UC12-discharge-server-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC12-discharge-server-test-design.md) (TC12D-01 to 37) | 37 JUnit tests |
 | UC12 client | [UC12-discharge-client-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/UC12-discharge-client-test-design.md) (TC12E-01 to 23) | 23 headless Swing tests; `client-c3-patients` has 135 tests, 0 failures; the manual test on a real desktop is in a comment of [#340](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/340) |
 | C4 1.1.2 | [C4-patch-1.1.2-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C4-patch-1.1.2-test-design.md) (TC4P-01 to 21) | `PatientFollowUpReadServiceTest` and others |
@@ -71,6 +76,6 @@ Each merged change has its test design (T.04) and its JUnit tests, and `mvn -B -
 | C5 1.2.2 | [C5-patch-1.2.2-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C5-patch-1.2.2-test-design.md) (TC5P-01 to 26) | 26 tests |
 | C2 1.1.4 | [C2-patch-1.1.4-test-design.md](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/test-cases/C2-patch-1.1.4-test-design.md) (TC17S-47 to 75, TC17C-28 to 43) | server and client tests |
 
-The maintenance report (`-Pmaintenance`) gives 0 findings of CPD, PMD and SpotBugs in the modules changed by UC12. The whole reactor on `develop` on 3/12 has 2,185 tests, no failures, 96.2 % of lines and 94.9 % of branches covered ([[Test Reports]]); the UC03 test tables are confirmed by Testing.
+The 3 December build contained 2,185 tests. UC03 and the UC05 client followed on 5 December. The team removed the duplicated code in the appointment screens in [#398](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/398).
 
-← [[It7 C7 Execution and reports]] · [[All iterations|Iterations]]
+← [[It7 C7 Execution and reports]] · [[All iterations|Iterations]] · [[It9 C8 Notifications and C4 Orders]] →

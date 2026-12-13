@@ -10,12 +10,12 @@
 | **Versions in `v0.10.0`** | C9 `1.2.0` (server and client). |
 | **Dates** | Due 09/12/2026 · Milestone 7 |
 | **Release** | [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0), published on 05/12/2026 ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)). |
-| **Effort** | Estimate 36.7 h ([[Planification]]) |
+| **Effort** | Estimate with AI 36.7 h · confirmed 37 h ([[Planification]]) |
 | **Component issue** | C9 [#287](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/287) |
 
 | Requirements | Analysis | Design | Implementation | Testing |
 |:---:|:---:|:---:|:---:|:---:|
-| ✅ | ✅ | ✅ | ✅ | ⏳ |
+| ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Requirements
 The requirements of the three use cases were agreed on 03/12 by Requirements and the Coordinator, from the drafts and answers in each issue. The agreed scenarios and rules are in the description of each issue.
@@ -46,7 +46,7 @@ Patches of finished components that these use cases need (D-036). They say what 
 | C5 1.2.3: appointments of a period | UC11, UC16, UC21 | [#350](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/350) |
 | C7 1.1.2: number of validated reports of a period | UC21 | [#351](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/351) |
 
-The versions of the patches are proposed and the Coordinator confirms them (D-036).
+The release versions are recorded in [[Traceability and releases]] (D-036).
 
 ## Analysis
 Merged in `develop` (decisions D83 to D95 and the class diagram of C1 to C9, [#360](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/360)).
@@ -57,7 +57,7 @@ Diagrams and decisions:
 - [Decisions of the analysis of C9](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/AN-C9-DECISIONS.md)
 
 ## Design
-Merged in `develop`: C8 ([#367](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/367)), UC08 in C4 ([#362](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/362)) and C9 ([#368](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/368)). The read contracts of the patches are in each design.
+The C9 diagrams cover UC11 and UC16 ([#361](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/361)) and UC21 ([#368](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/368)).
 
 Diagrams of C9:
 - Client: [diagram](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C9-client-design.png) ([PlantUML source](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C9-client-design.puml))
@@ -66,14 +66,19 @@ Diagrams of C9:
 - C8, for the notifications: [client](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C8-client-design.png), [server](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/C8-server-design.png) and [common](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/design/common/C8-common.puml)
 
 ## Implementation
-The patches this iteration needs are merged ([#373](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/373), [#372](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/372), [#374](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/374), [#376](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/376), [#377](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/377)).
+The six patches above merged in [#371](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/371) (C1), [#372](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/372) (C2), [#377](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/377) (C3), [#373](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/373) (C4), [#374](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/374) (C5) and [#376](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/376) (C7).
 
 - **UC11 server (C9 1.0.0):** pull request [#381](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/381) merged into `develop`. The new `c9-statistics` module shows physicians their own metrics (orders, waiting time, resource use and follow-up adherence).
 - **UC16 and UC21 servers (C9 1.1.0 and 1.2.0):** pull requests [#384](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/384) and [#385](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/385) merged into `develop`.
 - **Client:** All three screens merged into `develop` on 5 December 2026. The `client/c9-statistics` module provides `IU_OwnMetrics` ([#388](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/388)), `IU_OperationalReports` ([#389](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/389)) and `IU_GlobalStatistics` ([#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390)). [#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390) also adds the three welcome buttons (*My Order Metrics*, *Operational Reports*, *Global Statistics*, each with its permission) and the wiring of the three services in the client `Main`, per the decision of Javier.
 - The SpotBugs rule for `GlobalStatisticsReport` and the shared C9 screen parts were fixed in [#394](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/394) and [#395](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/395), both merged on 5 December 2026. `Main` is excluded from the JaCoCo check of `client-c1-access` because it builds the window and wires the services ([#390](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/390)). The C1 client is `1.2.25` in `v0.10.0`.
 
+The team corrected the *My Order Metrics* shortcut in [#393](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/393) and the *Global Statistics* button label in [#400](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/400).
+
 ## Testing
+
+The team released these changes in [v0.10.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.10.0). The final regression run passed all 2,743 tests across the project. [[Test Reports]] gives the results by module. The [[Requirements traceability matrix]] links the tests for each use case.
+
 The test tables of UC11, UC16 and UC21 (server: TC11S/TC11K, TC16S, TC21S; client: TC11C, TC16C, TC21C; welcome buttons: TC11W, TC16W, TC21W) were written by Requirements and confirmed by Testing. The JUnit tests are written from them before the code (rule 17): 15 for `IU_OwnMetrics`, 18 for `IU_OperationalReports`, 15 for `IU_GlobalStatistics` and 12 for the welcome buttons, all green.
 
 ← [[It9 C8 Notifications and C4 Orders]] · [[All iterations|Iterations]]

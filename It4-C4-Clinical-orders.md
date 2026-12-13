@@ -7,10 +7,10 @@
 | **Phase** | Construction |
 | **Component** | C4 Clinical orders |
 | **Use cases** | UC06 Order a diagnostic procedure (FR06) · UC07 Order periodic follow-up procedures (FR07). UC08 comes in Iteration 9 |
-| **Versions** | Planned: C4 1.0.0 (UC06) → 1.1.0 (UC07) |
+| **Versions** | C4 1.0.0 (UC06) → 1.1.0 (UC07) |
 | **Dates** | Due 22/11/2026 · Milestone 3 |
-| **Release** | [v0.4.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.4.0) ([#234](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/234)), 25/11/2026 |
-| **Effort** | Estimate with AI 20.2 h · real 22.08 h so far ([[Planification]]) |
+| **Release** | [v0.4.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v0.4.0) ([#234](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/234)), 26/11/2026 (Madrid time) |
+| **Effort** | Estimate with AI 20.2 h · real 22.08 h ([[Planification]]) |
 | **Component issue** | [#65](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/65) |
 
 | Requirements | Analysis | Design | Implementation | Testing |
@@ -38,7 +38,7 @@ Analysis decisions in [AN-C4-DECISIONS.md](https://github.com/igrt08-uclm/2026-I
 - UC06: [`UC06-order-procedure-sequence.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC06-order-procedure-sequence.puml)
 - UC07: [`UC07-order-followup-sequence.puml`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/analysis/UC07-order-followup-sequence.puml)
 
-The physician who asked for an order is recorded (AN-C4 D31, approved in [[Meeting 9]]); the change is [#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178), still open.
+The physician who asked for an order is recorded (AN-C4 D31, approved in [[Meeting 9]]); the change is [#178](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/178), closed after [#314](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/314).
 
 ## Design
 Design class diagrams ([#168](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/168), [#201](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/201)), in PlantUML (D-046):
