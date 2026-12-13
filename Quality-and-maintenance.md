@@ -1,5 +1,17 @@
 # Quality and maintenance
 
+## Product quality in v1.0.0
+
+The [requirements](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/wiki/Requirements-and-Use-Cases#non-functional-requirements) translate the three ISO/IEC 25010 characteristics in D-029 into checks. The [[Requirements traceability matrix]] links each use case to its tests.
+
+| Requirement | What to check | Evidence and limits |
+|---|---|---|
+| NFR01 · Security | Can a reviewer identify the user, operation and time? | UC19 exposes the audit log for reading. The application stores the log in memory and clears it on restart (D-030). |
+| NFR02 · Functional suitability | Does each role see only the functions it can use? | UC18 assigns permissions. The [JAR checks](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/wiki/Test-Reports) covered the four active accounts and the inactive account. |
+| NFR03 · Usability | Does the application reject incomplete or invalid input? | Testing tried a blank duration in UC17, an incomplete order in UC06 and missing ratings in UC04. |
+
+The 13 December check of `ed55382` found **0 PMD violations, 0 CPD blocks and 0 SpotBugs findings** in the 19 code modules with the [configured exclusions](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/v1.0.0/spotbugs-exclude.xml). [[Test Reports]] contains the test counts, coverage and examples of failures fixed before release.
+
 ## What we measure
 
 | Check | What it measures | Report |
@@ -7,7 +19,7 @@
 | PMD | Rule violations in the source code | `target/pmd.xml` |
 | CPD | Duplicated blocks of code | `target/cpd.xml` |
 | SpotBugs | Possible bugs in compiled code | `target/spotbugsXml.xml` |
-| JaCoCo | Test coverage. Each module needs 80 % of lines and 70 % of branches (D-033) | Maven build |
+| JaCoCo | Test coverage. The build checks 80 % of lines and 70 % of branches (D-033). See [[Test Reports]] for the C1 startup exclusion. | Maven build |
 | Cyclomatic complexity | Decision points in each method | Approximate text script |
 | Method size | Lines in each method | Approximate text script |
 
@@ -36,7 +48,7 @@ The full build of `develop` passed and met the coverage minimum. The last column
 | C8 server | PMD | 1 useless `return` in `NotificationTimer` | 0 after [#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) |
 | C8 client | SpotBugs | 1 finding in `IU_Notifications.getNotificationsTable()` | 0 after [#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) |
 
-[#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) is merged, so PMD, CPD and SpotBugs report 0 findings in the 22 modules.
+[#401](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/401) is merged, so PMD, CPD and SpotBugs report 0 findings in the 19 code modules of the 22-project build.
 
 The approximate script counted 1,128 methods. Eight had a complexity over 10, including two over 15. The highest was 18 in `IU_ManagePatients.isDirty`; [#404](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/404) simplifies it, together with the other long methods of C2, C5 and C4. Eight methods exceeded 50 lines. [Maintenance plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/maintenance-plan.md)
 

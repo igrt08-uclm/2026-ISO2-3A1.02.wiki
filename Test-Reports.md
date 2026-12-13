@@ -1,6 +1,57 @@
 # Test Reports (S.04.02)
 
-Published for lab session S.04.02 (issue #258, agreed in Meeting 10).
+The [testing plan](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/testing-plan.md) sets the criteria. The [test designs](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/tree/develop/doc/testing/test-cases) give the inputs and expected results. See the [[Requirements traceability matrix]] for the implementation and tests of each use case.
+
+## Final results by module
+
+On **13 December 2026** a fresh build of [`v1.0.0` at `ed55382`](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/commit/ed553829c18d9bb17df5ab05ae39b4396d5e6975) ran in a clean directory on Windows with Maven 3.9.16 and JDK 25.0.5.1 targeting Java 21. The command `mvn -B -ntp -Pmaintenance clean verify` completed successfully. The 19 modules below contain code. The other three Maven projects are the parent and the two aggregators.
+
+| Module | Tests | Failures | Errors | Skipped | Lines | Branches |
+|---|---:|---:|---:|---:|---:|---:|
+| `common` | 114 | 0 | 0 | 0 | 82.9% (672/811) | 83.3% (35/42) |
+| `server/c1-access` | 220 | 0 | 0 | 0 | 100.0% (246/246) | 99.1% (115/116) |
+| `server/c2-configuration` | 264 | 0 | 0 | 0 | 100.0% (348/348) | 97.5% (238/244) |
+| `server/c3-patients` | 216 | 0 | 0 | 0 | 97.5% (195/200) | 97.3% (109/112) |
+| `server/c4-orders` | 253 | 0 | 0 | 0 | 97.5% (356/365) | 98.3% (175/178) |
+| `server/c5-appointments` | 300 | 0 | 0 | 0 | 98.9% (650/657) | 98.7% (369/374) |
+| `server/c6-portal` | 137 | 0 | 0 | 0 | 100.0% (309/309) | 99.2% (121/122) |
+| `server/c7-reports` | 175 | 0 | 0 | 0 | 98.9% (367/371) | 98.6% (205/208) |
+| `server/c8-notifications` | 59 | 0 | 0 | 0 | 97.0% (130/134) | 100.0% (62/62) |
+| `server/c9-statistics` | 84 | 0 | 0 | 0 | 99.1% (221/223) | 96.4% (81/84) |
+| `client/c1-access` | 164 | 0 | 0 | 0 | 76.0% (580/763) | 92.5% (135/146) |
+| `client/c2-configuration` | 140 | 0 | 0 | 0 | 98.6% (945/958) | 94.0% (392/417) |
+| `client/c3-patients` | 135 | 0 | 0 | 0 | 97.4% (335/344) | 92.7% (127/137) |
+| `client/c4-orders` | 131 | 0 | 0 | 0 | 98.0% (603/615) | 98.6% (141/143) |
+| `client/c5-appointments` | 94 | 0 | 0 | 0 | 95.3% (776/814) | 86.0% (148/172) |
+| `client/c6-portal` | 109 | 0 | 0 | 0 | 97.3% (551/566) | 81.1% (86/106) |
+| `client/c7-reports` | 88 | 0 | 0 | 0 | 99.6% (540/542) | 95.2% (120/126) |
+| `client/c8-notifications` | 12 | 0 | 0 | 0 | 100.0% (66/66) | 90.9% (10/11) |
+| `client/c9-statistics` | 48 | 0 | 0 | 0 | 98.3% (339/345) | 93.3% (56/60) |
+| **Total** | 2743 | 0 | 0 | 0 | 94.8% (8229/8677) | 95.3% (2725/2860) |
+
+The test counts match both the Maven summaries and the individual `<testcase>` entries in the Surefire XML files. Some suite headers undercount nested tests. For example, the C3 client file lists 135 cases despite a header count of zero.
+
+**Coverage.** Percentages use the total covered and available lines or branches from JaCoCo. Every module exceeds the lab target of 75% of lines (S.04.02, slides 8 and 11). The [C1 client](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/v1.0.0/client/c1-access/pom.xml) includes `Main` in the report but excludes it from the build check. Without the 181 startup lines and two branches in that class, the check measures 580/582 lines (99.7%) and 135/144 branches (93.8%). All 19 checks passed the project thresholds of 80% and 70%.
+
+### Report screenshots
+
+The following reports are from `common 1.39.0` in the same run. Maven generated the HTML with `mvn -B -ntp -pl common site`. The JaCoCo *Cov.* column beside *Missed Instructions* measures instructions. For line coverage, subtract the 139 missed lines from 811.
+
+![Surefire summary for common, 114 tests passed](https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/v1-common-surefire.png)
+
+![JaCoCo summary for common, 672 lines and 35 branches covered](https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/v1-common-jacoco.png)
+
+### Failures found before release
+
+| Evidence | What went wrong | Check after the fix |
+|---|---|---|
+| [C1–C3 findings](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/blob/develop/doc/testing/defects-C1-C3.md), [#123](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/123) and [#124](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/124) | A malformed endpoint could pass validation. | Both sides validate the endpoint ([#125](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/125), [#139](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/139), [#126](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/126)). |
+| Manual review E-27 | The history label, order columns and statistics button differed from the intended display. | [#399](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/399) and [#400](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/400) corrected the screens. See the manual review below. |
+| [#407](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/407) | Discharging `P-0001` failed because of a missing scheduling need. | After [#408](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/408), discharge and the survey for `APT-0004` both worked. See the release checks below. |
+
+## Development snapshot on 30 November 2026
+
+First report for lab session S.04.02 ([#258](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/issues/258), agreed in Meeting 10).
 
 | | |
 |---|---|
@@ -12,14 +63,14 @@ Published for lab session S.04.02 (issue #258, agreed in Meeting 10).
 
 ## Generated reports per module
 
-For every module (`common`, `server/c1-access`..`c7-reports`, `client/c1-access`..`c7-reports`):
+This snapshot covers `common` and both sides of C1–C7. The final run above also includes C8 and C9.
 
 - **Surefire test report:** `<module>/target/site/surefire-report.html` (generated from `<module>/target/surefire-reports/` via `maven-surefire-report-plugin:3.2.5:report-only`)
 - **JaCoCo coverage report:** `<module>/target/site/jacoco/index.html` (generated via `jacoco-maven-plugin:0.8.14:report`)
 
 > **Coverage gate (D-033):** The Maven build fails automatically if any module drops below **80 %** line coverage or **70 %** branch coverage.
 
-## Results by module
+## Results by module on 30 November
 
 | Module | Tests | Failures | Errors | Skipped | Line coverage | Branch coverage |
 |---|---:|---:|---:|---:|---:|---:|
@@ -88,7 +139,7 @@ Results of `mvn -B -ntp clean verify` on `develop`, commit `1a4efbe` (after the 
 
 ## Development before the release v0.10.0 (5/12/2026)
 
-Results of `mvn -B -ntp -Pmaintenance clean verify` on `develop`, commit `e99c2e8` (UC02, UC03, UC08 and C9 merged): `BUILD SUCCESS`, with PMD, CPD and SpotBugs reports. The release `v0.10.0` was made from it ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)), see the last section. There are **2,742 tests** in 22 modules (19 components plus the parent and the aggregators), no failures, no errors and none skipped. Testing (Adam) confirmed the same numbers with `mvn clean verify`.
+Results of `mvn -B -ntp -Pmaintenance clean verify` on `develop`, commit `e99c2e8` (UC02, UC03, UC08 and C9 merged): `BUILD SUCCESS`, with PMD, CPD and SpotBugs reports. The release `v0.10.0` was made from it ([PR #402](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/pull/402)), see the v0.10.0 section below. There are **2,742 tests** in 22 modules (19 components plus the parent and the aggregators), 0 failures, 0 errors and 0 skipped. Testing (Adam) confirmed the same numbers with `mvn clean verify`.
 
 | Module | Tests | Failures | Errors | Skipped | Line coverage | Branch coverage |
 |---|---:|---:|---:|---:|---:|---:|
