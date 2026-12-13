@@ -14,8 +14,8 @@
 - [[Errors and lessons learned]]
 - [[Glossary]]
 - [[Self-assessment and experience]]
+- [[Test Reports]]
 - [[Testing Part]]
-  - [[Test Reports]]
 
 <details open>
 <summary><b>📁 Iterations</b></summary>

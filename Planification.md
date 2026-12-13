@@ -2,7 +2,7 @@
 
 This page is the effort estimation of the project plan (Iteration 0). The first table shows, for each iteration, its phase, its component, the hours estimated for each RADIT discipline (Requirements, Analysis, Design, Implementation, Testing) with AI, the total hours with and without AI, the days and the cost. The tables below show the estimate of each use case of each component, with and without AI. Iteration 0 and the final iteration (Transition) have the fixed costs of the assignment (1,000 € and 2,000 €). The dates and versions of each iteration are on the [[Traceability and releases]] page.
 
-The estimate is kept in the [effort spreadsheet](https://docs.google.com/spreadsheets/d/1bkVS8IKEQhBJjI7nlQjtzXkywqMT65zWisyTdbrx0qE/edit) (D-019). The cost assumed is 25 €/h, as in the example of the Kickoff (p. 27). The days are hours ÷ (7 members × 8 h), rounded up, also as in the Kickoff; Meeting 5 found this unrealistic for us, so they still have to be reviewed.
+The estimate is kept in the [effort spreadsheet](https://docs.google.com/spreadsheets/d/1bkVS8IKEQhBJjI7nlQjtzXkywqMT65zWisyTdbrx0qE/edit) (D-019). The cost assumed is 25 €/h, as in the example of the Kickoff (p. 27). The days are hours ÷ (7 members × 8 h), rounded up, as in the Kickoff. This assumes seven full-time consultants. [[Meeting 5]] explains the limits of that assumption and [[Meeting 6]] records the revised calendar.
 
 ## Whole_project
 | It | Phase | Component | R | A | D | I | T | Hours with AI | Hours without AI | Days | Cost with AI (€) |
@@ -21,9 +21,9 @@ The estimate is kept in the [effort spreadsheet](https://docs.google.com/spreads
 | 11 | Transition | - | - | - | - | - | - | - | - | 14 | 2000.0 |
 | | **Total** | | 58.7 | 50.2 | 54.1 | 41.1 | 39.1 | **243.2** | **319.3** | 29 | **9080.0** |
 
-**Total without AI:** 319.3 hours, that is, 7,982.50 € plus the fixed 3,000 € of Iterations 0 and 11 (10,982.50 € in total, compared with 9,080 € with AI). Using AI saves 76.1 hours (24 %).
+**Total without AI:** 319.3 hours, that is, 7,982.50 € plus the fixed 3,000 € of Iterations 0 and 11 (10,982.50 € in total, compared with 9,080 € with AI). The two estimates differ by 76.1 hours (23.8%) and €1,902.50. Only the AI-assisted project was carried out, so the saving is a forecast.
 
-**Correction:** the plan approved in [[Meeting 4]] gave 250.4 hours and 9,260 €, because the discharge of FR12 was counted in It3 and in It8 (E-15). It is only delivered in It8. This page keeps the estimate approved in Meeting 4. The spreadsheet was corrected on 9 November and gives the same totals (243.2 h, 29 days and 9,080 €).
+**Correction:** the plan approved in [[Meeting 4]] gave 250.4 hours and 9,260 €, because the discharge of FR12 was counted in It3 and in It8 (E-15). It is only delivered in It8. The totals above use the correction in D-028. Meeting 4 preserves the original estimate. The spreadsheet was corrected on 9 November and gives the same totals (243.2 h, 29 days and 9,080 €).
 
 | Discipline | With AI | Without AI | Saving |
 |---|---|---|---|
@@ -66,15 +66,15 @@ Each member sends the hours worked until each milestone (E-03), and they are wri
 
 The detail is kept in the [Real hours workbook](https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/Real_hours.xlsx): one row per task with member, iteration, component, RADIT discipline, side (server, client or both, D-035) and hours, and a summary by iteration, discipline and member. *Other* covers work outside RADIT, such as planning or preparing the AI agents. Meetings are not counted there, because their hours are in each minutes page. Figures given as a range are counted at the midpoint.
 
-| It | Component | Estimate with AI | Real hours | Reported by |
+| It | Component | Estimate with AI | Recorded hours | Members with entries in the workbook |
 |---|---|---|---|---|
 | 0 | Inception | Fixed cost | 33.25 (R 8.25, A 6, Other 19) | Ignacio, David, Rodrigo, Adam |
 | 1 | C1 | 22 | 54.5 (R 4, A 3.5, D 5, I 9.75, T 1.25, Other 31) | All seven members |
-| 2 | C2 | 20.5 | 24.41 (R 1.5, A 4, D 2, I 3.91, T 4, Other 9) | All seven members |
-| 3 | C3 (register, modify) | 12 | 15.5 (R 1, A 2, D 2, I 1.25, T 2.75, Other 6.5) | All seven members |
-| 4 | C4 | 20.2 | 22.08 so far (R 0.5, A 0.5, D 3, I 7.08, T 3.5, Other 7.5) | All seven members |
-| 5 | C5 | 32.6 | 24 so far (R 1.5, A 3, D 3, I 6, T 2.5, Other 8) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
-| 6 | C6 | 23.0 | 18.2 so far (R 3, A 1.7, D 2, I 3.5, T 2, Other 6) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
+| 2 | C2 | 20.5 | 24.41 (R 1.5, A 4, D 2, I 3.91, T 4, Other 9) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
+| 3 | C3 (register, modify) | 12 | 15.5 (R 1, A 2, D 2, I 1.25, T 2.75, Other 6.5) | Ignacio, David, Rodrigo, Denis, Javier, Adam |
+| 4 | C4 | 20.2 | 22.08 (R 0.5, A 0.5, D 3, I 7.08, T 3.5, Other 7.5) | All seven members |
+| 5 | C5 | 32.6 | 24 (R 1.5, A 3, D 3, I 6, T 2.5, Other 8) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
+| 6 | C6 | 23.0 | 18.2 (R 3, A 1.7, D 2, I 3.5, T 2, Other 6) | Ignacio, David, Rodrigo, Marcos, Javier, Adam |
 | 7 | C7 | 22.1 | 16.3 (R 3, A 1.3, D 2, I 3, T 2.5, Other 4.5) | Ignacio, David, Rodrigo, Denis, Adam |
 | 8 | C6 + C3 | 30.3 | 31 (R 1, A 1.5, D 3, I 14.5, T 1.5, Other 9.5) | All seven members |
 | 9 | C8 + C4 | 23.8 | 30.5 (R 2.5, A 2, D 3.5, I 11.5, T 3, Other 8) | All seven members |
@@ -84,6 +84,26 @@ The detail is kept in the [Real hours workbook](https://raw.githubusercontent.co
 The hours of It4 to It7 added on 29/11 were estimated from the merged pull requests and then confirmed by each member. The hours of It8 to It10 were added on 05/12 from the merged pull requests. They were estimated from the pull requests of each member (the coordination of Ignacio from his reviews and merges) and confirmed by each member on 05/12.
 
 For It11 the team agreed to estimate hours from the work recorded in pull requests, reviews, the wiki and the submission. Member totals: Ignacio 1.5 h, David 3.5 h, Marcos 1.75 h, Denis 0.5 h, Rodrigo 0.25 h, Adam 0.5 h and Javier 5 h. All seven members confirmed these estimates on 7 December. The workbook records them as confirmed.
+
+### Estimate and recorded effort at closure
+
+| Scope | Planned with AI | Recorded |
+|---|---:|---:|
+| It1–It10, RADIT only | 243.20 h | 169.49 h |
+| It1–It10, tasks logged as *Other* | No separate estimate | 104.00 h |
+| It1–It10, all logged tasks | 243.20 h | 273.49 h |
+| It0 and It11 | €3,000 fixed | 46.25 h |
+| All iterations | €9,080 budget | 319.74 h |
+
+Including *Other*, the ten development iterations took 30.29 h more than the RADIT budget. It1 alone accounts for 31 h of setup outside RADIT. Implementation took 70.99 h against 41.10 h planned. The extra 29.89 h on implementation are already part of the RADIT total.
+
+The workbook contains 143 confirmed entries, including estimates the team confirmed. Meeting time is recorded separately. A future estimate should budget for setup separately and check implementation and review time at each milestone. [[Traceability and releases]] shows how the team recovered the initial delay.
+
+### Estimates by component
+
+D-019 keeps the estimates in one place. Each table below compares the same use cases by RADIT discipline, with and without AI. For UC12, add registration and modification in It3 to discharge in It8 only once.
+
+[C1](#component_1) · [C2](#component_2) · [C3](#component_3) · [C4](#component_4) · [C5](#component_5) · [C6](#component_6) · [C7](#component_7) · [C8](#component_8) · [C9](#component_9)
 
 ## Component_1
 | UC (with AI) | R | A | D | I | T | UC (without AI) | R | A | D | I | T |
