@@ -2,9 +2,10 @@
 > Final release [v1.0.0](https://github.com/igrt08-uclm/2026-ISO2-3A1.02/releases/tag/v1.0.0) (6 December 2026): all 22 use cases, 2,743 automated tests and one runnable JAR.
 > Thanks to the whole team 3A1.02.
 
-<img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/team-3a102.jpg" alt="Team 3A1.02 with lecturer Ismael Caballero" width="520"/>
-
-*Left to right, standing: David, Denis, Rodrigo, Javi, Ismael (Big Boss), Marcos. Kneeling: Adam, Ignacio (Boss).*
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/team-3a102.jpg" alt="Team 3A1.02 with lecturer Ismael Caballero" width="520"/><br/>
+  <em>Left to right, standing: David, Denis, Rodrigo, Java, Ismael (Big Boss), Marcos. Kneeling: Adam, Ignacio (Boss).</em>
+</p>
 
 
 # Welcome to the 2026-ISO2-3A1.02 wiki!
