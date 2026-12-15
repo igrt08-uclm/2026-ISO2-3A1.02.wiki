@@ -4,9 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/team-3a102.jpg" alt="Team 3A1.02 with lecturer Ismael Caballero" width="520"/>
 
-*Team 3A1.02 with our lecturer Ismael Caballero.*
-
-<img src="https://raw.githubusercontent.com/wiki/igrt08-uclm/2026-ISO2-3A1.02/images/esi-logo.jpg" alt="Logo of the ESI, School of Computer Science of Ciudad Real (UCLM)" width="110"/>
+*Left to right, standing: David, Denis, Rodrigo, Javi, Ismael (Big Boss), Marcos. Kneeling: Adam, Ignacio (Boss).*
 
 
 # Welcome to the 2026-ISO2-3A1.02 wiki!
